@@ -657,6 +657,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-11-30T14:56:16.704399+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar 403; o bloqueio é o já conhecido. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261130-1455-research.json, -research.log e -run.json; acesso e conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 30 novembro, 20:53 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-11-30T20:54:34.538723+00:00 a 2026-11-30T20:54:39.680335+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-11-30T20:54:36.638Z a 2026-11-30T20:54:39.658Z; 72 artigos existentes. GTA, previsão de inverno, terremotos e NHL têm sobreposição potencial com guias existentes. A busca de DLC não confirma anúncio; a de terremoto no Alasca não confirma ocorrência ou impacto. Sub-17 não deve ser confundido com o guia feminino; Getafe–Espanyol não é o antigo Getafe–Rayo. Spotify Wrapped permanece pista sem confirmação de lançamento; TV, aeroporto, ofertas e ingressos exigiriam fontes de data/território. Consultas políticas, financeiras, sobre conflitos, pessoas e menores não viraram alegações, resultados ou recomendações.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de acesso desde o 403 da rodada anterior; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261130-2053-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
