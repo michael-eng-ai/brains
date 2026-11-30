@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-11-27"
+atualizado: "2026-11-30"
 ---
 
 # Publicacao editorial
@@ -650,6 +650,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-11-27T18:55:07.796651+00:00 a 2026-11-27T18:55:12.797359+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-11-27T18:55:09.505Z a 2026-11-27T18:55:12.775Z; 72 artigos existentes. NHL, basquete universitário e GTA têm guias existentes. US storm não identifica por si um fenômeno/local; há conteúdo sobre alertas e previsão. GB rugby nations championship e mosconi cup 2026 permanecem pistas não apuradas; não confundir o primeiro com o guia existente de rugby league nem a segunda com snooker. Buscas de ingressos, exames e streaming exigiriam fontes atuais de acesso/data/território. Consultas sobre saúde, conflitos, política, Justiça, finanças e pessoas não viraram alegações, resultados ou recomendações; nenhuma escalação, placar ou cotação foi inferida.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261127-1854-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 30 novembro, 14:55 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-11-30T14:56:16.704399+00:00 a 2026-11-30T14:56:22.362061+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-11-30T14:56:18.600Z a 2026-11-30T14:56:22.339Z; 72 artigos existentes. GTA, críquete, chuva e terremotos têm sobreposição potencial com guias existentes; US mexico earthquake e BR zona de convergência do atlântico sul não confirmam evento, perigo local ou alerta. Consultas de futebol Sub-17 não identificam por si a competição/gênero e não devem ser confundidas com o guia feminino já publicado. Ofertas de café e compras exigiriam termos e território atuais; streaming exigiria fonte oficial de produção/catálogo. Consultas de conflitos, política, finanças, loteria e pessoas não viraram alegações, recomendações, resultados ou notícias.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar 403; o bloqueio é o já conhecido. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261130-1455-research.json, -research.log e -run.json; acesso e conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
