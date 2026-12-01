@@ -681,6 +681,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-01T14:58:58.830894+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar 403; bloqueio conhecido, sem novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-1458-research.json, -research.log e -run.json; acesso e conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 1 dezembro, 21:02 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-01T21:03:06.395603+00:00 a 2026-12-01T21:03:12.260417+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-01T21:03:08.309Z a 2026-12-01T21:03:12.237Z; 72 artigos existentes. Futebol tem guias existentes, mas consultas sobre copas nacionais e confrontos atuais não confirmam horários, escalações ou resultados; Europa–Rayo não é o Getafe–Rayo publicado, e Sub-20 não é o guia do Mundial feminino Sub-17. Violent Night 2 e PlayStation permanecem pistas não apuradas; não confirmam estreia, anúncio ou disponibilidade. Termos genéricos como boat, singer e deep sea não identificam uma notícia verificável. Consultas de saúde, combustíveis, ações, política, crimes e pessoas não viraram aconselhamento, cotações, alegações ou notícias.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 de 1 dezembro às 14:58 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-2102-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
