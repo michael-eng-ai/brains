@@ -669,6 +669,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-01T02:55:14.428031+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de acesso desde o 403 de 30 novembro às 14:56 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-0254-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 1 dezembro, 08:51 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-01T08:52:45.524996+00:00 a 2026-12-01T08:52:50.001531+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-01T08:52:47.031Z a 2026-12-01T08:52:49.977Z; 72 artigos existentes. El Niño, tempo e críquete têm sobreposição potencial com guias existentes; nenhuma ocorrência, alerta ou resultado foi inferido. O Mundial de dardos não deve ser confundido com o guia do Grand Slam; ISU Grand Prix Final permanece pista sem agenda apurada. BR greve de onibus não confirma paralisação/local, e GB netflix fine michelangelo david joke não confirma sanção. Voos, ingressos, exames e ofertas exigiriam fontes atuais de data/território. Consultas de saúde, salários, índices financeiros, política, violência e pessoas não viraram aconselhamento, cotações, alegações ou notícias.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de acesso desde o 403 de 30 novembro às 14:56 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-0851-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
