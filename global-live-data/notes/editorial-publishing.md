@@ -675,6 +675,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-01T08:52:45.524996+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de acesso desde o 403 de 30 novembro às 14:56 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-0851-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 1 dezembro, 14:58 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-01T14:58:58.830894+00:00 a 2026-12-01T14:59:03.987594+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-01T14:59:00.820Z a 2026-12-01T14:59:03.946Z; 72 artigos existentes. Snooker, tênis e críquete têm guias existentes; consultas de atletas não estabelecem escalações, transferências ou resultados. Kirby nos EUA/Japão, Pantone no Brasil e Copa del Rey de baloncesto na Espanha permanecem pistas não apuradas; não confirmam lançamento, escolha de cor ou calendário. FPL não é o guia existente da Premier League, e a copa espanhola de basquete não é a NBA/NCAA. TV, streaming e aeroporto exigiriam fontes atuais de data/território. Consultas de saúde, pensões, finanças, política, conflitos, Justiça e pessoas não viraram aconselhamento, alegações ou notícias.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar 403; bloqueio conhecido, sem novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-1458-research.json, -research.log e -run.json; acesso e conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 

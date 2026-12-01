@@ -1128,6 +1128,12 @@ Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A 
 
 Curl com TLS válido confirmou PT/EN/ES HTTP200 em 2026-12-01T08:52:48.077835+00:00, idiomas/H1/títulos correspondentes, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261201-0851-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
 
+### Rechecagem editorial em 1 dezembro, rodada 14:58 UTC
+
+Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. Uma consulta somente leitura get_deployment ao dpl_9iy9ofzrba7ura2YCidbiXq2jRHq no time existente team_8NUjoLYqEkB4MeVn0EUWpALZ, com informação Git solicitada, retornou HTTP403/forbidden novamente; recibo registrado em 2026-12-01T14:58:58.706133+00:00. Production/Ready/source SHA continuam sem confirmação direta. Não houve resposta nova à solicitação anterior de acesso, nova tentativa CLI/fallback nativo, novo consentimento, credencial ou deploy. Recibo sem credenciais: /tmp/gld-editorial-20261201-1458-access.json.
+
+Curl com TLS válido confirmou PT/EN/ES HTTP200 em 2026-12-01T14:59:19.942501+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261201-1458-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
