@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-11-30"
+atualizado: "2026-12-01"
 ---
 
 # Publicacao editorial
@@ -662,6 +662,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-11-30T20:54:34.538723+00:00 a 2026-11-30T20:54:39.680335+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-11-30T20:54:36.638Z a 2026-11-30T20:54:39.658Z; 72 artigos existentes. GTA, previsão de inverno, terremotos e NHL têm sobreposição potencial com guias existentes. A busca de DLC não confirma anúncio; a de terremoto no Alasca não confirma ocorrência ou impacto. Sub-17 não deve ser confundido com o guia feminino; Getafe–Espanyol não é o antigo Getafe–Rayo. Spotify Wrapped permanece pista sem confirmação de lançamento; TV, aeroporto, ofertas e ingressos exigiriam fontes de data/território. Consultas políticas, financeiras, sobre conflitos, pessoas e menores não viraram alegações, resultados ou recomendações.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de acesso desde o 403 da rodada anterior; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261130-2053-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 1 dezembro, 02:54 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-01T02:55:14.428031+00:00 a 2026-12-01T02:55:18.324023+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-01T02:55:15.904Z a 2026-12-01T02:55:18.302Z; 72 artigos existentes. NBA/NFL, críquete e tempo têm sobreposição potencial com guias existentes; nenhuma escalação, placar, ocorrência meteorológica ou alerta foi inferido. US apple pay down é apenas uma consulta, sem confirmação de indisponibilidade. Termos genéricos de GB não identificam por si um evento. Ingressos, aeroporto, TV e ofertas exigiriam fontes atuais de data/território; consultas de benefícios sociais, tributação, seguros, política, violência e pessoas não viraram aconselhamento, alegações ou notícias.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem mudança de acesso desde o 403 de 30 novembro às 14:56 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261201-0254-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.

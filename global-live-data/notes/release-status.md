@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Evidencias de merge, CI e publicacao Vercel."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-11-30"
+atualizado: "2026-12-01"
 ---
 
 # Estado da entrega
@@ -1115,6 +1115,12 @@ Curl com TLS válido confirmou PT/EN/ES HTTP200 em 2026-11-30T14:56:43.509242+00
 Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A última resposta direta observada permanece o HTTP403 de 14:56 UTC, registrado acima. Sem resposta nova à solicitação de acesso, Production/Ready/source SHA da PR94 continuam pendentes; MCP/CLI/fallback nativo não repetidos nesta rodada. Nenhum novo resultado 403, consentimento, credencial ou deploy.
 
 Curl com TLS válido confirmou PT/EN/ES HTTP200 em 2026-11-30T20:54:37.174365+00:00, idiomas/H1/títulos correspondentes, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261130-2053-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
+
+### Rechecagem editorial em 1 dezembro, rodada 02:54 UTC
+
+Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A última resposta direta observada permanece o HTTP403 de 30 novembro às 14:56 UTC. Sem resposta nova à solicitação de acesso, Production/Ready/source SHA da PR94 continuam pendentes; MCP/CLI/fallback nativo não repetidos nesta rodada. Nenhum novo resultado 403, consentimento, credencial ou deploy.
+
+Curl com TLS válido confirmou PT/EN/ES HTTP200 em 2026-12-01T02:55:16.661912+00:00, idiomas/H1/títulos correspondentes, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261201-0254-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
