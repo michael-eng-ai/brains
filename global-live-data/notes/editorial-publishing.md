@@ -699,6 +699,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-02T09:17:18.255814+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 de 1 dezembro às 14:58 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-0916-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 2 dezembro, 15:20 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-02T15:21:07.878760+00:00 a 2026-12-02T15:21:12.992172+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-02T15:21:09.821Z a 2026-12-02T15:21:12.975Z; 72 artigos existentes, catálogo sem alterações. Consultas de futebol/críquete/motorsport exigiriam apuração própria e não confirmam resultados, posições, rumores ou escalações; os guias existentes foram conferidos para evitar duplicação. Alerta laranja, eclipse, Apple Music Replay, Tomorrowland e museu permanecem pistas não apuradas, sem alerta local, anúncio, data ou disponibilidade confirmados. Busca de integrações Home Assistant não autoriza integração ou serviço novo. Consultas de Justiça, política, finanças, saúde e pessoas não viraram aconselhamento, alegações ou notícias; termos genéricos de países/transporte não identificam por si uma pauta pronta.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-1520-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 

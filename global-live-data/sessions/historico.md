@@ -358,6 +358,8 @@ atualizado: "2026-12-02"
 
 - 2026-12-02 15:10 UTC: rodada TSE, captura única às 15:11 UTC, saída 1/blocked pelo mesmo motivo AP; sete JSON/datas e candidato antigo preservados. Exports 2026/2022 HTTP200 e iguais aos canônicos às 15:11:46 UTC; main/origin limpas 6a7a03d, branch vazia removida. Sem release/testes repetidos ou novidade acionável. [[2026-11-17-tse-ap-retention-blocked]], [[brazil-election-comparison]].
 
+- 2026-12-02, editorial 15:20 UTC: pesquisa única às 15:21 UTC, saída 0, seis mercados ready e 72 artigos existentes. Nenhuma pauta nova enquanto Focus aguarda Ready direto; uma rechecagem somente leitura do deployment exato voltou a retornar 403. Sem CLI/fallback, novo consentimento ou credenciais. PT/EN/ES 200 e mesmo deployment ID às 15:21:08 UTC; main limpa 6a7a03d, históricos/datas intactos. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]].
+
 ## Conexoes
 - [[2026-11-25-tse-timeout-blocked]] - Captura expirada e preservação verificada.
 
