@@ -693,6 +693,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-02T03:11:15.630935+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 de 1 dezembro às 14:58 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-0310-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 2 dezembro, 09:16 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-02T09:17:18.255814+00:00 a 2026-12-02T09:17:22.522448+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-02T09:17:19.951Z a 2026-12-02T09:17:22.503Z; 72 artigos existentes. Neve, vento, terremotos, placares NBA, críquete e beisebol já têm guias de leitura; buscas de atletas/confrontos não confirmam escalações ou resultados. Spotify Wrapped, Hunting Wives, Mad Cool, Christmas Jumper Day e consultas de jogos/teatro permanecem pistas não apuradas: nenhum horário, estreia, anúncio ou disponibilidade confirmados. Consultas de sintomas, medicamentos, loteria, finanças, política, acidentes e pessoas não viraram aconselhamento, resultados ou alegações. Termos genéricos de rádio/transporte não identificam por si uma pauta pronta.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 de 1 dezembro às 14:58 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-0916-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
