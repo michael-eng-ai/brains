@@ -705,6 +705,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-02T15:21:07.878760+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-1520-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
 
+## Rodada de 2 dezembro, 21:24 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-02T21:25:15.229959+00:00 a 2026-12-02T21:25:19.566506+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-02T21:25:16.838Z a 2026-12-02T21:25:19.550Z; 72 artigos existentes, catálogo sem alterações. Predominam consultas de futebol: guias de tabela, jogos pendentes, placares e calendário já existem; buscas por atletas/confrontos não confirmam escalações, posições ou resultados. Star Wars: Starfighter, State of Decay 3, The Crown, Movistar+ e premiação permanecem pistas não apuradas, sem data, anúncio ou disponibilidade confirmados. Consultas de tempo local não confirmam alerta nem ampliam as 42 cidades; consultas de ações/benefícios, guerra, política, votação e pessoas não viraram aconselhamento, resultados ou alegações.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 2 dezembro 15:20 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-2124-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 

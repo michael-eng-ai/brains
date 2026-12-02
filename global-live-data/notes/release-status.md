@@ -1158,6 +1158,12 @@ Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. Um
 
 Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-02T15:21:08.356832+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e mesmo deployment ID. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261202-1520-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
 
+### Rechecagem editorial em 2 dezembro, rodada 21:24 UTC
+
+Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A última resposta direta observada permanece o HTTP403 da rodada de 2 dezembro 15:20 UTC. Sem resposta nova à solicitação de acesso, Production/Ready/source SHA da PR94 continuam pendentes; MCP/CLI/fallback nativo não repetidos nesta rodada. Nenhum novo resultado 403, consentimento, credencial ou deploy.
+
+Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-02T21:25:15.592192+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261202-2124-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
