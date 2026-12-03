@@ -717,6 +717,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-03T03:29:01.998275+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 2 dezembro 15:20 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-0328-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 3 dezembro, 09:31 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-03T09:31:55.641378+00:00 a 2026-12-03T09:31:59.545390+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-03T09:31:57.137Z a 2026-12-03T09:31:59.522Z; 72 artigos existentes, catálogo sem alterações. Radar, tempo local, El Niño, basquete, críquete e motorsport foram comparados aos guias existentes; nenhuma busca confirma previsão, resultado ou classificação. Gaia DR4, NASA, Nikon Z70, canções de Natal e entretenimento permanecem pistas não apuradas, sem lançamento, anúncio ou disponibilidade confirmados. Consultas sobre alegações judiciais, ataque cibernético, dinheiro desaparecido, saúde/medicamento, loteria, criptomoedas, ações e pessoas não viraram aconselhamento, resultados ou notícias. Termos genéricos de tecnologia, escolas, países ou transporte não identificam por si uma pauta pronta.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 2 dezembro 15:20 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-0931-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
