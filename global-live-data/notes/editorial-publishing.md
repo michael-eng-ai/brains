@@ -729,6 +729,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-03T15:32:30.457141+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-1532-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
 
+## Rodada de 3 dezembro, 21:31 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-03T21:32:00.727951+00:00 a 2026-12-03T21:32:05.253626+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-03T21:32:02.394Z a 2026-12-03T21:32:05.239Z; 72 artigos existentes, catálogo sem alterações. GTA VI, El Niño, futebol, tênis, snooker e basquete foram comparados aos guias existentes; buscas por atletas não confirmam escalação, resultado ou disponibilidade. YouTube TV, MobLand, Iron Man, Orgulho e Preconceito, Trinity, Violent Night 2 e programas de entretenimento permanecem pistas não apuradas, sem estreia, anúncio, preço ou catálogo regional confirmados. Tempestades/inundações, alegações judiciais, segurança pública, impostos/benefícios, pensões, loteria, câmbio e pessoas não viraram alerta, aconselhamento, resultados ou alegações. Termos genéricos de veículos, baterias, transporte e tecnologia não identificam por si uma pauta pronta.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 3 dezembro 15:32 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-2131-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
