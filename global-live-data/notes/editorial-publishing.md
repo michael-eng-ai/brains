@@ -723,6 +723,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-03T09:31:55.641378+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 2 dezembro 15:20 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-0931-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 3 dezembro, 15:32 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-03T15:32:30.457141+00:00 a 2026-12-03T15:32:35.463461+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-03T15:32:32.457Z a 2026-12-03T15:32:35.445Z; 72 artigos existentes, catálogo sem alterações. Futebol sub-17, arbitragem, críquete, tênis e snooker foram comparados aos guias existentes; nenhuma busca confirma resultado, escalação, gênero de competição ou classificação. Ella Langley, Jonas Brothers, Pink Floyd, Galaxy S27 e programação de cinema/anime permanecem pistas não apuradas, sem anúncio, estreia, disponibilidade ou especificação confirmados. Consultas de impostos/benefícios, investimentos, loteria, saúde, crimes, política e pessoas não viraram aconselhamento, resultados ou alegações. Menções a familiares ou crianças não geram cobertura de vida privada.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-1532-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 

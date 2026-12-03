@@ -1176,6 +1176,12 @@ Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A 
 
 Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-03T09:32:15.336015+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261203-0931-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
 
+### Rechecagem editorial em 3 dezembro, rodada 15:32 UTC
+
+Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. Uma chamada MCP get_deployment somente leitura para dpl_9iy9ofzrba7ura2YCidbiXq2jRHq, time team_8NUjoLYqEkB4MeVn0EUWpALZ e withGitRepoInfo=true, retornou HTTP403/forbidden no escopo michael-eng-ais-projects. Recibo do resultado registrado em 2026-12-03T15:32:54.204314+00:00, /tmp/gld-editorial-20261203-1532-vercel.json. Não é confirmação de Production/Ready/source SHA; sem resposta nova à solicitação de acesso, CLI/fallback nativo, credencial, consentimento ou deploy repetidos.
+
+Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-03T15:32:54.926543+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e mesmo deployment ID. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261203-1532-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
