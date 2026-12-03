@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-02"
+atualizado: "2026-12-03"
 ---
 
 # Publicacao editorial
@@ -710,6 +710,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-02T21:25:15.229959+00:00 a 2026-12-02T21:25:19.566506+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-02T21:25:16.838Z a 2026-12-02T21:25:19.550Z; 72 artigos existentes, catálogo sem alterações. Predominam consultas de futebol: guias de tabela, jogos pendentes, placares e calendário já existem; buscas por atletas/confrontos não confirmam escalações, posições ou resultados. Star Wars: Starfighter, State of Decay 3, The Crown, Movistar+ e premiação permanecem pistas não apuradas, sem data, anúncio ou disponibilidade confirmados. Consultas de tempo local não confirmam alerta nem ampliam as 42 cidades; consultas de ações/benefícios, guerra, política, votação e pessoas não viraram aconselhamento, resultados ou alegações.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 2 dezembro 15:20 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261202-2124-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 3 dezembro, 03:28 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-03T03:29:01.998275+00:00 a 2026-12-03T03:29:06.337493+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-03T03:29:03.501Z a 2026-12-03T03:29:06.319Z; 72 artigos existentes, catálogo sem alterações. Consultas de NBA, Brasileirão, futebol e snooker foram comparadas aos guias existentes; buscas por atletas, confrontos ou acesso à Série A não confirmam resultados, promoções, escalações ou posições. Christmas with Snoop, John Wick e nomes do entretenimento permanecem pistas não apuradas, sem estreia ou disponibilidade confirmada. Consultas de impostos, energia, ações, política, guerra e pessoas não viraram aconselhamento, alegações ou notícias. Data center, business school e soberania digital não autorizam ampliar o produto.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 2 dezembro 15:20 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-0328-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
