@@ -741,6 +741,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-04T03:34:01.970167+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261204-0333-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
 
+## Rodada de 4 dezembro, 09:30 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-04T09:30:52.094885+00:00 a 2026-12-04T09:30:56.925183+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-04T09:30:53.618Z a 2026-12-04T09:30:56.908Z; 72 artigos existentes, catálogo sem alterações. GTA VI, NFL, futebol, críquete, chuva e Lua foram comparados aos guias existentes. Consultas genéricas nos EUA, como car, wallet, sun e river, não estabelecem um acontecimento verificável. Filmes, entretenimento, Comiket, tecnologia e espécies ameaçadas permanecem pistas não apuradas. Nomes de pessoas, transferência esportiva, causa de morte, coronavírus, greve e termos políticos não viraram alegações, resultados ou orientação; nenhuma escalação, lançamento ou interrupção de serviço foi presumida.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 4 dezembro 03:33 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261204-0930-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
