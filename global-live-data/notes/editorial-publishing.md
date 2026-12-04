@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-03"
+atualizado: "2026-12-04"
 ---
 
 # Publicacao editorial
@@ -734,6 +734,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-03T21:32:00.727951+00:00 a 2026-12-03T21:32:05.253626+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-03T21:32:02.394Z a 2026-12-03T21:32:05.239Z; 72 artigos existentes, catálogo sem alterações. GTA VI, El Niño, futebol, tênis, snooker e basquete foram comparados aos guias existentes; buscas por atletas não confirmam escalação, resultado ou disponibilidade. YouTube TV, MobLand, Iron Man, Orgulho e Preconceito, Trinity, Violent Night 2 e programas de entretenimento permanecem pistas não apuradas, sem estreia, anúncio, preço ou catálogo regional confirmados. Tempestades/inundações, alegações judiciais, segurança pública, impostos/benefícios, pensões, loteria, câmbio e pessoas não viraram alerta, aconselhamento, resultados ou alegações. Termos genéricos de veículos, baterias, transporte e tecnologia não identificam por si uma pauta pronta.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 3 dezembro 15:32 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261203-2131-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 4 dezembro, 03:33 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-04T03:34:01.970167+00:00 a 2026-12-04T03:34:11.085920+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-04T03:34:03.707Z a 2026-12-04T03:34:11.063Z; 72 artigos existentes, catálogo sem alterações. Leads de NBA, NFL, futebol, xadrez e críquete foram comparados aos guias de placar, regras e disponibilidade existentes. Nomes de atletas não comprovam escalação, lesão, transferência ou resultado. Avengers, ViX, Entre tierras, Cannes e artistas permanecem pistas não apuradas, sem elenco, lançamento ou catálogo regional confirmados. Guerra, cyberattack, crime organizado, alegações políticas/judiciais, infecção e loteria não viraram notícias, alertas, orientação médica ou resultados. Gemini AI, iqoo 16s, veículos, comércio e termos genéricos não identificam sozinhos uma pauta pronta.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261204-0333-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.

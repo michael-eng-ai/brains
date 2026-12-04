@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Evidencias de merge, CI e publicacao Vercel."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-12-03"
+atualizado: "2026-12-04"
 ---
 
 # Estado da entrega
@@ -1187,6 +1187,12 @@ Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas 
 Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A última resposta direta observada permanece o HTTP403 da rodada de 3 dezembro 15:32 UTC. Sem resposta nova à solicitação de acesso, Production/Ready/source SHA da PR94 continuam pendentes; MCP/CLI/fallback nativo não repetidos nesta rodada. Nenhum novo resultado 403, consentimento, credencial ou deploy.
 
 Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-03T21:32:18.951683+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261203-2131-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
+
+### Rechecagem editorial em 4 dezembro, rodada 03:33 UTC
+
+Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. Uma chamada MCP somente leitura get_deployment para dpl_9iy9ofzrba7ura2YCidbiXq2jRHq e equipe existente, com informações Git solicitadas, retornou HTTP403/forbidden no GET /v13/deployments/{idOrUrl}. Recibo /tmp/gld-editorial-20261204-0333-vercel.json, registrado em 2026-12-04T03:34:01.969992+00:00. Production/Ready/source SHA da PR94 continuam pendentes; nenhum CLI/fallback nativo, novo consentimento, credencial ou deploy.
+
+Curl com TLS válido confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-04T03:34:37.262021+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e mesmo deployment ID. Sete JSON históricos mantiveram hashes/mtimes; árvore do produto limpa. Recibo /tmp/gld-editorial-20261204-0333-public.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
