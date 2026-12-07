@@ -759,6 +759,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-07T13:40:32.143717+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261207-1339-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
 
+## Rodada de 7 dezembro, 19:34 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-07T19:35:12.186108+00:00 a 2026-12-07T19:35:16.244634+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-07T19:35:13.844Z a 2026-12-07T19:35:16.184Z; mesmos 72 artigos da pesquisa 13:39 UTC, catálogo sem alterações. Futebol, basquete universitário, críquete e streaming foram comparados aos guias existentes. Fiorentina/Cagliari, Sevilla/Málaga e FA Cup são pistas recorrentes em vários mercados, sem comprovar data, horário, resultado ou classificação. Consultas sobre versões de software automotivo, opções de bateria, entretenimento e jogos permanecem sem apuração primária. Termos de sepultamento, aeronave, política, fiscalidade, eleições e nomes de pessoas não foram convertidos em causas, incidentes, resultados ou aconselhamento.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261207-1934-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
