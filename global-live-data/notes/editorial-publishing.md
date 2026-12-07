@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-04"
+atualizado: "2026-12-07"
 ---
 
 # Publicacao editorial
@@ -752,6 +752,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-04T15:32:02.852582+00:00 a 2026-12-04T15:32:07.591908+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-04T15:32:04.740Z a 2026-12-04T15:32:07.575Z; 72 artigos existentes, catálogo sem alterações. Leads de GTA VI, futebol, críquete, automobilismo e meteoros foram comparados ao catálogo. Geminid meteor shower e Abu Dhabi Grand Prix permanecem pistas para apuração futura; nenhuma data, horário, resultado ou condição de observação foi presumida. Al-Ahli aparece em vários mercados, sem comprovar partida, placar ou escalação. Shelter in place Minneapolis, alegações contra pessoas, transferências, finanças/criptomoedas e segurança digital não viraram alertas, acusações ou aconselhamento. Filmes, música, educação, veículos e televisão seguem sem pauta apurada.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261204-1531-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
+
+## Rodada de 7 dezembro, 13:39 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-07T13:40:32.143717+00:00 a 2026-12-07T13:40:36.438610+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-07T13:40:33.737Z a 2026-12-07T13:40:36.390Z; 72 artigos existentes, catálogo sem alterações. GTA VI, futebol, tênis, automobilismo, críquete e tempestades foram comparados aos guias existentes. Golden Globes/globos de oro aparecem em GB/ES e permanecem pistas sem apuração; nenhuma indicação, vencedor, data ou horário foi presumido. Consultas sobre Exchange zero day, bandeira a meio mastro, protesto, transporte, benefícios e pessoas não viraram incidentes confirmados, causas, alertas ou aconselhamento. Entretenimento, exposições, educação e tecnologia permanecem sem pauta apurada.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Uma rechecagem somente leitura do deployment exato voltou a retornar HTTP403; sem CLI/fallback, novo consentimento ou credenciais. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261207-1339-research.json, -research.log e -run.json; conferência pública/acesso em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
