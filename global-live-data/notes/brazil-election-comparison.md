@@ -455,6 +455,12 @@ Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse
 
 Sete JSON/datas e candidato antigo preservados por hashes/mtimes; lock ausente, staging igual ao anterior e diretórios preexistentes preservados. Exports 2026/2022 HTTP200 e integralmente iguais aos canônicos, incluindo proveniência/datas, concluídos em 2026-12-07T13:38:10.435973+00:00; normalizada somente a ordem dos recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos e RO/AP publicados. Main/origin limpas, branch vazia removida; sem commit/PR/deploy do produto ou suites/UI/CI/Ready repetidos. Nenhuma nova ação necessária; gates/timeouts/cadência intactos, sem download adicional após a falha. Recibos /tmp/gld-tse-20261207-1336-before.json, -run.json, -refresh.log, -verification.json e -public.json. [[2026-11-17-tse-ap-retention-blocked]].
 
+## Rechecagem de 7 dezembro, 19:37 UTC
+
+Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse-refresh-20261207-1937. Uma execução `npm run history:refresh:tse -- --apply`, Node v24.22.1/Python 3.12.4, de 2026-12-07T19:38:22.046417+00:00 a 2026-12-07T19:38:27.488647+00:00. Saída 1; relatório `blocked` em 2026-12-07T19:38:27.453Z, motivo integralmente igual ao anterior: `Previously published selections lost or inconsistent: [(6, 'AP', 1), (7, 'AP', 1)]`. Guards conferidos em scripts/refresh-tse.py:58-83 e scripts/import-tse-history.py:116-130; permanece a impossibilidade de distinguir ausência original de exclusão por soma divergente neste relatório. Sem novos totais/identidades/hashes e sem causa externa estabelecida. Não é changed=false; candidato antigo não é nova captura.
+
+Sete JSON/datas e candidato antigo intactos por hashes/mtimes; lock ausente, staging preexistente preservado. Exports 2026/2022 HTTP200 e iguais aos canônicos, incluindo proveniência/datas, em 2026-12-07T19:38:59.960003+00:00, normalizada apenas a ordem de recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos e AP/RO. Main/origin limpas, branch vazia removida; sem novo download, commit/PR/deploy do produto, suites/UI/CI/Ready ou mudança de gates/cadência/escopo. Recibos /tmp/gld-tse-20261207-1937-before.json, -run.json, -refresh.log, -verification.json e -public.json. Nenhuma novidade acionável; [[2026-11-17-tse-ap-retention-blocked]].
+
 ## Conexoes
 - [[2026-11-25-tse-timeout-blocked]] - Timeout sem perda dos dados publicados.
 
