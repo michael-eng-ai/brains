@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-07"
+atualizado: "2026-12-08"
 ---
 
 # Publicacao editorial
@@ -764,6 +764,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-07T19:35:12.186108+00:00 a 2026-12-07T19:35:16.244634+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-07T19:35:13.844Z a 2026-12-07T19:35:16.184Z; mesmos 72 artigos da pesquisa 13:39 UTC, catálogo sem alterações. Futebol, basquete universitário, críquete e streaming foram comparados aos guias existentes. Fiorentina/Cagliari, Sevilla/Málaga e FA Cup são pistas recorrentes em vários mercados, sem comprovar data, horário, resultado ou classificação. Consultas sobre versões de software automotivo, opções de bateria, entretenimento e jogos permanecem sem apuração primária. Termos de sepultamento, aeronave, política, fiscalidade, eleições e nomes de pessoas não foram convertidos em causas, incidentes, resultados ou aconselhamento.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261207-1934-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 8 dezembro, 01:49 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-08T01:50:02.333148+00:00 a 2026-12-08T01:50:06.894851+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-08T01:50:03.921Z a 2026-12-08T01:50:06.815Z; mesmos 72 artigos da pesquisa de 7 dezembro 19:34 UTC, catálogo sem alterações. NBA, NFL, NHL, críquete e futebol foram comparados aos guias existentes. Pelicans/Warriors, Seahawks/Cowboys e Bulls/Nets aparecem em vários mercados; não comprovam data, horário, escalação ou resultado. Avengers/Doomsday e The Game Awards 2026 permanecem pistas não apuradas, sem data de lançamento, indicação ou vencedor presumidos. Orçamento, bankruptcy, petróleo, tarifas, política, saúde, conflitos e nomes de pessoas não foram convertidos em notícias, alegações, orientação ou resultados de loteria.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261208-0149-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.

@@ -3,7 +3,7 @@ tipo: "historico"
 projeto: "global-live-data"
 resumo: "Linha do tempo com evidencias e limites das sessoes."
 tags: ["global-live-data", "historico"]
-atualizado: "2026-12-07"
+atualizado: "2026-12-08"
 ---
 
 # Historico
@@ -399,6 +399,8 @@ atualizado: "2026-12-07"
 - 2026-12-07, editorial 19:34 UTC: pesquisa única às 19:35 UTC, saída 0, seis mercados ready e 72 artigos existentes. Nenhuma pauta nova enquanto Focus aguarda Ready direto; sem resposta nova de acesso, MCP/CLI/fallback não repetidos. PT/EN/ES 200 e mesmo deployment ID às 19:35:12 UTC; main limpa 6a7a03d, históricos/datas intactos. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]].
 
 - 2026-12-07 19:37 UTC: rodada TSE, captura única às 19:38 UTC, saída 1/blocked pelo mesmo motivo AP; sete JSON/datas e candidato antigo preservados. Exports 2026/2022 HTTP200 e iguais aos canônicos às 19:38:59 UTC; main/origin limpas 6a7a03d, branch vazia removida. Sem release/testes repetidos ou novidade acionável. [[2026-11-17-tse-ap-retention-blocked]], [[brazil-election-comparison]].
+
+- 2026-12-08, editorial 01:49 UTC: pesquisa única às 01:50 UTC, saída 0, seis mercados ready e 72 artigos existentes. Nenhuma pauta nova enquanto Focus aguarda Ready direto; sem resposta nova de acesso, MCP/CLI/fallback não repetidos. PT/EN/ES 200 e mesmo deployment ID às 01:50:02 UTC; main limpa 6a7a03d, históricos/datas e catálogo intactos. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]].
 
 ## Conexoes
 - [[2026-11-25-tse-timeout-blocked]] - Captura expirada e preservação verificada.
