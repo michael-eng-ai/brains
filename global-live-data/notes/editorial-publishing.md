@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-08"
+atualizado: "2026-12-09"
 ---
 
 # Publicacao editorial
@@ -788,6 +788,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-08T19:57:37.459582+00:00 a 2026-12-08T19:57:42.047756+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-08T19:57:39.029Z a 2026-12-08T19:57:42.011Z; mesmos 72 artigos da pesquisa 13:49 UTC, catálogo sem alterações. Futebol/Champions League, futebol americano, streaming e TV foram comparados aos guias existentes. Barcelona/Manchester City, Manchester United/RB Leipzig, Aston Villa/PSG e AEK/Galatasaray aparecem em múltiplos mercados; as consultas não confirmam calendário, escalações ou resultados. Walter Camp Award e Avengers Doomsday cast seguem como pistas não apuradas, sem vencedor, elenco ou estreia presumidos. Nomes de pessoas, organized crime, Taiwan/desaparecimento e o termo ambíguo vanguard não viraram alegações, notícias confirmadas ou aconselhamento.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261208-1954-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 9 dezembro, 01:54 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-09T01:55:16.265435+00:00 a 2026-12-09T01:55:20.865104+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-09T01:55:17.978Z a 2026-12-09T01:55:20.836Z; mesmos 72 artigos da pesquisa de 8 dezembro 19:54 UTC, catálogo sem alterações. Basquete, futebol, críquete, hóquei, jogos e entretenimento foram comparados aos guias existentes. Hawks/Celtics, Millonarios/Deportivo Cali e Austrália/Nova Zelândia aparecem em vários mercados; não comprovam calendário, escalação ou resultado. GTA VI, Cyberpunk 2077, Jumanji e The Town permanecem pistas não apuradas, sem lançamento, atualização ou programação presumidos. Termos sobre ataque de tubarão, suspeito, bribery, autoridades, aposentadoria antecipada, ações e loteria não foram transformados em incidentes confirmados, alegações, aconselhamento ou resultados.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261209-0154-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
