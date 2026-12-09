@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Comparacao oficial Brasil 2026/2022, Senado e quarentena de divergencias TSE."
 tags: [global-live-data, eleicoes, historico, qualidade]
-atualizado: "2026-12-08"
+atualizado: "2026-12-09"
 ---
 
 # Comparacao de eleicoes brasileiras
@@ -484,6 +484,12 @@ Sete JSON/datas e candidato antigo intactos por hashes/mtimes; lock ausente, sta
 Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse-refresh-20261208-2221. Uma execução `npm run history:refresh:tse -- --apply`, Node v24.22.1/Python 3.12.4, de 2026-12-08T22:22:31.356019+00:00 a 2026-12-08T22:22:37.633993+00:00. Saída 1; relatório `blocked` em 2026-12-08T22:22:37.569Z, motivo integralmente igual ao anterior: `Previously published selections lost or inconsistent: [(6, 'AP', 1), (7, 'AP', 1)]`. Guards conferidos em scripts/refresh-tse.py:58-83 e scripts/import-tse-history.py:116-130; permanece a impossibilidade de distinguir ausência original de exclusão por soma divergente neste relatório. Sem novos totais/identidades/hashes no relatório e sem causa externa estabelecida. Não é changed=false; candidato antigo não é nova captura.
 
 Sete JSON/datas e candidato antigo intactos por hashes/mtimes; lock ausente, staging preexistente preservado. Exports 2026/2022 HTTP200 e iguais aos canônicos, incluindo proveniência/datas, em 2026-12-08T22:23:07.139936+00:00, normalizada apenas a ordem de recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos e AP/RO. Main/origin limpas, branch vazia removida; sem download adicional, commit/PR/deploy do produto, suites/UI/CI/Ready ou mudança de gates/cadência/escopo. Recibos /tmp/gld-tse-20261208-2221-before.json, -run.json, -refresh.log, -verification.json e -public.json. Nenhuma novidade acionável; [[2026-11-17-tse-ap-retention-blocked]].
+
+## Rechecagem de 9 dezembro, 04:23 UTC
+
+Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse-refresh-20261209-0423. Uma execução `npm run history:refresh:tse -- --apply`, Node v24.22.1/Python 3.12.4, de 2026-12-09T04:24:27.433050+00:00 a 2026-12-09T04:24:32.965192+00:00. Saída 1; relatório `blocked` em 2026-12-09T04:24:32.931Z, motivo integralmente igual ao anterior: `Previously published selections lost or inconsistent: [(6, 'AP', 1), (7, 'AP', 1)]`. Guards conferidos em scripts/refresh-tse.py:58-83 e scripts/import-tse-history.py:116-130; permanece a impossibilidade de distinguir ausência original de exclusão por soma divergente neste relatório. Sem novos totais/identidades/hashes no relatório e sem causa externa estabelecida. Não é changed=false; candidato antigo não é nova captura.
+
+Sete JSON/datas e candidato antigo intactos por hashes/mtimes; lock ausente, staging preexistente preservado. Exports 2026/2022 HTTP200 e iguais aos canônicos, incluindo proveniência/datas, em 2026-12-09T04:24:57.490028+00:00, normalizada apenas a ordem de recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos e AP/RO. Main/origin limpas, branch vazia removida; sem download adicional, commit/PR/deploy do produto, suites/UI/CI/Ready ou mudança de gates/cadência/escopo. Recibos /tmp/gld-tse-20261209-0423-before.json, -run.json, -refresh.log, -verification.json e -public.json. Nenhuma novidade acionável; [[2026-11-17-tse-ap-retention-blocked]].
 
 ## Conexoes
 - [[2026-11-25-tse-timeout-blocked]] - Timeout sem perda dos dados publicados.

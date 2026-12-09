@@ -8,14 +8,14 @@ atualizado: "2026-12-09"
 
 # Estado atual
 
-Último handoff: [[2026-11-23-focus-editorial]], rodada de 9 dezembro 01:54 UTC, pesquisa e páginas públicas conferidas às 01:55 UTC.
+Último handoff: [[2026-11-17-tse-ap-retention-blocked]], rodada de 9 dezembro 04:23 UTC, captura concluída às 04:24 UTC e exports conferidos às 04:24:57 UTC.
 
 - Focus PT/EN/ES é o artigo 72; quatro referências BCB, exemplo fictício validado, Economy/câmbio existentes. [[editorial-publishing]].
 - PR94 integrada; main/origin 6a7a03d60717f3cb2b1db7226851aba6de5c70e3 limpas e árvore igual ao head. Ambos jobs PR/main passaram. Páginas públicas e data-dpl-id conferidos; falta confirmar diretamente Production/Ready/source SHA por acesso Vercel 403. Consentimento solicitado no chat; não criar outro artigo até resolver esta pendência de entrega. [[release-status]].
 - 101 unidades/lint/tipos/build/HTTP, 11 importações, 37 Chromium, seis leituras locais/três públicas e espanhol sem JS passaram. WebKit/Safari/carga/revisão humana não repetidos. [[validation-workflow]].
 - ops:check pontual 12:49:51 UTC: sete requests, nove feeds ready, saída 0. Não é garantia contínua. [[release-status]].
 - Editorial da rodada 9 dezembro 01:54 UTC: Pesquisa única às 01:55 UTC: saída 0, seis mercados ready e 72 artigos comparados. Main/origin limpas no mesmo SHA; nenhuma pauta nova enquanto Ready direto está pendente. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC, MCP/CLI/fallback não repetidos. PT/EN/ES 200, idiomas/H1/títulos/canonicals/CSP e mesmo deployment ID às 01:55:16 UTC; sete históricos/datas e catálogo intactos. Sem código/PR/deploy/suites novos; recibos em [[release-status]] e triagem em [[editorial-publishing]].
-- TSE em 8 dezembro: captura única concluída às 22:22 UTC, saída 1/blocked pelo mesmo motivo AP federal/estadual, turno 1, da rodada anterior. Não é atualização válida nem changed=false. Sete JSON/datas e candidato antigo intactos; lock/staging próprios limpos. Exports 2026/2022 iguais aos canônicos às 22:23:07 UTC; ambos turnos, RO e 2022 mantidos. Main/origin limpas 6a7a03d60717f3cb2b1db7226851aba6de5c70e3, branch vazia removida; sem release/testes repetidos ou nova ação necessária. Próxima captura apenas na cadência existente. [[2026-11-17-tse-ap-retention-blocked]], [[brazil-election-comparison]].
+- TSE em 9 dezembro: captura única concluída às 04:24 UTC, saída 1/blocked pelo mesmo motivo AP federal/estadual, turno 1, da rodada anterior. Não é atualização válida nem changed=false. Sete JSON/datas e candidato antigo intactos; lock/staging próprios limpos. Exports 2026/2022 iguais aos canônicos às 04:24:57 UTC; ambos turnos, RO e 2022 mantidos. Main/origin limpas 6a7a03d60717f3cb2b1db7226851aba6de5c70e3, branch vazia removida; sem release/testes repetidos ou nova ação necessária. Próxima captura apenas na cadência existente. [[2026-11-17-tse-ap-retention-blocked]], [[brazil-election-comparison]].
 - Next/eslint-config-next 16.4.5 da PR86 preservados; auditoria/dependências não repetidas ou alteradas nesta edição. Domínio, piloto de nomes e NBA preparada/desativada seguem separados. [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 - Nenhum serviço, conta, gasto, chave, anúncio, analytics, permissão de CI, frequência ou escopo novo. Servidor próprio 3102 encerrado.
 
