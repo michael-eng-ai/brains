@@ -795,6 +795,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-09T01:55:16.265435+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261209-0154-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 9 dezembro, 07:51 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-09T07:52:11.852221+00:00 a 2026-12-09T07:52:16.178276+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-09T07:52:13.461Z a 2026-12-09T07:52:16.150Z; mesmos 72 artigos da pesquisa 01:54 UTC, catálogo sem alterações. Futebol, críquete, jogos, TV e astronomia foram comparados aos guias existentes. Nancy Grace Roman Space Telescope, Injustice 3 e Fallout Shelter The Experiment seguem como pistas não apuradas, sem lançamento, disponibilidade ou descoberta presumidos. Consultas sobre salário mínimo, juros, ações, IPO, aforamiento, interim order, corrupção, míssil e nomes de pessoas não viraram valores confirmados, aconselhamento ou alegações. Termos ambíguos como 11, duck e snow não estabelecem pauta, local ou ocorrência. Nenhum placar, enquete ou resultado de loteria foi inferido.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261209-0751-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
