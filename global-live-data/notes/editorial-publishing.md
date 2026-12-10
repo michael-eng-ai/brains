@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-09"
+atualizado: "2026-12-10"
 ---
 
 # Publicacao editorial
@@ -812,6 +812,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-09T19:53:21.488970+00:00 a 2026-12-09T19:53:26.297997+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-09T19:53:23.252Z a 2026-12-09T19:53:26.236Z; mesmos 72 artigos da pesquisa 13:52 UTC, catálogo sem alterações. Futebol, TV/streaming, jogos e economia foram comparados aos guias existentes, incluindo Champions League, regras de tempo de jogo, GTA VI, disponibilidade de streaming e documentos FOMC. Consultas de partidas e jogadores não confirmam calendário, escalação ou placar. HBO Max, Max e TNT Sports não estabelecem direitos de transmissão, disponibilidade ou falha de serviço; men e internet são ambíguos. Consultas GTA 6 com março de 2027 ou update não foram tratadas como anúncio ou nova data. Prime rate, mortgage rates, títulos do Tesouro, Fed, índices e forex não viraram valores atuais, decisões confirmadas ou aconselhamento. Indenização e nomes de pessoas não geraram alegações ou orientação jurídica.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261209-1952-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 10 dezembro, 01:57 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-10T01:58:04.395435+00:00 a 2026-12-10T01:58:08.126268+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-10T01:58:05.931Z a 2026-12-10T01:58:08.096Z; mesmos 72 artigos da pesquisa de 9 dezembro 19:52 UTC, catálogo sem alterações. Hóquei, basquete universitário, golfe, futebol colombiano, TV/streaming e tempo foram comparados aos guias existentes. Consultas sobre partidas, esportistas, elencos e série de espionagem não confirmam resultados, contratação, título ou disponibilidade regional. Preço do ouro, Euro Stoxx 50, Nikkei 225, AVGO e tola não foram convertidos em cotações ou recomendação. Consultas sobre saúde, advertência/acusação e pessoas não viraram diagnósticos ou alegações. Windows, IIS, 2026 e termos ambíguos não estabelecem incidente; weather, Delhi weather e chuva não comprovam alerta ou condição atual.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261210-0157-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
