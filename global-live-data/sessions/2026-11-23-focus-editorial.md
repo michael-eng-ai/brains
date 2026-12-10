@@ -47,8 +47,8 @@ Pesquisa única às 16:59 UTC: saída 0, seis mercados ready e 72 artigos compar
 ## Rodada de 24 novembro, 23:17 UTC
 Pesquisa única às 23:18 UTC: saída 0, seis mercados ready e 72 artigos comparados. Main/origin limpas no mesmo SHA; nenhuma pauta nova enquanto Ready direto está pendente. Sem resposta nova de acesso, MCP/CLI/fallback não repetidos. PT/EN/ES 200, idiomas/H1/canonicals/CSP e mesmo deployment ID às 23:19:01 UTC; sete históricos/datas intactos. Sem código/PR/deploy/suites novos; recibos em [[release-status]] e triagem em [[editorial-publishing]].
 
-## Rodada mais recente, 10 dezembro 14:00 UTC
-Pesquisa única às 14:02 UTC: saída 0, seis mercados ready e 72 artigos comparados. Main/origin limpas no mesmo SHA; nenhuma pauta nova enquanto Ready direto está pendente. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC, MCP/CLI/fallback não repetidos. PT/EN/ES 200, idiomas/H1/títulos/canonicals/CSP e mesmo deployment ID às 14:02:02 UTC; sete históricos/datas e catálogo intactos. Sem código/PR/deploy/suites novos; recibos em [[release-status]] e triagem em [[editorial-publishing]].
+## Rodada mais recente, 10 dezembro 19:57 UTC
+Pesquisa única às 19:58 UTC: saída 0, seis mercados ready e 72 artigos comparados. Main/origin limpas no mesmo SHA; nenhuma pauta nova enquanto Ready direto está pendente. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC, MCP/CLI/fallback não repetidos. PT/EN/ES 200, idiomas/H1/títulos/canonicals/CSP e mesmo deployment ID às 19:58:21 UTC; sete históricos/datas e catálogo intactos. Sem código/PR/deploy/suites novos; recibos em [[release-status]] e triagem em [[editorial-publishing]].
 
 ## Conexoes
 - [[index]] - Mapa.
