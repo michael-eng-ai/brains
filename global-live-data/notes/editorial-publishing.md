@@ -825,6 +825,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-10T07:58:40.947882+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261210-0757-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 10 dezembro, 14:00 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-10T14:02:01.740250+00:00 a 2026-12-10T14:02:06.897493+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-10T14:02:03.863Z a 2026-12-10T14:02:06.867Z; mesmos 72 artigos da pesquisa 07:57 UTC, catálogo sem alterações. Futebol/ISL, beisebol, TV/streaming, festivais, tempo e indicadores econômicos foram comparados aos guias existentes. Economic calendar, CPI data today, US inflation data e referências japonesas a indicadores não estabelecem divulgação, horário ou valor atual; nenhuma recomendação de investimento foi preparada. Essence Festival 2027, especial de TV e Teledeporte não confirmam agenda, título oficial, ingresso ou transmissão. Consultas sobre vacinação, legislação, crime, autoridades e pessoas não viraram orientação ou alegações. Edinburgh weather e ciclone não comprovam alerta local. Portal, Hollywood, caixão, casamento e demais termos ambíguos não foram ligados a ocorrências específicas; nenhum resultado esportivo foi inferido.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261210-1400-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
