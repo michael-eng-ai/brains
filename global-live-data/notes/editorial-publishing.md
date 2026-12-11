@@ -843,6 +843,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-11T01:57:49.694205+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261211-0156-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 11 dezembro, 08:00 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-11T08:01:55.664552+00:00 a 2026-12-11T08:01:58.905380+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-11T08:01:57.097Z a 2026-12-11T08:01:58.832Z; mesmos 72 artigos da pesquisa anterior, catálogo sem alterações. NBA, críquete, tênis, neve, jogos e entretenimento foram comparados aos guias existentes de box score, overs, pontuação, probabilidade de neve, preload e streaming. Solo Leveling, Ace Attorney, KOTOR, Injustice 3 e outros títulos permanecem pistas; não foram atribuídos lançamentos, datas ou disponibilidade. Consultas sobre falecimento, vazamento, política, saúde ou acidentes não foram tratadas como fatos; cotações, hipotecas e benefícios não viraram valores, direitos ou recomendações. A busca sobre o telescópio James Webb não estabelece uma descoberta nova.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261211-0800-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
