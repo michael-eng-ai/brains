@@ -849,6 +849,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-11T08:01:55.664552+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261211-0800-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 11 dezembro, 14:02 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-11T14:03:05.343550+00:00 a 2026-12-11T14:03:09.603965+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-11T14:03:06.952Z a 2026-12-11T14:03:09.555Z; mesmos 72 artigos da pesquisa anterior, catálogo sem alterações. Tênis, futebol, esporte universitário, Fórmula 1, neve, alertas e entretenimento foram comparados aos guias existentes de pontuação, horários, rankings, previsão e streaming. Nenhum placar, transferência, punição esportiva, título mundial, estreia ou disponibilidade de episódio foi inferido. A consulta sobre Campo Grande não amplia o catálogo de cidades nem comprova condição local. Naufrágio, inundação, prisão, política, vistos e alegações sobre escolas não foram convertidos em fatos. INPC, investimento, folha salarial, hipoteca e licença de TV permanecem pistas sem valores, direitos ou aconselhamento estabelecidos.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261211-1402-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
