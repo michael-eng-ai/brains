@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Comparacao oficial Brasil 2026/2022, Senado e quarentena de divergencias TSE."
 tags: [global-live-data, eleicoes, historico, qualidade]
-atualizado: "2026-12-11"
+atualizado: "2026-12-15"
 ---
 
 # Comparacao de eleicoes brasileiras
@@ -551,7 +551,18 @@ Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse
 
 Sete JSON/datas e candidato antigo intactos por hashes/mtimes; lock ausente, staging preexistente preservado. Exports 2026/2022 HTTP200 e iguais aos canônicos, incluindo proveniência/datas, em 2026-12-11T16:38:34.983319+00:00, normalizada apenas a ordem de recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos e AP/RO. Main/origin limpas, branch vazia removida; sem download adicional, commit/PR/deploy do produto, suites/UI/CI/Ready ou mudança de gates/cadência/escopo. Recibos /tmp/gld-tse-20261211-1637-before.json, -run.json, -refresh.log, -verification.json e -public.json. Nenhuma novidade acionável; [[2026-11-17-tse-ap-retention-blocked]].
 
+## Mudança do bloqueio para Roraima em 15 dezembro, 13:26 UTC
+
+Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse-refresh-20261215-1326. Uma execução `npm run history:refresh:tse -- --apply`, Node v24.22.1/Python 3.12.4, de 2026-12-15T13:27:26.775330+00:00 a 2026-12-15T13:27:35.897979+00:00. Saída 1, relatório `blocked` em 2026-12-15T13:27:35.869Z. O motivo mudou em relação a 11 dezembro: `Previously published selections lost or inconsistent: [(3, 'RR', 1), (5, 'RR', 1), (6, 'RR', 1), (7, 'RR', 1)]`, correspondente a governador, senador, deputado federal e deputado estadual de RR no primeiro turno. Não é changed=false nem uma atualização válida.
+
+Investigação em scripts/import-tse-history.py:47-130 e scripts/refresh-tse.py:58-83: as somas partidárias divergentes são excluídas antes da proteção de retenção. O relatório não distingue ausência de linhas elegíveis de exclusão por divergência e não preserva novos totais/identidades/hashes para diagnóstico; não atribuir causa jurídica, eleitoral ou de processamento. Nenhum novo download foi feito e nenhum gate foi enfraquecido. A retirada de AP da mensagem não basta para declarar uma nova edição válida.
+
+Sete JSON históricos/datas e candidato antigo preservados por hashes/mtimes; lock ausente, staging preexistente intacto. Exports 2026/2022 HTTP200, integralmente iguais aos canônicos (normalizada apenas a ordem de recortes/partidos), até 2026-12-15T13:28:21.280682+00:00. Permanecem 170/176 recortes, 1997/2217 agregados, ambos turnos e RO. Os quatro recortes RR/1 mantidos em 2026 têm totais válidos/somas partidárias de 319336, 603365, 318821 e 320928, respectivamente; estes são valores da versão preservada, não da captura bloqueada. Recibo de conferência separado também valida RR/2022.
+
+Passaram `npm run test:history-import` (11 testes Python) e `node --import tsx --test tests/history-refresh.test.ts` (3 testes TypeScript), offline. `npm run check`, e2e, UI, CI e Ready não executados nesta rodada sem mudança do produto. Main limpa, branch vazia removida; nenhum commit/PR/deploy do produto. Recibos /tmp/gld-tse-20261215-1326-before.json, -run.json, -refresh.log, -verification.json, -public.json, -retained-rr.json e -tests.json. Próximo passo: uma captura na próxima rodada, mesmos gates e publicação apenas se válida. [[2026-12-15-tse-rr-retention-blocked]].
+
 ## Conexoes
+- [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Timeout sem perda dos dados publicados.
 
 - [[2026-11-17-tse-ap-retention-blocked]] - Retenção AP bloqueou a captura; dados publicados preservados.

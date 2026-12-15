@@ -3,7 +3,7 @@ tipo: "historico"
 projeto: "global-live-data"
 resumo: "Linha do tempo com evidencias e limites das sessoes."
 tags: ["global-live-data", "historico"]
-atualizado: "2026-12-11"
+atualizado: "2026-12-15"
 ---
 
 # Historico
@@ -462,7 +462,10 @@ atualizado: "2026-12-11"
 
 - 2026-12-11, editorial 19:57 UTC: pesquisa única às 19:58 UTC, saída 0, seis mercados ready e 72 artigos existentes. Nenhuma pauta nova enquanto Focus aguarda Ready direto; sem resposta nova de acesso, MCP/CLI/fallback não repetidos. PT/EN/ES 200 e mesmo deployment ID às 19:58:47 UTC; main limpa 6a7a03d, históricos/datas e catálogo intactos. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]].
 
+- 2026-12-15 13:26 UTC: captura TSE única saiu 1/blocked; motivo mudou para governador/senador/deputados RR/1. Sete JSON/datas preservados; exports 2026/2022 iguais aos canônicos às 13:28:21 UTC. Passaram 11 testes de importação e 3 de refresh; sem mudança do produto/PR/deploy. Main limpa 6a7a03d, branch vazia removida; causa não estabelecida e gates mantidos. [[2026-12-15-tse-rr-retention-blocked]], [[brazil-election-comparison]].
+
 ## Conexoes
+- [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Captura expirada e preservação verificada.
 
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
