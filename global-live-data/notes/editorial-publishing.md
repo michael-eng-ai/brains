@@ -867,6 +867,12 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-15T13:34:29.171966+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261215-1333-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Rodada de 15 dezembro, 19:31 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-15T19:32:51.222162+00:00 a 2026-12-15T19:32:55.388715+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-15T19:32:52.919Z a 2026-12-15T19:32:55.344Z; mesmos 72 artigos da rodada 13:33 UTC, catálogo sem alterações. Futebol, basquete, automobilismo, neve, streaming e jogos foram comparados aos guias existentes. Snow squall warning, previsão de neve em Kanto e tempo em Mumbai/Kolkata não comprovam alerta ou condição local. Consultas de saúde e política não viraram orientação ou alegações. Nenhum placar, transferência, vencedor de reality show, estreia de filme, catálogo regional ou port de GTA VI foi inferido das buscas.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261215-1931-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
 
