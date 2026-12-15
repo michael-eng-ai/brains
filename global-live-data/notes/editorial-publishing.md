@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-11"
+atualizado: "2026-12-15"
 ---
 
 # Publicacao editorial
@@ -860,6 +860,12 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 Uma execução editorial:research, Node v24.22.1, de 2026-12-11T19:58:47.086932+00:00 a 2026-12-11T19:58:51.507861+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-11T19:58:48.749Z a 2026-12-11T19:58:51.443Z; mesmos 72 artigos da pesquisa anterior, catálogo sem alterações. Futebol, tênis, basquete, jogos, streaming e terremotos foram comparados aos guias existentes de tempo de jogo, pontuação, box score, preload e magnitude/intensidade. Nenhum placar, transferência, transmissão local, DLC, lançamento de jogo ou disponibilidade de catálogo foi inferido. As buscas sobre Kumamoto e terremoto perto de mim não comprovam uma ocorrência atual nem sua localização. Vacina, vazamento de dados, política e nomes pessoais permanecem pistas sem alegações factuais; aeroporto, A19 e 12 12 12 não estabelecem incidente ou evento específico.
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261211-1957-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
+
+## Rodada de 15 dezembro, 13:33 UTC: entrega anterior pendente
+
+Uma execução editorial:research, Node v24.22.1, de 2026-12-15T13:34:29.171966+00:00 a 2026-12-15T13:34:33.648108+00:00, saída 0. US/BR/GB/ES/JP/IN ready, dez consultas cada, observações de 2026-12-15T13:34:30.980Z a 2026-12-15T13:34:33.625Z; 72 artigos existentes, catálogo sem alterações. Futebol, tênis, dardos, tempo, jogos e streaming foram comparados aos guias existentes. PPI report e Forex Factory são pistas econômicas, sem estabelecer divulgação, horário, valor ou recomendação. Granca Live Fest 2027 e evento no Tokyo Dome não comprovam calendário, ingresso ou programação. Não foram inferidos placares, transferências, estreias, indisponibilidade da Latam ou fatos pessoais. Vacinação, vistos, política, detenções e recomendações imobiliárias permanecem fora de publicação automática sem apuração/revisão apropriada.
+
+Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261215-1333-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
 ## Conexoes
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
