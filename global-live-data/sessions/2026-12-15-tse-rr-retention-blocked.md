@@ -33,6 +33,9 @@ Na próxima rodada prevista, sincronizar cérebro/main, conferir árvore livre, 
 3. Compare o relatório atual com o bloqueio RR/1; preserve tudo em caso de falha e não relaxe gates.
 4. Publique somente mudanças válidas com todos os gates; salve e sincronize o resultado sem alterar cadências.
 
+## Rechecagem de 15 dezembro, 19:24 UTC
+Captura única às 19:25 UTC, saída 1/blocked pelo mesmo motivo RR/1 (governador, senador, deputado federal e estadual) da rodada 13:26 UTC. Não é changed=false nem atualização válida. Sete JSON/datas e candidato antigo intactos; lock ausente e staging preexistente preservado. Exports 2026/2022 iguais aos canônicos até 19:26:12 UTC, incluindo proveniência/datas, ambos turnos, RR e RO. Main/origin limpas 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch vazia removida. Sem download adicional, commit/PR/deploy do produto ou suites/UI/CI/Ready repetidos. Os 11 testes de importação e 3 de refresh passaram na rodada anterior. Próxima captura somente na cadência existente, com os mesmos gates; nenhuma nova ação necessária. Recibos e diagnóstico em [[brazil-election-comparison]].
+
 ## Conexoes
 - [[index]] - Mapa do projeto.
 - [[current]] - Estado vigente.

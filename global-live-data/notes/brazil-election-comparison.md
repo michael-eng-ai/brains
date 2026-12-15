@@ -561,6 +561,12 @@ Sete JSON históricos/datas e candidato antigo preservados por hashes/mtimes; lo
 
 Passaram `npm run test:history-import` (11 testes Python) e `node --import tsx --test tests/history-refresh.test.ts` (3 testes TypeScript), offline. `npm run check`, e2e, UI, CI e Ready não executados nesta rodada sem mudança do produto. Main limpa, branch vazia removida; nenhum commit/PR/deploy do produto. Recibos /tmp/gld-tse-20261215-1326-before.json, -run.json, -refresh.log, -verification.json, -public.json, -retained-rr.json e -tests.json. Próximo passo: uma captura na próxima rodada, mesmos gates e publicação apenas se válida. [[2026-12-15-tse-rr-retention-blocked]].
 
+## Rechecagem do bloqueio RR em 15 dezembro, 19:24 UTC
+
+Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse-refresh-20261215-1924. Uma execução `npm run history:refresh:tse -- --apply`, Node v24.22.1/Python 3.12.4, de 2026-12-15T19:25:20.918275+00:00 a 2026-12-15T19:25:26.716688+00:00. Saída 1, relatório blocked em 2026-12-15T19:25:26.692Z, com exatamente o mesmo motivo da rodada 13:26 UTC: `Previously published selections lost or inconsistent: [(3, 'RR', 1), (5, 'RR', 1), (6, 'RR', 1), (7, 'RR', 1)]`. O diagnóstico anterior continua limitado à retenção; não há nova evidência da causa. Não é changed=false nem captura válida.
+
+Sete JSON/datas e candidato antigo preservados por hashes/mtimes; lock ausente e staging preexistente intacto. Exports 2026/2022 HTTP200 e iguais aos canônicos, incluindo proveniência/datas, até 2026-12-15T19:26:12.018277+00:00, normalizada apenas a ordem de recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos, os quatro recortes RR/1 e os dois RO/1. Main/origin limpas, branch vazia removida; sem download adicional, mudança de gates/cadência/escopo, commit/PR/deploy do produto ou suites/UI/CI/Ready repetidos. Os 11 testes Python e 3 TypeScript passaram na rodada 13:26 UTC, não nesta rechecagem. Recibos /tmp/gld-tse-20261215-1924-before.json, -run.json, -refresh.log, -verification.json e -public.json. Nenhuma novidade acionável; próxima captura somente na cadência existente. [[2026-12-15-tse-rr-retention-blocked]].
+
 ## Conexoes
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Timeout sem perda dos dados publicados.
