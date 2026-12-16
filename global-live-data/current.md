@@ -1,25 +1,28 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Revisão TSE de onze recortes publicada; Production Ready e Focus confirmados."
-tags: [global-live-data, estado, eleicoes, release, editorial]
+resumo: "Guia Oscar publicado em três idiomas; CI e Production Ready conferidos."
+tags: [global-live-data, estado, editorial, release]
 atualizado: "2026-12-16"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-16-tse-revision-release]], rodada TSE de 16 dezembro 01:25 UTC.
+Último handoff: [[2026-12-16-oscars-editorial-release]], rodada editorial de 16 dezembro 02:06 UTC.
 
-- PR95 integrada; main/origin b4cb4a6acd22887bd54447076531141d2f8198fb limpas, árvore idêntica ao head aprovado. Ambos jobs de CI da PR e main passaram. Production Ready/SHA exato confirmado no painel autenticado; JSON e páginas públicas EN/PT/ES conferidos. [[release-status]].
-- Captura única --apply exit0/changed true: onze recortes do turno 1 revisados, 170 recortes/1.996 agregados mantidos. Os outros 159, todo o segundo turno, ambos RO, 2022 e quatro esportes preservados. Bloqueio RR anterior não repetiu; causa não estabelecida. [[brazil-election-comparison]].
-- Passaram 11 importações, lint/tipos/101 unidades/history/build/HTTP, 37 Chromium e inspeções mobile/desktop locais/públicas. WebKit/Safari/carga não repetidos. ops:check único: nove feeds representativos ready às 01:58:48 UTC. [[validation-workflow]].
-- Focus continua artigo 72. A antiga pendência PR94 foi encerrada por observação direta de seu próprio Production Ready/SHA, antes do deploy TSE. Próxima rodada editorial pode retomar pesquisa e fluxo autorizado na frequência existente. Não houve nova pauta/pesquisa editorial nesta tarefa. [[editorial-publishing]].
-- Próxima rodada TSE: sincronizar cérebro/main, conferir árvore livre, usar branch codex/ e uma única captura --apply. Sem mudança material, não criar commit/PR/deploy nem atualizar captura. Falhas preservam dados/gates. [[refresh-tse-elections]].
-- MCP Vercel continua 403; painel Chrome autenticado funcionou, sem alterar permissões ou pedir credenciais. Não repetir tentativas cegas de CLI/login. [[release-status]].
-- Next/eslint-config-next 16.4.5 e os demais contratos permanecem. Domínio, piloto de nomes e NBA preparada/desativada seguem separados. [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
-- Sem serviço, conta, gasto, chave, anúncios, analytics, CI de escrita, frequência ou escopo novo. Servidor local próprio 3102 encerrado.
+- Artigo 73 publicado em PT/EN/ES: etapas de seleção em efeitos visuais do Oscar. Fontes primárias, lead japonês e limites em [[editorial-publishing]].
+- PR96 integrada e anexada. Main/origin 651b0c2de0a7d1fa11bfebb8d0d6adf53a3dec18 limpas, iguais à árvore validada. Ambos jobs da PR/main e Production Ready no SHA exato confirmados. Recibos e URLs em [[release-status]].
+- Passaram 101 unidades, 11 importações, 37 Chromium, leituras mobile/desktop nos três idiomas e espanhol sem JavaScript; páginas públicas/metadados/sitemap verificados. Um ops representativo retornou nove feeds ready. Limites em [[validation-workflow]].
+- Dados TSE e sete arquivos históricos preservados; esta rodada não executou aquisição. Revisão PR95 permanece válida, incluindo turno2/RO. [[brazil-election-comparison]].
+- Próxima rodada editorial: sincronizar cérebro/main, conferir árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta nova verificável. Pular se insuficiente, duplicada ou exigir revisão humana. Manter a frequência existente.
+- Próxima rodada TSE segue [[refresh-tse-elections]]: uma captura --apply em Node24/Python3.11+ com gates preservados. Falha mantém publicação; changed=false não gera commit/PR/deploy.
+- Painel Chrome autenticado permitiu confirmar a Vercel. MCP havia retornado 403 na tarefa TSE anterior; não repetir tentativas cegas de CLI/login nem pedir novas credenciais sem necessidade. O antigo bloqueio Focus está resolvido.
+- Nenhuma conta, serviço, chave, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo. Servidor local próprio e navegador CLI encerrados; Next/eslint-config-next 16.4.5 preservados.
+- Domínio, piloto de nomes e NBA preparada/desativada continuam separados. [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
+
 - [[2026-12-16-tse-revision-release]] - Revisão TSE publicada e verificada.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Timeout da captura com dados publicados preservados.

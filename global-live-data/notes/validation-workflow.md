@@ -324,7 +324,15 @@ No head 6c705b51c1a742dfc028a1dc7a6e8280281a28ee: test:history-import 11; check 
 
 A checagem HTTP temporária primeiro assumiu lang como primeiro atributo de html e falhou; a página correta tinha data-dpl-id antes de lang. O verificador foi ajustado para localizar o atributo independentemente da ordem e a checagem completa passou. Não houve mudança no produto ou enfraquecimento do critério. WebKit, Safari nativo, aparelho físico e carga não repetidos nesta revisão de dados. Logs/recibos em /tmp/gld-tse-20261216-0125-*. Servidor local próprio 3102 encerrado.
 
+## Validação do artigo Oscar, 16 dezembro
+
+PR96: passaram npm run check (lint, tipos, 101 unidades, history/build/HTTP), 11 importações e 37 Chromium. Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram oito parágrafos, quatro fontes, metadados, índices/âncoras, idioma, filtro Cinema, teclado e navegação/Back. Espanhol sem JavaScript aprovado nos dois ambientes. Capturas locais de abertura/corpo/nota e públicas mobile/desktop foram inspecionadas sem corte ou overflow. Jornadas completas sem erros de aplicação, avisos de console ou requisições Trends; nenhuma fixture necessária nessas leituras.
+O harness temporário inicial verificou URL antes da transição; espera explícita resolveu, sem alteração no produto. Ao abrir o navegador local houve 404 de favicon fora das jornadas; nenhuma falha de página editorial. Playwright CLI usado para inspeção e suíte do repositório para regressão. WebKit/Safari nativo, carga e revisão editorial humana não repetidos.
+Sete JSON históricos e relatório TSE mantêm bytes/mtimes; nenhum refresh TSE nesta tarefa. Um ops:check separado às 02:21:18 UTC: nove feeds representativos ready em sete requisições, não cobertura integral ou monitoramento contínuo. CI/SHA/Ready em [[release-status]].
+
 ## Conexoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
+
 - [[2026-12-16-tse-revision-release]] - Validação local, remota e limite da inspeção de navegador.
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 

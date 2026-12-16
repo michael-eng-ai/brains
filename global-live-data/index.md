@@ -91,6 +91,7 @@ Comece pelo estado atual e pela sessao mais recente. Fatos de produto ficam nas 
 - [[harvest-inventory]] - Fontes lidas, evidencias e lacunas da inicializacao.
 
 ## Sessoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
 - [[2026-12-16-tse-revision-release]] - Onze recortes TSE revisados, publicação verificada e Focus Ready confirmado.
 - [[2026-12-15-tse-rr-retention-blocked]] - Bloqueio mudou para quatro recortes RR; dados publicados preservados.
 - [[2026-11-25-tse-timeout-blocked]] - Captura TSE expirou; dados publicados preservados.
@@ -219,6 +220,7 @@ Comece pelo estado atual e pela sessao mais recente. Fatos de produto ficam nas 
 Catalogo gerado: [[catalog]]. Guias de pasta README.md sao templates de escrita, nao notas do grafo.
 
 ## Conexoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
 - [[2026-12-16-tse-revision-release]] - Handoff da revisão TSE publicada.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Captura TSE expirou; dados publicados preservados.

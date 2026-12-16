@@ -1336,7 +1336,19 @@ Vercel Production Ready, main, SHA exato, build 1m 33s, observado diretamente no
 
 Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/PR94, Production Ready/main/6a7a03d60717f3cb2b1db7226851aba6de5c70e3, dpl_9iy9ofzrba7ura2YCidbiXq2jRHq, build 1m 25s; URL única https://global-live-data-1sf6utm4u-michael-eng-ais-projects.vercel.app . Isso encerra a lacuna de Ready direto registrada desde novembro. Não é inferência a partir do novo deploy. [[editorial-publishing]] pode continuar na próxima rodada existente; nenhuma pauta foi criada nesta tarefa TSE.
 
+## PR96: guia Oscar publicado, 16 dezembro
+
+- PR: https://github.com/michael-eng-ai/global-live-data/pull/96 (integrada e anexada; descrição contém recibo durável).
+- Head 0f290d2350afb5fefbca5dd47c5ac20553dd0d7d; CI https://github.com/michael-eng-ai/global-live-data/actions/runs/49699980629 com ambos jobs success.
+- Main/origin 651b0c2de0a7d1fa11bfebb8d0d6adf53a3dec18, árvore igual ao head validado e limpa; CI https://github.com/michael-eng-ai/global-live-data/actions/runs/49700450129 com ambos jobs success.
+- Painel existente: https://vercel.com/michael-eng-ais-projects/global-live-data/6Hatn85NoKpfHPRCVoE9E71afS39, dpl_6Hatn85NoKpfHPRCVoE9E71afS39, Production Ready/main/SHA exato observados às 02:21 UTC. Duração exibida 1m31s. Integração Git realizou o deploy; nenhum deploy duplicado manual.
+- URL única: https://global-live-data-q7zbyauor-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app. Artigos e índices EN/PT/ES retornaram 200 com marcador do mesmo deploy às 02:21:06 UTC; JSON-LD e sitemap correspondem ao catálogo. Slug: oscars-2027-vfx-shortlist-nominations-guide.
+- Confirmação de Ready via Chrome autenticado, pois o MCP havia retornado 403 na rodada TSE anterior. Não houve nova tentativa de login nem mudança de acesso. O antigo bloqueio Focus permanece resolvido.
+- Recibos locais /tmp/gld-editorial-20261216-0206-*: research, run, ci, ready, public, public-ui, ops e fingerprints. Limites de QA em [[validation-workflow]]; pauta em [[editorial-publishing]].
+
 ## Conexoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
+
 - [[2026-12-16-tse-revision-release]] - CI, merge, Production Ready e conferência pública.
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 

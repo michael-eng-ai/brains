@@ -877,7 +877,14 @@ Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a en
 
 Durante a entrega TSE PR95, o painel autenticado existente confirmou diretamente Production Ready/main/SHA da PR94 às 01:55:44 UTC. A lacuna que suspendia novas pautas está encerrada; evidência específica do deployment anterior em [[release-status]]. Esta tarefa não executou pesquisa editorial nem criou artigo. A próxima rodada editorial pode seguir o fluxo já autorizado e sua frequência existente, começando por cérebro/Git e pesquisa atual; não reutilizar automaticamente pautas antigas. Nenhuma alteração de automação, anúncios, analytics, serviços ou escopo.
 
+## Oscar: etapas de seleção, 16 dezembro
+
+Artigo 73, `oscars-2027-vfx-shortlist-nominations-guide`, publicado em PT/EN/ES pela PR96. Pesquisa única exit0/seis mercados; query japonesa `アカデミー視覚効果賞` observada em 2026-12-16T02:07:29.952Z. Quatro fontes primárias da Academia sustentam texto original, datado e com divulgação de IA/ausência de revisão humana. Cinema é somente filtro de leitura; destino é o índice existente. Ledger: docs/editorial/2026-12-16-oscars-vfx.md.
+Verificadas as 72 pautas anteriores; não houve duplicação, imagens copiadas, previsão de vencedor ou novo feed. Resultados técnicos em [[validation-workflow]] e publicação em [[release-status]]. Próxima rodada retoma pesquisa normal, no máximo uma pauta verificável; calendário não foi alterado.
+
 ## Conexoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
+
 - [[2026-12-16-tse-revision-release]] - Confirmação direta de Ready encerrou a pendência da entrega Focus.
 - [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 

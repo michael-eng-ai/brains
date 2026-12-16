@@ -472,7 +472,11 @@ atualizado: "2026-12-16"
 
 - 2026-12-16, codex: TSE revisou onze recortes; PR95/main b4cb4a6, CI PR/main e Production Ready/SHA verificados, JSON/EN/PT/ES e UI conferidos; antiga lacuna Focus Ready encerrada. [[2026-12-16-tse-revision-release]].
 
+- 2026-12-16: [[2026-12-16-oscars-editorial-release]] - Artigo 73 Oscar PT/EN/ES, PR96 integrada, CI e Production verificados; rotina preservada.
+
 ## Conexoes
+- [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
+
 - [[2026-12-16-tse-revision-release]] - Entrega da revisão TSE e encerramento da pendência Focus.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Captura expirada e preservação verificada.
