@@ -1356,7 +1356,20 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Artigo e índice EN/PT/ES responderam HTTP200 com o marcador do deploy, título, descrição, referências, datas e JSON-LD corretos; sitemap conferido em 2026-12-16T08:20:16.397Z. Leituras públicas mobile/desktop e espanhol sem JavaScript passaram. Página PT: https://global-live-data.vercel.app/pt/trending/futsal-clock-timeouts-spain-portugal-2026.
 - Vercel conferida no painel Chrome autenticado existente; não foram criados deploy duplicado, conta, chave, permissões ou gastos. Recibos completos na PR e temporários /tmp/gld-editorial-20261216-0806-*. A revisão TSE PR95 permanece preservada.
 
+## PR98: guia do leilão IPL publicado, 16 dezembro
+
+- PR integrada/anexada: https://github.com/michael-eng-ai/global-live-data/pull/98.
+- Head validado: 48d30e73ce2a9bb38ca98552d3c6a0fc477a8124; main: 3d0b373f82597748f6650d81d3fa7968025e6290. Main local/origin limpas, árvore igual ao head validado.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/49817561965; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/49818415542. Ambos jobs de cada execução concluídos com success.
+- Production Ready observado em 2026-12-16 14:23:01 UTC: https://vercel.com/michael-eng-ais-projects/global-live-data/DKemSdPP8aDrH6hAVhwSe2fJSnfQ; ID dpl_DKemSdPP8aDrH6hAVhwSe2fJSnfQ, fonte main/SHA exato acima, duração 1m 13s.
+- URL única: https://global-live-data-nygmfe3cv-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Seis páginas de artigo/índice EN/PT/ES HTTP200, marcador de deployment, idioma, metadados, referências e JSON-LD conferidos em 2026-12-16T14:23:07.248Z; sitemap inclui as três versões. Leituras públicas mobile/desktop e espanhol sem JavaScript passaram.
+- Página PT: https://global-live-data.vercel.app/pt/trending/ipl-2027-auction-register-sold-squad-slots.
+- Painel Chrome autenticado existente confirmou o deploy da integração Git; sem deploy duplicado, conta, chave, permissão ou gasto. Recibos na PR e temporários /tmp/gld-editorial-20261216-1408-*. TSE PR95 preservada.
+
 ## Conexoes
+- [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
+
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
 
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.

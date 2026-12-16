@@ -887,7 +887,14 @@ Verificadas as 72 pautas anteriores; não houve duplicação, imagens copiadas, 
 Artigo 74, `futsal-clock-timeouts-spain-portugal-2026`, publicado em PT/EN/ES pela PR97. Pesquisa única exit0/seis mercados; query espanhola `selección femenina de fútbol sala de españa` observada em 2026-12-16T08:07:01.222Z. Quatro fontes primárias RFEF/UEFA/FIFA sustentam texto original, datado, com divulgação de IA/ausência de revisão humana. Futsal é somente filtro de leitura; destino é o índice existente. Ledger: docs/editorial/2026-12-16-futsal-clock.md.
 Verificadas as 73 pautas anteriores; não houve duplicação, imagens copiadas, placar atual ou novo feed. A prévia RFEF tem referência histórica inconsistente a 2003, excluída. As condições de concessão de tempo usam a regra FIFA atual, não o resumo abreviado da UEFA. Python/Node confirmaram quatro conversões com virada de data em Tóquio; exemplo de cronômetro é fictício. Checks em [[validation-workflow]] e publicação em [[release-status]]. Cadência preservada.
 
+## IPL: inscrições, vendas e vagas, 16 dezembro
+
+Artigo 75, `ipl-2027-auction-register-sold-squad-slots`, publicado em PT/EN/ES pela PR98. Pesquisa única exit0, seis mercados; query indiana `pathum nissanka ipl 2027`, observada em 2026-12-16T14:09:31.523Z. Os 74 artigos anteriores foram comparados. Quatro páginas primárias da IPL, do mesmo organizador, sustentam registro, lista anunciada, categorias vendido/não vendido e vagas estrangeiras como subconjunto do total. Ledger: docs/editorial/2026-12-16-ipl-auction.md.
+Contagens pertencem aos comunicados datados, sem promessa de lista atual. Não reproduzir totais dinâmicos, venda individual, saldo de equipe ou a previsão de publicação incompatível com a data do anúncio posterior. Diferença entre totais de datas distintas não foi reconciliada nem teve causa inferida. Exemplo fictício 4 vagas/1 estrangeira, após contratação 3/0, conferido em Python e Node. Texto original, referências e divulgação de IA/ausência de revisão humana preservados. Filtro Cricket e índice existentes; sem provider, imagem copiada ou mudança de cadência/escopo. Checks em [[validation-workflow]]; publicação em [[release-status]].
+
 ## Conexoes
+- [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
+
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
 
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.

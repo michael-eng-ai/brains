@@ -1,26 +1,27 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Guia futsal publicado em três idiomas; CI e Production Ready conferidos."
+resumo: "Guia IPL publicado nos três idiomas; CI, Ready e páginas conferidos."
 tags: [global-live-data, estado, editorial, release]
 atualizado: "2026-12-16"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-16-futsal-editorial-release]], rodada editorial de 16 dezembro 08:06 UTC.
+Último handoff: [[2026-12-16-ipl-auction-editorial-release]], rodada editorial de 16 dezembro 14:08 UTC.
 
-- Artigo 74 publicado em PT/EN/ES: relógio, pedidos de tempo e horário anunciado de Espanha–Portugal. Fontes e lead em [[editorial-publishing]].
-- PR97 integrada/anexada. Main/origin d71628779e5e22e55656a80e7641a58a01a0c7d6 limpas, iguais à árvore validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
-- Passaram 101 unidades, 11 importações, 37 Chromium, leituras mobile/desktop locais/públicas nos três idiomas e espanhol sem JavaScript. Páginas/metadados/sitemap conferidos; limites em [[validation-workflow]].
-- Ressalva registrada: o gate auxiliar de console público falhou por favicon.ico 404, sem falha funcional. Ops representativo retornou nove feeds Ready em sete leituras. Servidor e navegador CLI próprios encerrados.
-- Sete JSON históricos e relatório TSE preservados; nenhuma aquisição nesta rodada. PR95 permanece válida com turno2/RO; [[brazil-election-comparison]].
-- Próxima rodada editorial: sincronizar cérebro/main, conferir árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta nova verificável entre 74 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
-- TSE segue [[refresh-tse-elections]]: uma captura --apply em Node 24/Python 3.11+ com gates preservados. Falha mantém publicação; changed=false não gera commit/PR/deploy.
-- Painel Chrome existente permitiu conferir Vercel; antigo bloqueio Focus resolvido. Nenhuma conta, serviço, chave, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
-- Domínio, piloto de nomes e NBA preparada/desativada continuam separados; [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
+- Artigo 75 publicado PT/EN/ES: registros, vendas e vagas da IPL. Fontes/lead/limites em [[editorial-publishing]].
+- PR98 integrada/anexada. Main/origin 3d0b373f82597748f6650d81d3fa7968025e6290 limpas e iguais à árvore validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
+- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript, HTTP/metadados/sitemap. Ressalva favicon.ico conhecida separada no recibo; [[validation-workflow]].
+- Ops pontual: sete probes, nove feeds Ready. Servidor e navegador CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados, sem aquisição editorial; PR95 válida com turno2/RO.
+- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 75 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
+- TSE segue [[refresh-tse-elections]]: uma captura --apply Node24/Python3.11+, gates preservados; changed=false não gera commit/PR/deploy. Revisão em [[brazil-election-comparison]].
+- Painel Chrome autenticado existente disponível; nenhum serviço, conta, credencial, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
+- Domínio, nomes e NBA preparada/desativada seguem separados: [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
+
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
 
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.

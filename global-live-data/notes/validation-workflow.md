@@ -337,7 +337,15 @@ Seis jornadas locais e seis públicas PT/EN/ES em 390/1280 px conferiram oito pa
 Uma execução de npm run ops:check terminou exit0 em 2026-12-16T08:22:49.397Z: sete leituras limitadas, nove feeds representativos Ready. É uma observação pontual dos seletores, não prova de cobertura integral ou saúde contínua.
 Sete JSON históricos e relatório TSE preservaram bytes/mtime. Nenhuma aquisição TSE nesta rodada. Datas/fusos comparados em Python e Node. WebKit/Safari físico, carga e revisão editorial humana não executados; testes sintéticos não provam saúde contínua de providers. Recibos remotos em [[release-status]].
 
+## Validação do guia IPL, 16 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram npm run check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Seis jornadas locais e seis públicas PT/EN/ES em 390/1280 px conferiram oito parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Cricket, teclado e retorno. Espanhol também sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow; sem erro de aplicação ou chamada a Trends.
+A abertura local registrou o favicon.ico 404 já conhecido; jornadas locais sem warnings. Na inspeção pública houve 3 aviso(s) do mesmo recurso. A primeira inspeção pública completou as seis jornadas, mas seu gate de console falhou: a aba herdou três prefetches localhost após o servidor local ter sido encerrado, além do favicon. O recibo da falha foi preservado. Repetida a mesma inspeção, sem alterar asserções, em nova sessão about:blank exclusivamente pública; passou. O recibo auxiliar separa explicitamente apenas o favicon 404, rejeitando qualquer outro erro/aviso; testes do repositório e CSP não mudaram. A asserção HTTP foi adaptada para a query desta pauta antes de rodar, sem reexecução para mascarar falha.
+Uma execução de ops:check exit0 em 2026-12-16T14:23:16.309Z retornou sete probes e nove feeds representativos Ready; recibo /tmp/gld-editorial-20261216-1408-ops.log. Não comprova saúde contínua ou cobertura integral. Sete históricos JSON e relatório TSE conservaram bytes/mtime; não houve captura TSE nesta rodada. WebKit/Safari nativo, carga e revisão editorial humana não executados. Recibos de CI/Production em [[release-status]].
+
 ## Conexoes
+- [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
+
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
 
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.

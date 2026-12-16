@@ -476,7 +476,11 @@ atualizado: "2026-12-16"
 
 - 2026-12-16: guia de relógio e pedidos de tempo do futsal publicado pela PR97; CI/Production/público conferidos. [[2026-12-16-futsal-editorial-release]].
 
+- 2026-12-16: guia do leilão IPL publicado pela PR98; CI/Ready/páginas conferidos. [[2026-12-16-ipl-auction-editorial-release]].
+
 ## Conexoes
+- [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
+
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
 
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
