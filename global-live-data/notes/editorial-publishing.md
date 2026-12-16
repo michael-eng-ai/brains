@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-15"
+atualizado: "2026-12-16"
 ---
 
 # Publicacao editorial
@@ -873,8 +873,13 @@ Uma execução editorial:research, Node v24.22.1, de 2026-12-15T19:32:51.222162+
 
 Nenhuma pauta selecionada ou apuração primária/texto preparados enquanto a entrega Focus aguarda confirmação direta Production/Ready/source SHA. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC; MCP/CLI/fallback não repetidos. Sem mudança de datas editoriais ou branch/PR/deploy. Recibos /tmp/gld-editorial-20261215-1931-research.json, -research.log e -run.json; conferência pública em [[release-status]]. TSE permanece separado.
 
+## Pendência Focus encerrada em 16 dezembro
+
+Durante a entrega TSE PR95, o painel autenticado existente confirmou diretamente Production Ready/main/SHA da PR94 às 01:55:44 UTC. A lacuna que suspendia novas pautas está encerrada; evidência específica do deployment anterior em [[release-status]]. Esta tarefa não executou pesquisa editorial nem criou artigo. A próxima rodada editorial pode seguir o fluxo já autorizado e sua frequência existente, começando por cérebro/Git e pesquisa atual; não reutilizar automaticamente pautas antigas. Nenhuma alteração de automação, anúncios, analytics, serviços ou escopo.
+
 ## Conexoes
-- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
+- [[2026-12-16-tse-revision-release]] - Confirmação direta de Ready encerrou a pendência da entrega Focus.
+- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 
 - [[2026-11-19-rsm-editorial-release]] - RSM Classic: par, total acumulado e empates no corte publicados e verificados.
 

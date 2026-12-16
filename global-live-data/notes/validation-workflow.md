@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Checks locais e CI sem confundir fixtures com dados reais."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-11-23"
+atualizado: "2026-12-16"
 ---
 
 # Validacao
@@ -318,8 +318,15 @@ Head cac1fcebe836dd48fca52119dfd6a9e6c0d78eaf: check passou lint/tipos/101 unida
 
 Roteiro temporário inicialmente falhou por seletor com dois links e 503 criado pelo próprio mock; corrigido sem alteração do produto. Rodadas finais local/pública sem erros de aplicação/console/overflow/overlays/Trends. Leitura pública terminou 12:50:14.660Z. HTTP direto usou certifi já instalado após erro de CA local do Python, mantendo TLS validado. Browser plugin indisponível; Playwright do repositório utilizado. WebKit/Safari/carga/revisão humana não repetidos nesta edição. Sete JSON históricos retêm hashes e mtimes. Recibos remotos e limite Ready em [[release-status]].
 
+## TSE em 16 dezembro
+
+No head 6c705b51c1a742dfc028a1dc7a6e8280281a28ee: test:history-import 11; check lint/tipos/101 unidades/history/build/HTTP; e2e 37 Chromium, todos aprovados. Sem alteração de código, testes ou gates. UI local e pública: EN/PT/ES a 390/1280 px, 36 seleções por ambiente, totais lidos do canônico, sem overflow/erros de console; espanhol também sem JavaScript. Capturas mobile/desktop inspecionadas. CI PR95 e main passaram ambos jobs; links e SHA em [[release-status]].
+
+A checagem HTTP temporária primeiro assumiu lang como primeiro atributo de html e falhou; a página correta tinha data-dpl-id antes de lang. O verificador foi ajustado para localizar o atributo independentemente da ordem e a checagem completa passou. Não houve mudança no produto ou enfraquecimento do critério. WebKit, Safari nativo, aparelho físico e carga não repetidos nesta revisão de dados. Logs/recibos em /tmp/gld-tse-20261216-0125-*. Servidor local próprio 3102 encerrado.
+
 ## Conexoes
-- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
+- [[2026-12-16-tse-revision-release]] - Validação local, remota e limite da inspeção de navegador.
+- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 
 - [[2026-11-19-rsm-editorial-release]] - RSM Classic: par, total acumulado e empates no corte publicados e verificados.
 

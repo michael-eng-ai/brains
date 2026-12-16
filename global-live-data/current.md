@@ -1,28 +1,29 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "TSE mantém bloqueio RR; dados preservados. Focus aguarda Ready direto."
+resumo: "Revisão TSE de onze recortes publicada; Production Ready e Focus confirmados."
 tags: [global-live-data, estado, eleicoes, release, editorial]
-atualizado: "2026-12-15"
+atualizado: "2026-12-16"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-11-23-focus-editorial]], rodada de 15 dezembro 19:31 UTC; pesquisa e páginas públicas conferidas às 19:32 UTC. O bloqueio TSE RR da rodada 19:24 permanece registrado separadamente.
+Último handoff: [[2026-12-16-tse-revision-release]], rodada TSE de 16 dezembro 01:25 UTC.
 
-- Focus PT/EN/ES é o artigo 72; quatro referências BCB, exemplo fictício validado, Economy/câmbio existentes. [[editorial-publishing]].
-- PR94 integrada; main/origin 6a7a03d60717f3cb2b1db7226851aba6de5c70e3 limpas e árvore igual ao head. Ambos jobs PR/main passaram. Páginas públicas e data-dpl-id conferidos; falta confirmar diretamente Production/Ready/source SHA por acesso Vercel 403. Consentimento solicitado no chat; não criar outro artigo até resolver esta pendência de entrega. [[release-status]].
-- 101 unidades/lint/tipos/build/HTTP, 11 importações, 37 Chromium, seis leituras locais/três públicas e espanhol sem JS passaram. WebKit/Safari/carga/revisão humana não repetidos. [[validation-workflow]].
-- ops:check pontual 12:49:51 UTC: sete requests, nove feeds ready, saída 0. Não é garantia contínua. [[release-status]].
-- Editorial da rodada 15 dezembro 19:31 UTC: Pesquisa única às 19:32 UTC: saída 0, seis mercados ready e 72 artigos comparados. Main/origin limpas no mesmo SHA; nenhuma pauta nova enquanto Ready direto está pendente. Sem resposta nova de acesso desde o 403 da rodada de 7 dezembro 13:39 UTC, MCP/CLI/fallback não repetidos. PT/EN/ES 200, idiomas/H1/títulos/canonicals/CSP e mesmo deployment ID às 19:32:51 UTC; sete históricos/datas, relatório TSE e catálogo intactos. Sem código/PR/deploy/suites novos; recibos em [[release-status]] e triagem em [[editorial-publishing]].
-- TSE em 15 dezembro: Captura única às 19:25 UTC, saída 1/blocked pelo mesmo motivo RR/1 (governador, senador, deputado federal e estadual) da rodada 13:26 UTC. Não é changed=false nem atualização válida. Sete JSON/datas e candidato antigo intactos; lock ausente e staging preexistente preservado. Exports 2026/2022 iguais aos canônicos até 19:26:12 UTC, incluindo proveniência/datas, ambos turnos, RR e RO. Main/origin limpas 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch vazia removida. Sem download adicional, commit/PR/deploy do produto ou suites/UI/CI/Ready repetidos. Os 11 testes de importação e 3 de refresh passaram na rodada anterior. Próxima captura somente na cadência existente, com os mesmos gates; nenhuma nova ação necessária. [[2026-12-15-tse-rr-retention-blocked]], [[brazil-election-comparison]].
-- Next/eslint-config-next 16.4.5 da PR86 preservados; auditoria/dependências não repetidas ou alteradas nesta edição. Domínio, piloto de nomes e NBA preparada/desativada seguem separados. [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
-- Nenhum serviço, conta, gasto, chave, anúncio, analytics, permissão de CI, frequência ou escopo novo. Servidor próprio 3102 encerrado.
+- PR95 integrada; main/origin b4cb4a6acd22887bd54447076531141d2f8198fb limpas, árvore idêntica ao head aprovado. Ambos jobs de CI da PR e main passaram. Production Ready/SHA exato confirmado no painel autenticado; JSON e páginas públicas EN/PT/ES conferidos. [[release-status]].
+- Captura única --apply exit0/changed true: onze recortes do turno 1 revisados, 170 recortes/1.996 agregados mantidos. Os outros 159, todo o segundo turno, ambos RO, 2022 e quatro esportes preservados. Bloqueio RR anterior não repetiu; causa não estabelecida. [[brazil-election-comparison]].
+- Passaram 11 importações, lint/tipos/101 unidades/history/build/HTTP, 37 Chromium e inspeções mobile/desktop locais/públicas. WebKit/Safari/carga não repetidos. ops:check único: nove feeds representativos ready às 01:58:48 UTC. [[validation-workflow]].
+- Focus continua artigo 72. A antiga pendência PR94 foi encerrada por observação direta de seu próprio Production Ready/SHA, antes do deploy TSE. Próxima rodada editorial pode retomar pesquisa e fluxo autorizado na frequência existente. Não houve nova pauta/pesquisa editorial nesta tarefa. [[editorial-publishing]].
+- Próxima rodada TSE: sincronizar cérebro/main, conferir árvore livre, usar branch codex/ e uma única captura --apply. Sem mudança material, não criar commit/PR/deploy nem atualizar captura. Falhas preservam dados/gates. [[refresh-tse-elections]].
+- MCP Vercel continua 403; painel Chrome autenticado funcionou, sem alterar permissões ou pedir credenciais. Não repetir tentativas cegas de CLI/login. [[release-status]].
+- Next/eslint-config-next 16.4.5 e os demais contratos permanecem. Domínio, piloto de nomes e NBA preparada/desativada seguem separados. [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
+- Sem serviço, conta, gasto, chave, anúncios, analytics, CI de escrita, frequência ou escopo novo. Servidor local próprio 3102 encerrado.
 
 ## Conexoes
+- [[2026-12-16-tse-revision-release]] - Revisão TSE publicada e verificada.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Timeout da captura com dados publicados preservados.
-- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
+- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 
 - [[2026-11-19-rsm-editorial-release]] - RSM Classic: par, total acumulado e empates no corte publicados e verificados.
 - [[2026-11-19-davis-editorial-release]] - Copa Davis: confrontos, duplas e horários publicados e verificados.

@@ -3,7 +3,7 @@ tipo: sessao
 projeto: global-live-data
 resumo: "TSE mudou para bloqueio RR/1; publicação preservada e testes aprovados."
 tags: [global-live-data, sessao, eleicoes, qualidade, retencao]
-atualizado: "2026-12-15"
+atualizado: "2026-12-16"
 data: "2026-12-15"
 ia: codex
 maquina: macos
@@ -36,7 +36,11 @@ Na próxima rodada prevista, sincronizar cérebro/main, conferir árvore livre, 
 ## Rechecagem de 15 dezembro, 19:24 UTC
 Captura única às 19:25 UTC, saída 1/blocked pelo mesmo motivo RR/1 (governador, senador, deputado federal e estadual) da rodada 13:26 UTC. Não é changed=false nem atualização válida. Sete JSON/datas e candidato antigo intactos; lock ausente e staging preexistente preservado. Exports 2026/2022 iguais aos canônicos até 19:26:12 UTC, incluindo proveniência/datas, ambos turnos, RR e RO. Main/origin limpas 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch vazia removida. Sem download adicional, commit/PR/deploy do produto ou suites/UI/CI/Ready repetidos. Os 11 testes de importação e 3 de refresh passaram na rodada anterior. Próxima captura somente na cadência existente, com os mesmos gates; nenhuma nova ação necessária. Recibos e diagnóstico em [[brazil-election-comparison]].
 
+## Atualização em 16 dezembro
+A captura posterior reconciliou todos os recortes, publicou uma revisão material em PR95 e preservou os demais dados. Este bloqueio é histórico; o diagnóstico não estabeleceu causa. Estado vigente e próximo passo em [[2026-12-16-tse-revision-release]].
+
 ## Conexoes
+- [[2026-12-16-tse-revision-release]] - Recuperação posterior verificada, sem inferir a causa anterior.
 - [[index]] - Mapa do projeto.
 - [[current]] - Estado vigente.
 - [[historico]] - Cronologia.

@@ -3,7 +3,7 @@ tipo: "historico"
 projeto: "global-live-data"
 resumo: "Linha do tempo com evidencias e limites das sessoes."
 tags: ["global-live-data", "historico"]
-atualizado: "2026-12-15"
+atualizado: "2026-12-16"
 ---
 
 # Historico
@@ -470,11 +470,14 @@ atualizado: "2026-12-15"
 
 - 2026-12-15, editorial 19:31 UTC: pesquisa única às 19:32 UTC, saída 0, seis mercados ready e 72 artigos existentes. Nenhuma pauta nova enquanto Focus aguarda Ready direto; sem resposta nova de acesso, MCP/CLI/fallback não repetidos. PT/EN/ES 200 e mesmo deployment ID às 19:32:51 UTC; main limpa 6a7a03d, históricos/datas, relatório TSE e catálogo intactos. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]].
 
+- 2026-12-16, codex: TSE revisou onze recortes; PR95/main b4cb4a6, CI PR/main e Production Ready/SHA verificados, JSON/EN/PT/ES e UI conferidos; antiga lacuna Focus Ready encerrada. [[2026-12-16-tse-revision-release]].
+
 ## Conexoes
+- [[2026-12-16-tse-revision-release]] - Entrega da revisão TSE e encerramento da pendência Focus.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Captura expirada e preservação verificada.
 
-- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
+- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 
 - [[2026-11-19-rsm-editorial-release]] - RSM Classic: par, total acumulado e empates no corte publicados e verificados.
 

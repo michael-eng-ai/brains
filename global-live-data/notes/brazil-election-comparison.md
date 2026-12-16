@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Comparacao oficial Brasil 2026/2022, Senado e quarentena de divergencias TSE."
 tags: [global-live-data, eleicoes, historico, qualidade]
-atualizado: "2026-12-15"
+atualizado: "2026-12-16"
 ---
 
 # Comparacao de eleicoes brasileiras
@@ -567,7 +567,16 @@ Main limpa/atualizada 6a7a03d60717f3cb2b1db7226851aba6de5c70e3; branch codex/tse
 
 Sete JSON/datas e candidato antigo preservados por hashes/mtimes; lock ausente e staging preexistente intacto. Exports 2026/2022 HTTP200 e iguais aos canônicos, incluindo proveniência/datas, até 2026-12-15T19:26:12.018277+00:00, normalizada apenas a ordem de recortes/partidos. Mantidos 170/176 recortes, 1997/2217 agregados, ambos turnos, os quatro recortes RR/1 e os dois RO/1. Main/origin limpas, branch vazia removida; sem download adicional, mudança de gates/cadência/escopo, commit/PR/deploy do produto ou suites/UI/CI/Ready repetidos. Os 11 testes Python e 3 TypeScript passaram na rodada 13:26 UTC, não nesta rechecagem. Recibos /tmp/gld-tse-20261215-1924-before.json, -run.json, -refresh.log, -verification.json e -public.json. Nenhuma novidade acionável; próxima captura somente na cadência existente. [[2026-12-15-tse-rr-retention-blocked]].
 
+## Revisão material de 16 dezembro, 01:25 UTC
+
+Uma única captura --apply em Node v24.22.1/Python 3.12.4 terminou às 01:26:28 UTC, saída 0, changed/applied true, identidades e gates intactos. O bloqueio RR anterior não reapareceu; causa não estabelecida. Mantidos 170 recortes, agora 1.996 agregados partidários. Onze recortes do turno 1 mudaram em RR, SP, MS, RJ, RS, PR e SE; 159 recortes, todo o turno 2 e ambos RO permaneceram iguais. O ledger completo está em docs/TSE-REFRESH.md, seção Material revision on 16 December 2026, commit b4cb4a6acd22887bd54447076531141d2f8198fb. Ele descreve inclusive PSDB/RR anteriormente zero e agora ausente; nenhum vazio foi preenchido com zero e nenhuma causa jurídica/eleitoral é inferida.
+
+Todos os somatórios partidários reconciliam com válidos; válidos+brancos+nulos+outros reconciliam com escolhas (duas no Senado, uma nos demais). 2022 e quatro esportes preservaram bytes e mtimes; candidato é igual ao canônico, manifest confere, lock ausente e staging preexistente intacto. SHA-256 br-2026: 6dee5fe3242050b0cf8d0b642c2b8ff1903214677f33b0006267b09ea04c9e75. Os dois hashes ZIP e timestamps reais 01:26:25 UTC ficam no canônico; IDs 6257/6259 e 6258/6260 mantidos.
+
+PR95 integrada e verificada em Production Ready; recibos em [[release-status]], checks em [[validation-workflow]]. Export público às 01:59:08 UTC igual ao canônico integralmente, inclusive proveniência/datas, com apenas ordenação de recortes/partidos normalizada. 2026:170/1996; 2022:176/2217. Recibos locais prefixo /tmp/gld-tse-20261216-0125: before, run, audit, final-local, public, production-ready e pr/main-ci JSON. Podem expirar; Git/PR conservam evidências de release.
+
 ## Conexoes
+- [[2026-12-16-tse-revision-release]] - Captura reconciliada e publicação da revisão de onze recortes.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Timeout sem perda dos dados publicados.
 

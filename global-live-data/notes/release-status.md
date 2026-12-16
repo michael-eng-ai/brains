@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Evidencias de merge, CI e publicacao Vercel."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-12-15"
+atualizado: "2026-12-16"
 ---
 
 # Estado da entrega
@@ -1326,8 +1326,19 @@ Main/origin atualizadas e limpas em 6a7a03d60717f3cb2b1db7226851aba6de5c70e3. A 
 
 HTTP com TLS verificado confirmou PT/EN/ES HTTP200, com verificações concluídas em 2026-12-15T19:32:51.570787+00:00, idiomas/H1/títulos correspondentes ao código, canonicals/CSP e dpl_9iy9ofzrba7ura2YCidbiXq2jRHq iguais ao recibo anterior. Sete JSON históricos, relatório TSE e catálogo editorial mantiveram hashes/mtimes; árvore do produto limpa. Recibos /tmp/gld-editorial-20261215-1931-public.json e -verification.json. Suites/UI/ops:check não repetidos; resposta pública não substitui confirmação direta. Sem nova publicação ou mudança acionável. [[2026-11-23-focus-editorial]], [[editorial-publishing]].
 
+## TSE: revisão publicada em 16 dezembro
+
+PR95 https://github.com/michael-eng-ai/global-live-data/pull/95, head 6c705b51c1a742dfc028a1dc7a6e8280281a28ee, main local/remota b4cb4a6acd22887bd54447076531141d2f8198fb, árvore limpa e idêntica ao head revisado. CI PR https://github.com/michael-eng-ai/global-live-data/actions/runs/49696733774 e main https://github.com/michael-eng-ai/global-live-data/actions/runs/49697112605: ambos os jobs aprovados em cada SHA exato. Diff de dados/proveniência em [[brazil-election-comparison]]; a PR contém recibos finais.
+
+Vercel Production Ready, main, SHA exato, build 1m 33s, observado diretamente no painel autenticado às 2026-12-16T01:58:34.787006+00:00. Deployment dpl_63JxjrHdT4PwMMXUQAStyxuyQRtA; painel https://vercel.com/michael-eng-ais-projects/global-live-data/63JxjrHdT4PwMMXUQAStyxuyQRtA ; URL única https://global-live-data-rhzfj72oi-michael-eng-ais-projects.vercel.app . Integração Git existente publicou; nenhuma chamada de deploy duplicado ou alteração de acesso/conta/variável. O MCP get_project retornou 403 de escopo; o Chrome autenticado estava disponível nesta rodada e permitiu verificar, sem novo consentimento.
+
+Às 2026-12-16T01:59:08.445Z, seis páginas de comparação/arquivo EN/PT/ES retornaram 200, idioma, CSP, valores revisados e data-dpl-id deste deployment; exports 2026 e 2022 integralmente iguais aos canônicos após ordenar recortes/partidos. QA pública em seis jornadas mobile/desktop e 36 seleções, sem overflow/erros, espanhol sem JavaScript, concluída em 2026-12-16T01:59:38.877Z. Capturas inspecionadas. ops:check único às 01:58:48.671 UTC: saída 0, sete requests limitados e nove feeds representativos ready; não é garantia contínua.
+
+Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/PR94, Production Ready/main/6a7a03d60717f3cb2b1db7226851aba6de5c70e3, dpl_9iy9ofzrba7ura2YCidbiXq2jRHq, build 1m 25s; URL única https://global-live-data-1sf6utm4u-michael-eng-ais-projects.vercel.app . Isso encerra a lacuna de Ready direto registrada desde novembro. Não é inferência a partir do novo deploy. [[editorial-publishing]] pode continuar na próxima rodada existente; nenhuma pauta foi criada nesta tarefa TSE.
+
 ## Conexoes
-- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e confirmação Ready pendente.
+- [[2026-12-16-tse-revision-release]] - CI, merge, Production Ready e conferência pública.
+- [[2026-11-23-focus-editorial]] - Focus: PR94 integrada, público validado e Ready confirmado em 16 dezembro.
 
 - [[2026-11-19-rsm-editorial-release]] - RSM Classic: par, total acumulado e empates no corte publicados e verificados.
 
