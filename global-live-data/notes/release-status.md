@@ -1367,7 +1367,20 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Página PT: https://global-live-data.vercel.app/pt/trending/ipl-2027-auction-register-sold-squad-slots.
 - Painel Chrome autenticado existente confirmou o deploy da integração Git; sem deploy duplicado, conta, chave, permissão ou gasto. Recibos na PR e temporários /tmp/gld-editorial-20261216-1408-*. TSE PR95 preservada.
 
+## PR99: Mundial de Dardos publicado, 16 dezembro
+
+- PR integrada/anexada: https://github.com/michael-eng-ai/global-live-data/pull/99.
+- Head validado: 9d24dc51eda7ccd937e406c38e360b6d0dfbc8ab; main: 9fb238708ce7871b37e2870931ee49c8b3825128. Main local/origin limpas, árvore igual ao head validado.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/49894875173; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/49895498143. Ambos jobs de cada execução concluídos com success.
+- Production Ready observado em 2026-12-16 20:21:40 UTC: https://vercel.com/michael-eng-ais-projects/global-live-data/Huiq1V7ptvGXmxbXaVf6gpWFEVBU; ID dpl_Huiq1V7ptvGXmxbXaVf6gpWFEVBU, fonte main/SHA exato acima, duração 1m 32s.
+- URL única: https://global-live-data-gdtqseue6-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Seis páginas artigo/índice EN/PT/ES HTTP200, marcador de deployment, idioma, metadados, fontes e JSON-LD conferidos em 2026-12-16T20:21:45.001Z; sitemap inclui as três versões. Leituras públicas mobile/desktop e espanhol sem JavaScript passaram.
+- Página PT: https://global-live-data.vercel.app/pt/trending/world-darts-2027-sets-legs-deciding-set.
+- Painel Chrome autenticado existente verificou o deploy automático Git; sem duplicar deploy, serviço, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261216-2008-*. Históricos/TSE preservados.
+
 ## Conexoes
+- [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
+
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
 
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.

@@ -343,7 +343,14 @@ Node 24.22.1/Python 3.12.4. Passaram npm run check (lint, tipos, 101 unidades, h
 A abertura local registrou o favicon.ico 404 já conhecido; jornadas locais sem warnings. Na inspeção pública houve 3 aviso(s) do mesmo recurso. A primeira inspeção pública completou as seis jornadas, mas seu gate de console falhou: a aba herdou três prefetches localhost após o servidor local ter sido encerrado, além do favicon. O recibo da falha foi preservado. Repetida a mesma inspeção, sem alterar asserções, em nova sessão about:blank exclusivamente pública; passou. O recibo auxiliar separa explicitamente apenas o favicon 404, rejeitando qualquer outro erro/aviso; testes do repositório e CSP não mudaram. A asserção HTTP foi adaptada para a query desta pauta antes de rodar, sem reexecução para mascarar falha.
 Uma execução de ops:check exit0 em 2026-12-16T14:23:16.309Z retornou sete probes e nove feeds representativos Ready; recibo /tmp/gld-editorial-20261216-1408-ops.log. Não comprova saúde contínua ou cobertura integral. Sete históricos JSON e relatório TSE conservaram bytes/mtime; não houve captura TSE nesta rodada. WebKit/Safari nativo, carga e revisão editorial humana não executados. Recibos de CI/Production em [[release-status]].
 
+## Validação do Mundial de Dardos, 16 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram npm run check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Seis jornadas locais e seis públicas PT/EN/ES em 390/1280 px conferiram oito parágrafos, três fontes, metadados, âncoras, idiomas, filtro Darts, teclado e retorno. Espanhol também sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends; jornadas locais sem avisos. A captura pública registrou 1 aviso(s) do favicon.ico 404 conhecido, separado de qualquer outro erro/aviso. A sessão CLI pública foi aberta nova em about:blank, após encerrar a local, evitando prefetches herdados. Gates do projeto e CSP mantidos.
+Uma execução de ops:check exit0 retornou sete probes e nove feeds representativos Ready; não comprova saúde contínua nem cobertura integral. Sete JSON históricos e relatório TSE conservaram bytes/mtime, sem captura TSE editorial. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
+
 ## Conexoes
+- [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
+
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
 
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.

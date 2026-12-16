@@ -892,7 +892,14 @@ Verificadas as 73 pautas anteriores; não houve duplicação, imagens copiadas, 
 Artigo 75, `ipl-2027-auction-register-sold-squad-slots`, publicado em PT/EN/ES pela PR98. Pesquisa única exit0, seis mercados; query indiana `pathum nissanka ipl 2027`, observada em 2026-12-16T14:09:31.523Z. Os 74 artigos anteriores foram comparados. Quatro páginas primárias da IPL, do mesmo organizador, sustentam registro, lista anunciada, categorias vendido/não vendido e vagas estrangeiras como subconjunto do total. Ledger: docs/editorial/2026-12-16-ipl-auction.md.
 Contagens pertencem aos comunicados datados, sem promessa de lista atual. Não reproduzir totais dinâmicos, venda individual, saldo de equipe ou a previsão de publicação incompatível com a data do anúncio posterior. Diferença entre totais de datas distintas não foi reconciliada nem teve causa inferida. Exemplo fictício 4 vagas/1 estrangeira, após contratação 3/0, conferido em Python e Node. Texto original, referências e divulgação de IA/ausência de revisão humana preservados. Filtro Cricket e índice existentes; sem provider, imagem copiada ou mudança de cadência/escopo. Checks em [[validation-workflow]]; publicação em [[release-status]].
 
+## Mundial de Dardos: sets e desempate, 16 dezembro
+
+Artigo 76, `world-darts-2027-sets-legs-deciding-set`, publicado em PT/EN/ES pela PR99. Uma pesquisa exit0, seis mercados; query britânica `raymond van barneveld`, observada em 2026-12-16T20:09:24.196Z. Comparados os 75 artigos existentes. O Grand Slam anterior aborda melhor de 19 legs; esta pauta explica sets, soma de legs e exceção do set decisivo no Mundial 2026/27. Três páginas primárias renderizadas PDC/Alexandra Palace, concluídas às 20:12:25.800Z; o shell JavaScript não foi aceito como evidência. Ledger: docs/editorial/2026-12-16-world-darts-sets.md.
+Exemplos fictícios conferidos em Python e Node: três sets ganhos numa partida com 9–9 legs agregados; no set decisivo 3–2 não encerra, 4–2 encerra e, de 5–5, um leg decide 6–5. Preservar a exceção por edição; não inferir resultado de jogador ou causa da tendência. Texto original, fontes e divulgação de IA/ausência de revisão humana. Filtro Darts e índice existentes; sem feed, imagem, conta, gasto ou mudança de frequência/escopo. Validação em [[validation-workflow]] e publicação em [[release-status]].
+
 ## Conexoes
+- [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
+
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
 
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.

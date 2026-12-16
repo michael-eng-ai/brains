@@ -478,7 +478,11 @@ atualizado: "2026-12-16"
 
 - 2026-12-16: guia do leilão IPL publicado pela PR98; CI/Ready/páginas conferidos. [[2026-12-16-ipl-auction-editorial-release]].
 
+- 2026-12-16: guia do Mundial de Dardos publicado pela PR99; CI/Ready/páginas conferidos. [[2026-12-16-world-darts-editorial-release]].
+
 ## Conexoes
+- [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
+
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
 
 - [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
