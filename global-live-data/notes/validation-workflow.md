@@ -330,7 +330,16 @@ PR96: passaram npm run check (lint, tipos, 101 unidades, history/build/HTTP), 11
 O harness temporário inicial verificou URL antes da transição; espera explícita resolveu, sem alteração no produto. Ao abrir o navegador local houve 404 de favicon fora das jornadas; nenhuma falha de página editorial. Playwright CLI usado para inspeção e suíte do repositório para regressão. WebKit/Safari nativo, carga e revisão editorial humana não repetidos.
 Sete JSON históricos e relatório TSE mantêm bytes/mtimes; nenhum refresh TSE nesta tarefa. Um ops:check separado às 02:21:18 UTC: nove feeds representativos ready em sete requisições, não cobertura integral ou monitoramento contínuo. CI/SHA/Ready em [[release-status]].
 
+## Validação do guia de futsal, 16 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram npm run check (lint, tipos, 101 unidades, history/build e HTTP smoke), 11 testes de importação e 37 Chromium. O primeiro typecheck detectou a entrada ausente de Futsal no mapa de ícones; corrigida antes da execução completa aprovada. Nenhuma dependência ou contrato de provider mudou.
+Seis jornadas locais e seis públicas PT/EN/ES em 390/1280 px conferiram oito parágrafos, quatro fontes, metadados, índice/âncoras, idioma, filtro Futsal, teclado e retorno. Espanhol também sem JavaScript. Abertura/corpo/nota editorial inspecionados visualmente; sem overflow, erros de aplicação ou chamadas a Trends. O gate auxiliar de console público retornou exit1 por um único favicon.ico 404, identificado pelo log de console; o mesmo recurso já falhou na abertura local. As seis jornadas funcionais terminaram antes dessa asserção. Sem alteração do gate ou novo teste para ocultar a ressalva.
+Uma execução de npm run ops:check terminou exit0 em 2026-12-16T08:22:49.397Z: sete leituras limitadas, nove feeds representativos Ready. É uma observação pontual dos seletores, não prova de cobertura integral ou saúde contínua.
+Sete JSON históricos e relatório TSE preservaram bytes/mtime. Nenhuma aquisição TSE nesta rodada. Datas/fusos comparados em Python e Node. WebKit/Safari físico, carga e revisão editorial humana não executados; testes sintéticos não provam saúde contínua de providers. Recibos remotos em [[release-status]].
+
 ## Conexoes
+- [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
+
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
 
 - [[2026-12-16-tse-revision-release]] - Validação local, remota e limite da inspeção de navegador.

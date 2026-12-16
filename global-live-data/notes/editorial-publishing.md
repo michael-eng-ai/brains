@@ -882,7 +882,14 @@ Durante a entrega TSE PR95, o painel autenticado existente confirmou diretamente
 Artigo 73, `oscars-2027-vfx-shortlist-nominations-guide`, publicado em PT/EN/ES pela PR96. Pesquisa única exit0/seis mercados; query japonesa `アカデミー視覚効果賞` observada em 2026-12-16T02:07:29.952Z. Quatro fontes primárias da Academia sustentam texto original, datado e com divulgação de IA/ausência de revisão humana. Cinema é somente filtro de leitura; destino é o índice existente. Ledger: docs/editorial/2026-12-16-oscars-vfx.md.
 Verificadas as 72 pautas anteriores; não houve duplicação, imagens copiadas, previsão de vencedor ou novo feed. Resultados técnicos em [[validation-workflow]] e publicação em [[release-status]]. Próxima rodada retoma pesquisa normal, no máximo uma pauta verificável; calendário não foi alterado.
 
+## Futsal: relógio e pedidos de tempo, 16 dezembro
+
+Artigo 74, `futsal-clock-timeouts-spain-portugal-2026`, publicado em PT/EN/ES pela PR97. Pesquisa única exit0/seis mercados; query espanhola `selección femenina de fútbol sala de españa` observada em 2026-12-16T08:07:01.222Z. Quatro fontes primárias RFEF/UEFA/FIFA sustentam texto original, datado, com divulgação de IA/ausência de revisão humana. Futsal é somente filtro de leitura; destino é o índice existente. Ledger: docs/editorial/2026-12-16-futsal-clock.md.
+Verificadas as 73 pautas anteriores; não houve duplicação, imagens copiadas, placar atual ou novo feed. A prévia RFEF tem referência histórica inconsistente a 2003, excluída. As condições de concessão de tempo usam a regra FIFA atual, não o resumo abreviado da UEFA. Python/Node confirmaram quatro conversões com virada de data em Tóquio; exemplo de cronômetro é fictício. Checks em [[validation-workflow]] e publicação em [[release-status]]. Cadência preservada.
+
 ## Conexoes
+- [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
+
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
 
 - [[2026-12-16-tse-revision-release]] - Confirmação direta de Ready encerrou a pendência da entrega Focus.

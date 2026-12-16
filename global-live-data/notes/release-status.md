@@ -1346,7 +1346,19 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Confirmação de Ready via Chrome autenticado, pois o MCP havia retornado 403 na rodada TSE anterior. Não houve nova tentativa de login nem mudança de acesso. O antigo bloqueio Focus permanece resolvido.
 - Recibos locais /tmp/gld-editorial-20261216-0206-*: research, run, ci, ready, public, public-ui, ops e fingerprints. Limites de QA em [[validation-workflow]]; pauta em [[editorial-publishing]].
 
+## PR97: guia de futsal publicado, 16 dezembro
+
+- PR integrada/anexada: https://github.com/michael-eng-ai/global-live-data/pull/97.
+- Head validado: 5a271c99f0ec5781bbb890c18e7fcffd415fe706; main: d71628779e5e22e55656a80e7641a58a01a0c7d6. Main local/origin limpas e árvores iguais ao head validado.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/49751193336; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/49751764776. Ambos jobs de cada execução concluídos com success.
+- Production Ready observado em 2026-12-16T08:20:11.606527+00:00 no projeto existente: https://vercel.com/michael-eng-ais-projects/global-live-data/KaucYQa5AKtQ6JGrCLmN7LUkz5Tz; ID dpl_KaucYQa5AKtQ6JGrCLmN7LUkz5Tz, fonte main/SHA exato acima, duração 1m 25s.
+- URL única: https://global-live-data-4xecw4w0u-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Artigo e índice EN/PT/ES responderam HTTP200 com o marcador do deploy, título, descrição, referências, datas e JSON-LD corretos; sitemap conferido em 2026-12-16T08:20:16.397Z. Leituras públicas mobile/desktop e espanhol sem JavaScript passaram. Página PT: https://global-live-data.vercel.app/pt/trending/futsal-clock-timeouts-spain-portugal-2026.
+- Vercel conferida no painel Chrome autenticado existente; não foram criados deploy duplicado, conta, chave, permissões ou gastos. Recibos completos na PR e temporários /tmp/gld-editorial-20261216-0806-*. A revisão TSE PR95 permanece preservada.
+
 ## Conexoes
+- [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
+
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
 
 - [[2026-12-16-tse-revision-release]] - CI, merge, Production Ready e conferência pública.

@@ -1,26 +1,28 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Guia Oscar publicado em três idiomas; CI e Production Ready conferidos."
+resumo: "Guia futsal publicado em três idiomas; CI e Production Ready conferidos."
 tags: [global-live-data, estado, editorial, release]
 atualizado: "2026-12-16"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-16-oscars-editorial-release]], rodada editorial de 16 dezembro 02:06 UTC.
+Último handoff: [[2026-12-16-futsal-editorial-release]], rodada editorial de 16 dezembro 08:06 UTC.
 
-- Artigo 73 publicado em PT/EN/ES: etapas de seleção em efeitos visuais do Oscar. Fontes primárias, lead japonês e limites em [[editorial-publishing]].
-- PR96 integrada e anexada. Main/origin 651b0c2de0a7d1fa11bfebb8d0d6adf53a3dec18 limpas, iguais à árvore validada. Ambos jobs da PR/main e Production Ready no SHA exato confirmados. Recibos e URLs em [[release-status]].
-- Passaram 101 unidades, 11 importações, 37 Chromium, leituras mobile/desktop nos três idiomas e espanhol sem JavaScript; páginas públicas/metadados/sitemap verificados. Um ops representativo retornou nove feeds ready. Limites em [[validation-workflow]].
-- Dados TSE e sete arquivos históricos preservados; esta rodada não executou aquisição. Revisão PR95 permanece válida, incluindo turno2/RO. [[brazil-election-comparison]].
-- Próxima rodada editorial: sincronizar cérebro/main, conferir árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta nova verificável. Pular se insuficiente, duplicada ou exigir revisão humana. Manter a frequência existente.
-- Próxima rodada TSE segue [[refresh-tse-elections]]: uma captura --apply em Node24/Python3.11+ com gates preservados. Falha mantém publicação; changed=false não gera commit/PR/deploy.
-- Painel Chrome autenticado permitiu confirmar a Vercel. MCP havia retornado 403 na tarefa TSE anterior; não repetir tentativas cegas de CLI/login nem pedir novas credenciais sem necessidade. O antigo bloqueio Focus está resolvido.
-- Nenhuma conta, serviço, chave, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo. Servidor local próprio e navegador CLI encerrados; Next/eslint-config-next 16.4.5 preservados.
-- Domínio, piloto de nomes e NBA preparada/desativada continuam separados. [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
+- Artigo 74 publicado em PT/EN/ES: relógio, pedidos de tempo e horário anunciado de Espanha–Portugal. Fontes e lead em [[editorial-publishing]].
+- PR97 integrada/anexada. Main/origin d71628779e5e22e55656a80e7641a58a01a0c7d6 limpas, iguais à árvore validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
+- Passaram 101 unidades, 11 importações, 37 Chromium, leituras mobile/desktop locais/públicas nos três idiomas e espanhol sem JavaScript. Páginas/metadados/sitemap conferidos; limites em [[validation-workflow]].
+- Ressalva registrada: o gate auxiliar de console público falhou por favicon.ico 404, sem falha funcional. Ops representativo retornou nove feeds Ready em sete leituras. Servidor e navegador CLI próprios encerrados.
+- Sete JSON históricos e relatório TSE preservados; nenhuma aquisição nesta rodada. PR95 permanece válida com turno2/RO; [[brazil-election-comparison]].
+- Próxima rodada editorial: sincronizar cérebro/main, conferir árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta nova verificável entre 74 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
+- TSE segue [[refresh-tse-elections]]: uma captura --apply em Node 24/Python 3.11+ com gates preservados. Falha mantém publicação; changed=false não gera commit/PR/deploy.
+- Painel Chrome existente permitiu conferir Vercel; antigo bloqueio Focus resolvido. Nenhuma conta, serviço, chave, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
+- Domínio, piloto de nomes e NBA preparada/desativada continuam separados; [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-16-futsal-editorial-release]] - Guia de relógio e tempos do futsal publicado e validado.
+
 - [[2026-12-16-oscars-editorial-release]] - Guia Oscar publicado e validado.
 
 - [[2026-12-16-tse-revision-release]] - Revisão TSE publicada e verificada.
