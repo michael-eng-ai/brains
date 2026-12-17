@@ -909,7 +909,15 @@ Artigo 78, `avengers-doomsday-2026-cinema-premiere-special`, publicado PT/EN/ES 
 As datas territoriais de cinema (18 dezembro no Disney Movies, 16 dezembro no anúncio UK) não são uma única estreia mundial. O especial do tapete vermelho de 14 dezembro e a coleção de histórias anteriores são conteúdos distintos do longa. A ausência de data Disney+ para o filme limita-se às páginas consultadas; não calcular janela futura. Sem crítica do filme, consenso de avaliações, rumor de elenco, inventário ou catálogo mundial. Leads de incidentes não foram confirmados e ficaram fora.
 Cinema é filtro existente, com destino no índice. Texto original, fontes, apoio de IA e ausência de revisão humana visíveis; nenhuma imagem/trailer copiado ou provider novo. Cadência e escopo preservados. Checks em [[validation-workflow]], publicação em [[release-status]].
 
+## Libertadores: códigos preliminares, 17 dezembro
+
+Artigo 79, `libertadores-2027-preliminary-draw-labels`, publicado PT/EN/ES pela PR102. Uma pesquisa exit0/seis mercados; query brasileira `sorteio libertadores` observada em 2026-12-17T14:17:12.749Z. Comparados os 78 artigos anteriores. Três páginas primárias CONMEBOL/AFA conferidas até 14:20:47Z. Ledger: docs/editorial/2026-12-17-libertadores-path.md.
+E1-E3, C1-C8 e G1-G4 indicam vencedores das fases sucessivas; não são placares ou classificação já garantida. O sorteio de 17 dezembro 2026 é distinto dos jogos a partir de fevereiro 2027 e do sorteio de grupos de 17 março. Caminho conferido: 6/2=3; 3+13=16; 16/2=8; 8/2=4. Nenhum resultado, clube, par de confrontos ou horário foi inventado. A faixa inconsistente da Sudamericana na página AFA foi excluída; CONMEBOL corrobora o percurso Libertadores.
+Futebol é filtro existente, destino no índice. Texto original com fontes, apoio de IA e ausência de revisão humana; sem imagens copiadas ou provider novo. Cadência e escopo preservados. Checks em [[validation-workflow]], publicação em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
+
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
 
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.

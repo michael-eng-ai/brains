@@ -1400,7 +1400,20 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Página PT: https://global-live-data.vercel.app/pt/trending/avengers-doomsday-2026-cinema-premiere-special.
 - Painel Chrome autenticado existente verificou o deploy Git; sem deploy duplicado, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-0808-*. Históricos/TSE preservados.
 
+## PR102: Libertadores publicado, 17 dezembro
+
+- PR integrada: https://github.com/michael-eng-ai/global-live-data/pull/102. A chamada attach_pull_request falhou: limite de 100 anexos desta conversa. Link informado; não declarar anexada. Nenhum anexo antigo removido e nenhuma nova automação criada.
+- Head validado: 1b8823de92689de06c0845e9e4820b3a0bd8f7ca; main: b2fddcce30edb785a4377faa4bad318831ce5a80. Main/origin limpas, árvore igual à revisada.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/50075282008; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/50076091314. Ambos jobs em cada execução concluídos com success.
+- Production Ready observado em 2026-12-17 14:30:55 UTC: https://vercel.com/michael-eng-ais-projects/global-live-data/7d7vwkZtNpAh1s8wLUB3cjQmL1JA; ID dpl_7d7vwkZtNpAh1s8wLUB3cjQmL1JA, fonte main/SHA exato, duração 1m 20s.
+- URL única: https://global-live-data-6jhmds5el-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Seis páginas artigo/índice EN/PT/ES HTTP200, marcador do deploy, idioma, metadados, fontes e JSON-LD conferidos em 2026-12-17T14:31:00.119Z; sitemap inclui as três versões. Jornadas públicas mobile/desktop e espanhol sem JavaScript passaram.
+- Página PT: https://global-live-data.vercel.app/pt/trending/libertadores-2027-preliminary-draw-labels.
+- Painel Chrome autenticado existente verificou o deploy Git; sem deploy duplicado, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-1416-*. Históricos/TSE preservados.
+
 ## Conexoes
+- [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
+
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
 
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.

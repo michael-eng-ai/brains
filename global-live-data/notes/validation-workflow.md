@@ -358,7 +358,15 @@ Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. 
 Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram oito parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Cinema, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Jornadas locais sem avisos; públicas registraram 1 aviso(s) do favicon.ico 404 conhecido, separados de outros avisos/erros. CSP e gates preservados.
 Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua ou cobertura integral. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegadores CLI próprios encerrados. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
 
+## Validação Libertadores, 17 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Primeiro E2E: 36 passaram, contagem fixa Football esperava 11 e recebeu 12; alterada somente a expectativa legítima, rerun completo passou.
+Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram oito parágrafos, três fontes, metadados, âncoras, idiomas, filtro Futebol, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Local teve um favicon.ico 404 conhecido; público teve 1 aviso(s) desse recurso, separado de outros erros. CSP/gates preservados.
+Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegadores CLI próprios encerrados. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
+
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
 
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.

@@ -484,7 +484,11 @@ atualizado: "2026-12-17"
 
 - 2026-12-17: Doomsday publicado pela PR101; CI/Ready/páginas conferidos. [[2026-12-17-doomsday-editorial-release]].
 
+- 2026-12-17: Libertadores E/C/G publicado pela PR102, CI/Ready/páginas conferidos; anexo recusado por limite da conversa. [[2026-12-17-libertadores-editorial-release]].
+
 ## Conexoes
+- [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
+
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
 
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
