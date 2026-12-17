@@ -1,25 +1,27 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Guia Mundial de Dardos publicado nos três idiomas; CI, Ready e páginas conferidos."
+resumo: "On-matsuri publicado em três idiomas, com CI, Ready e páginas conferidos."
 tags: [global-live-data, estado, editorial, release]
-atualizado: "2026-12-16"
+atualizado: "2026-12-17"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-16-world-darts-editorial-release]], rodada editorial de 16 dezembro 20:08 UTC.
+Último handoff: [[2026-12-17-onmatsuri-editorial-release]], rodada editorial de 17 dezembro 02:12 UTC.
 
-- Artigo 76 publicado PT/EN/ES: sets, legs e desempate decisivo no Mundial 2026/27. Fontes/lead/limites em [[editorial-publishing]].
-- PR99 integrada/anexada. Main/origin 9fb238708ce7871b37e2870931ee49c8b3825128 limpas e iguais à árvore validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
-- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript, HTTP/metadados/sitemap. Favicon 404 conhecido separado no recibo público; [[validation-workflow]].
-- Ops pontual: sete probes, nove feeds Ready. Servidor e navegador CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
-- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 76 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
-- TSE segue [[refresh-tse-elections]]: uma captura --apply Node24/Python3.11+, gates preservados; changed=false não gera commit/PR/deploy. PR95 e turno2/RO válidos; revisão em [[brazil-election-comparison]].
+- Artigo 77 publicado PT/EN/ES: aviso datado de Nara, procissão, cerimônia e ônibus. Fontes/lead/limites em [[editorial-publishing]].
+- PR100 integrada/anexada. Main/origin 169b0b82ac8bccfd16990bdaa0c54465575f3abc limpas e árvore igual à validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
+- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript e HTTP/metadados/sitemap. Ressalvas em [[validation-workflow]].
+- Ops pontual: 7 probes e 9 feeds; estados observados: {'ready': 9}. Servidor e navegador CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
+- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 77 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
+- TSE segue [[refresh-tse-elections]]: uma captura --apply Node24/Python3.11+, gates preservados; changed=false não gera commit/PR/deploy. PR95 e turno2/RO válidos; [[brazil-election-comparison]].
 - Painel Chrome autenticado existente disponível. Nenhum serviço, conta, credencial, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
 - Domínio, nomes e NBA preparada/desativada continuam separados: [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
+
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
 
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.

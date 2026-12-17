@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Evidencias de merge, CI e publicacao Vercel."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-12-16"
+atualizado: "2026-12-17"
 ---
 
 # Estado da entrega
@@ -1378,7 +1378,20 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Página PT: https://global-live-data.vercel.app/pt/trending/world-darts-2027-sets-legs-deciding-set.
 - Painel Chrome autenticado existente verificou o deploy automático Git; sem duplicar deploy, serviço, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261216-2008-*. Históricos/TSE preservados.
 
+## PR100: On-matsuri publicado, 17 dezembro
+
+- PR integrada/anexada: https://github.com/michael-eng-ai/global-live-data/pull/100.
+- Head validado: 37f838d9f3838ae05062ed06be5876d53060cc23; main: 169b0b82ac8bccfd16990bdaa0c54465575f3abc. Main/origin limpas e árvore igual à revisada.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/49958484390; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/49959039067. Ambos jobs em cada execução concluídos com success.
+- Production Ready observado em 2026-12-17T02:27:24Z: https://vercel.com/michael-eng-ais-projects/global-live-data/7tsC5yA5DtNZdzVcCNYNgUvxfzsp; ID dpl_7tsC5yA5DtNZdzVcCNYNgUvxfzsp, fonte main/SHA exato, duração 1m 15s.
+- URL única: https://global-live-data-rg5nus1gu-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Seis páginas artigo/índice EN/PT/ES HTTP200, marcador do deploy, idioma, metadados, fontes e JSON-LD conferidos em 2026-12-17T02:27:40.794Z; sitemap inclui as três versões. Leituras públicas mobile/desktop e espanhol sem JavaScript passaram.
+- Página PT: https://global-live-data.vercel.app/pt/trending/nara-onmatsuri-2026-procession-cancelled-notice.
+- Painel Chrome autenticado existente verificou o deploy Git; sem duplicar deploy, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-0212-*. Históricos/TSE preservados.
+
 ## Conexoes
+- [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
+
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
 
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.

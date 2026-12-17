@@ -3,7 +3,7 @@ tipo: "historico"
 projeto: "global-live-data"
 resumo: "Linha do tempo com evidencias e limites das sessoes."
 tags: ["global-live-data", "historico"]
-atualizado: "2026-12-16"
+atualizado: "2026-12-17"
 ---
 
 # Historico
@@ -480,7 +480,11 @@ atualizado: "2026-12-16"
 
 - 2026-12-16: guia do Mundial de Dardos publicado pela PR99; CI/Ready/páginas conferidos. [[2026-12-16-world-darts-editorial-release]].
 
+- 2026-12-17: On-matsuri publicado pela PR100; CI/Ready/páginas conferidos. [[2026-12-17-onmatsuri-editorial-release]].
+
 ## Conexoes
+- [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
+
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
 
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.

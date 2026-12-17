@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-16"
+atualizado: "2026-12-17"
 ---
 
 # Publicacao editorial
@@ -897,7 +897,15 @@ Contagens pertencem aos comunicados datados, sem promessa de lista atual. Não r
 Artigo 76, `world-darts-2027-sets-legs-deciding-set`, publicado em PT/EN/ES pela PR99. Uma pesquisa exit0, seis mercados; query britânica `raymond van barneveld`, observada em 2026-12-16T20:09:24.196Z. Comparados os 75 artigos existentes. O Grand Slam anterior aborda melhor de 19 legs; esta pauta explica sets, soma de legs e exceção do set decisivo no Mundial 2026/27. Três páginas primárias renderizadas PDC/Alexandra Palace, concluídas às 20:12:25.800Z; o shell JavaScript não foi aceito como evidência. Ledger: docs/editorial/2026-12-16-world-darts-sets.md.
 Exemplos fictícios conferidos em Python e Node: três sets ganhos numa partida com 9–9 legs agregados; no set decisivo 3–2 não encerra, 4–2 encerra e, de 5–5, um leg decide 6–5. Preservar a exceção por edição; não inferir resultado de jogador ou causa da tendência. Texto original, fontes e divulgação de IA/ausência de revisão humana. Filtro Darts e índice existentes; sem feed, imagem, conta, gasto ou mudança de frequência/escopo. Validação em [[validation-workflow]] e publicação em [[release-status]].
 
+## On-matsuri: mudanças nos avisos, 17 dezembro
+
+Artigo 77, `nara-onmatsuri-2026-procession-cancelled-notice`, publicado PT/EN/ES pela PR100. Pesquisa única exit0/seis mercados; query japonesa `おん祭り`, observada em 2026-12-17T02:13:12.906Z. Comparados os 76 artigos anteriores. Quatro páginas primárias da associação de turismo, organizador e Nara Kotsu, conferidas até 02:17:51Z. Ledger: docs/editorial/2026-12-17-onmatsuri-notices.md.
+O aviso datado cancela a procissão, altera a cerimônia para cerca de 13h e diferencia as arquibancadas; o operador confirma ônibus normais. Não usar os horários gerais antigos de meio-dia/14h30 como arranjos atuais, nem ampliar o cancelamento a todo o festival. Chuva esperada é razão atribuída à associação, não observação meteorológica própria. Horários convertidos independentemente em Python/Node: Japão17/13h, Londres17/04h, São Paulo17/01h, México16/22h. Preservar aproximação.
+Página antiga de desvios e páginas do museu não foram obtidas diretamente; suas alegações ficaram fora do artigo. Python falhou por emissor TLS local; curl com verificação TLS padrão recuperou as quatro fontes citadas. Não desativar TLS nem publicar snippets como apuração suficiente. Culture/Cultura é somente filtro de leitura no índice existente. Texto original e divulgação de IA/ausência de revisão humana; sem imagem copiada, disponibilidade de ingresso, transporte ao vivo ou novo provider. Cadência/escopo preservados. Checks em [[validation-workflow]], publicação em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
+
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
 
 - [[2026-12-16-ipl-auction-editorial-release]] - Guia do leilão IPL publicado e verificado.
