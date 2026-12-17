@@ -1,25 +1,27 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "On-matsuri publicado em três idiomas, com CI, Ready e páginas conferidos."
+resumo: "Doomsday publicado em três idiomas, com CI, Ready e páginas conferidos."
 tags: [global-live-data, estado, editorial, release]
 atualizado: "2026-12-17"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-17-onmatsuri-editorial-release]], rodada editorial de 17 dezembro 02:12 UTC.
+Último handoff: [[2026-12-17-doomsday-editorial-release]], rodada editorial de 17 dezembro 08:08 UTC.
 
-- Artigo 77 publicado PT/EN/ES: aviso datado de Nara, procissão, cerimônia e ônibus. Fontes/lead/limites em [[editorial-publishing]].
-- PR100 integrada/anexada. Main/origin 169b0b82ac8bccfd16990bdaa0c54465575f3abc limpas e árvore igual à validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
+- Artigo 78 publicado PT/EN/ES: cinema, especial do tapete vermelho e coleção. Fontes/lead/limites em [[editorial-publishing]].
+- PR101 integrada/anexada. Main/origin 3d34000ae7a5115bc6901598e32ca72156d0be0c limpas e árvore igual à validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
 - Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript e HTTP/metadados/sitemap. Ressalvas em [[validation-workflow]].
-- Ops pontual: 7 probes e 9 feeds; estados observados: {'ready': 9}. Servidor e navegador CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
-- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 77 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
+- Ops pontual: 7 probes e 9 feeds; estados observados: {'ready': 9}. Servidor e navegadores CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
+- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 78 artigos. Pular se insuficiente, duplicada ou sensível. Cadência preservada.
 - TSE segue [[refresh-tse-elections]]: uma captura --apply Node24/Python3.11+, gates preservados; changed=false não gera commit/PR/deploy. PR95 e turno2/RO válidos; [[brazil-election-comparison]].
 - Painel Chrome autenticado existente disponível. Nenhum serviço, conta, credencial, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
 - Domínio, nomes e NBA preparada/desativada continuam separados: [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
+
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
 
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.

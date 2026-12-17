@@ -903,7 +903,15 @@ Artigo 77, `nara-onmatsuri-2026-procession-cancelled-notice`, publicado PT/EN/ES
 O aviso datado cancela a procissão, altera a cerimônia para cerca de 13h e diferencia as arquibancadas; o operador confirma ônibus normais. Não usar os horários gerais antigos de meio-dia/14h30 como arranjos atuais, nem ampliar o cancelamento a todo o festival. Chuva esperada é razão atribuída à associação, não observação meteorológica própria. Horários convertidos independentemente em Python/Node: Japão17/13h, Londres17/04h, São Paulo17/01h, México16/22h. Preservar aproximação.
 Página antiga de desvios e páginas do museu não foram obtidas diretamente; suas alegações ficaram fora do artigo. Python falhou por emissor TLS local; curl com verificação TLS padrão recuperou as quatro fontes citadas. Não desativar TLS nem publicar snippets como apuração suficiente. Culture/Cultura é somente filtro de leitura no índice existente. Texto original e divulgação de IA/ausência de revisão humana; sem imagem copiada, disponibilidade de ingresso, transporte ao vivo ou novo provider. Cadência/escopo preservados. Checks em [[validation-workflow]], publicação em [[release-status]].
 
+## Doomsday: cinema e especial, 17 dezembro
+
+Artigo 78, `avengers-doomsday-2026-cinema-premiere-special`, publicado PT/EN/ES pela PR101. Uma pesquisa exit0/seis mercados; query britânica `marvel avengers doomsday reviews`, observada em 2026-12-17T08:08:42.160Z. Comparados os 77 artigos anteriores. Quatro páginas primárias Disney Movies, Disney UK, ABC e Explore Disney+, conferidas até 08:09:39Z. Ledger: docs/editorial/2026-12-17-doomsday-release.md.
+As datas territoriais de cinema (18 dezembro no Disney Movies, 16 dezembro no anúncio UK) não são uma única estreia mundial. O especial do tapete vermelho de 14 dezembro e a coleção de histórias anteriores são conteúdos distintos do longa. A ausência de data Disney+ para o filme limita-se às páginas consultadas; não calcular janela futura. Sem crítica do filme, consenso de avaliações, rumor de elenco, inventário ou catálogo mundial. Leads de incidentes não foram confirmados e ficaram fora.
+Cinema é filtro existente, com destino no índice. Texto original, fontes, apoio de IA e ausência de revisão humana visíveis; nenhuma imagem/trailer copiado ou provider novo. Cadência e escopo preservados. Checks em [[validation-workflow]], publicação em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
+
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
 
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.

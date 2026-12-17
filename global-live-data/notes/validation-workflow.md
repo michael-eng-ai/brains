@@ -353,7 +353,14 @@ Uma execução de ops:check exit0 retornou sete probes e nove feeds representati
 Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram oito parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Culture/Cultura, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Jornadas locais sem avisos; públicas registraram 1 aviso(s) do favicon.ico 404 conhecido, separados de outros avisos/erros. CSP e gates do projeto preservados.
 Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua ou cobertura integral. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegador CLI próprios encerrados. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
 
+## Validação Doomsday, 17 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram oito parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Cinema, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Jornadas locais sem avisos; públicas registraram 1 aviso(s) do favicon.ico 404 conhecido, separados de outros avisos/erros. CSP e gates preservados.
+Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua ou cobertura integral. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegadores CLI próprios encerrados. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
+
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
 
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.

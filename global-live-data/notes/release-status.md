@@ -1389,7 +1389,20 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Página PT: https://global-live-data.vercel.app/pt/trending/nara-onmatsuri-2026-procession-cancelled-notice.
 - Painel Chrome autenticado existente verificou o deploy Git; sem duplicar deploy, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-0212-*. Históricos/TSE preservados.
 
+## PR101: Doomsday publicado, 17 dezembro
+
+- PR integrada/anexada: https://github.com/michael-eng-ai/global-live-data/pull/101.
+- Head validado: bd179a6a8313cfc0c04814674fb26674f93c9cdd; main: 3d34000ae7a5115bc6901598e32ca72156d0be0c. Main/origin limpas, árvore igual à revisada.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/50008280700; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/50008877771. Ambos jobs em cada execução concluídos com success.
+- Production Ready observado em 2026-12-17T08:21:13.958968+00:00: https://vercel.com/michael-eng-ais-projects/global-live-data/DfRf1hcKnHTL4prhcfEoLrD1LvkL; ID dpl_DfRf1hcKnHTL4prhcfEoLrD1LvkL, fonte main/SHA exato, duração 1m 20s.
+- URL única: https://global-live-data-jd85kqf8u-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Seis páginas artigo/índice EN/PT/ES HTTP200, marcador do deploy, idioma, metadados, fontes e JSON-LD conferidos em 2026-12-17T08:21:19.156Z; sitemap inclui as três versões. Leituras públicas mobile/desktop e espanhol sem JavaScript passaram.
+- Página PT: https://global-live-data.vercel.app/pt/trending/avengers-doomsday-2026-cinema-premiere-special.
+- Painel Chrome autenticado existente verificou o deploy Git; sem deploy duplicado, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-0808-*. Históricos/TSE preservados.
+
 ## Conexoes
+- [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
+
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
 
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.

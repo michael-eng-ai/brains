@@ -482,7 +482,11 @@ atualizado: "2026-12-17"
 
 - 2026-12-17: On-matsuri publicado pela PR100; CI/Ready/páginas conferidos. [[2026-12-17-onmatsuri-editorial-release]].
 
+- 2026-12-17: Doomsday publicado pela PR101; CI/Ready/páginas conferidos. [[2026-12-17-doomsday-editorial-release]].
+
 ## Conexoes
+- [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
+
 - [[2026-12-17-onmatsuri-editorial-release]] - On-matsuri: avisos datados e publicação verificada.
 
 - [[2026-12-16-world-darts-editorial-release]] - Guia de sets e desempate do Mundial de Dardos publicado.
