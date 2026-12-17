@@ -486,7 +486,11 @@ atualizado: "2026-12-17"
 
 - 2026-12-17: Libertadores E/C/G publicado pela PR102, CI/Ready/páginas conferidos; anexo recusado por limite da conversa. [[2026-12-17-libertadores-editorial-release]].
 
+- 2026-12-17: guia de acesso Steam publicado pela PR103, CI/Ready/páginas conferidos; anexo recusado por limite da conversa. [[2026-12-17-steam-editorial-release]].
+
 ## Conexoes
+- [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
+
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
 
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.

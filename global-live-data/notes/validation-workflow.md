@@ -364,7 +364,15 @@ Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/b
 Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram oito parágrafos, três fontes, metadados, âncoras, idiomas, filtro Futebol, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Local teve um favicon.ico 404 conhecido; público teve 1 aviso(s) desse recurso, separado de outros erros. CSP/gates preservados.
 Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegadores CLI próprios encerrados. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
 
+## Validação Steam, 17 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/build, HTTP smoke), 11 importações e 37 Chromium. Suites completas aprovadas na primeira execução; nenhum teste alterado.
+Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram seis parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Gaming, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Jornadas locais completas sem warnings; público teve 0 aviso(s) conhecido(s) de favicon 404, separado de outros erros. CSP/gates preservados.
+Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua. A sonda HTTP inicial com urllib encontrou CA local ausente; a conferência passou com curl do sistema e TLS verificado, sem ignorar certificados. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegador CLI próprios encerrados. O wrapper de fechamento ficou pendente; foi interrompido e somente o daemon steam2017 e seu navegador temporário, identificados por PID/comando, receberam SIGTERM e tiveram a saída confirmada. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
+
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
 
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.

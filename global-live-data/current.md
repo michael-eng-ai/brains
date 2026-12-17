@@ -1,26 +1,28 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Libertadores E/C/G publicado com CI/Ready/páginas verificados; limite de anexos registrado."
+resumo: "Guia Steam publicado com CI/Ready/páginas verificados; limite de anexos registrado."
 tags: [global-live-data, estado, editorial, release]
 atualizado: "2026-12-17"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-17-libertadores-editorial-release]], rodada editorial de 17 dezembro 14:16 UTC.
+Último handoff: [[2026-12-17-steam-editorial-release]], rodada editorial de 17 dezembro 20:17 UTC.
 
-- Artigo 79 publicado PT/EN/ES: códigos E/C/G e caminho da fase preliminar. Fontes/lead/limites em [[editorial-publishing]].
-- PR102 integrada; main/origin b2fddcce30edb785a4377faa4bad318831ce5a80 limpas e árvore igual à validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
-- Anexo da PR recusado pelo aplicativo: conversa atingiu 100 anexos. Link informado; não declarar anexada, não remover anexos antigos nem criar automação para contornar.
-- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript e HTTP/metadados/sitemap. Contagem Football corrigida de 11 para 12; ressalvas em [[validation-workflow]].
-- Ops pontual: 7 probes e 9 feeds; estados observados: {'ready': 9}. Servidor/navegadores CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
-- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 79 artigos. Pular se insuficiente/duplicada/sensível. Cadência preservada.
+- Artigo 80 publicado PT/EN/ES: modalidades de acesso gratuito Steam. Fontes/lead/limites em [[editorial-publishing]].
+- PR103 integrada; main/origin 7dfbecb43af954a17edf75c4bf9562dc3da4f07d limpas e árvore igual à validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
+- Anexo PR recusado pelo aplicativo: conversa atingiu 100 anexos. Link informado; não declarar anexada, remover anexos antigos nem criar automação para contornar.
+- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript e HTTP/metadados/sitemap. Ressalvas em [[validation-workflow]].
+- Ops pontual: 7 probes e 9 feeds; estados observados: {'ready': 9}. Servidor/navegador CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
+- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 80 artigos. Pular se insuficiente/duplicada/sensível. Cadência preservada.
 - TSE segue [[refresh-tse-elections]]: uma captura --apply Node24/Python3.11+, gates preservados; changed=false não gera commit/PR/deploy. PR95 e turno2/RO válidos; [[brazil-election-comparison]].
 - Painel Chrome autenticado existente disponível. Nenhum serviço, conta, credencial, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
 - Domínio, nomes e NBA preparada/desativada seguem separados: [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
+
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
 
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.

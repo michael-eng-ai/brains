@@ -1411,7 +1411,20 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Página PT: https://global-live-data.vercel.app/pt/trending/libertadores-2027-preliminary-draw-labels.
 - Painel Chrome autenticado existente verificou o deploy Git; sem deploy duplicado, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-1416-*. Históricos/TSE preservados.
 
+## PR103: Steam publicado, 17 dezembro
+
+- PR integrada: https://github.com/michael-eng-ai/global-live-data/pull/103. attach_pull_request recusado: limite de 100 anexos desta conversa. Link informado; não declarar anexada. Nenhum anexo antigo removido e nenhuma automação criada.
+- Head validado: aa065ead69538ae447628599764ee4530683472e; main: 7dfbecb43af954a17edf75c4bf9562dc3da4f07d. Main/origin limpas, árvore igual à revisada.
+- CI PR: https://github.com/michael-eng-ai/global-live-data/actions/runs/50149264448; CI main: https://github.com/michael-eng-ai/global-live-data/actions/runs/50149774776. Ambos jobs em cada execução concluídos com success.
+- Production Ready observado em 2026-12-17T20:28:39.326436+00:00: https://vercel.com/michael-eng-ais-projects/global-live-data/C76qzdm1E6knLPH97hiuj8RPyxXV; ID dpl_C76qzdm1E6knLPH97hiuj8RPyxXV, fonte main/SHA exato, duração 1m 33s.
+- URL única: https://global-live-data-rdbllycxb-michael-eng-ais-projects.vercel.app; alias https://global-live-data.vercel.app.
+- Seis páginas artigo/índice EN/PT/ES HTTP200, marcador do deploy, idioma, metadados, fontes e JSON-LD conferidos em 2026-12-17T20:29:34.817900+00:00; sitemap inclui as três versões. Jornadas públicas mobile/desktop e espanhol sem JavaScript passaram.
+- Página PT: https://global-live-data.vercel.app/pt/trending/steam-free-weekend-keep-demo-access-guide.
+- Painel Chrome autenticado existente verificou o deploy Git; sem deploy duplicado, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-2017-*. Históricos/TSE preservados.
+
 ## Conexoes
+- [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
+
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
 
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.

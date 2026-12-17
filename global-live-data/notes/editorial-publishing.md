@@ -915,7 +915,15 @@ Artigo 79, `libertadores-2027-preliminary-draw-labels`, publicado PT/EN/ES pela 
 E1-E3, C1-C8 e G1-G4 indicam vencedores das fases sucessivas; não são placares ou classificação já garantida. O sorteio de 17 dezembro 2026 é distinto dos jogos a partir de fevereiro 2027 e do sorteio de grupos de 17 março. Caminho conferido: 6/2=3; 3+13=16; 16/2=8; 8/2=4. Nenhum resultado, clube, par de confrontos ou horário foi inventado. A faixa inconsistente da Sudamericana na página AFA foi excluída; CONMEBOL corrobora o percurso Libertadores.
 Futebol é filtro existente, destino no índice. Texto original com fontes, apoio de IA e ausência de revisão humana; sem imagens copiadas ou provider novo. Cadência e escopo preservados. Checks em [[validation-workflow]], publicação em [[release-status]].
 
+## Steam: acesso gratuito, 17 dezembro
+
+Artigo 80, `steam-free-weekend-keep-demo-access-guide`, publicado PT/EN/ES pela PR103. Uma pesquisa exit0/seis mercados; query britânica `steam free games` observada em 2026-12-17T20:18:18.776Z. Comparados os 79 artigos anteriores; guia GTA VI cobre embalagem/preload e não modalidades Steam. Ledger: docs/editorial/2026-12-17-steam-access.md.
+Quatro documentos primários Valve/Steamworks conferidos até 20:19:13Z: Free Weekends, Free to Keep, Free To Play Games e Demos. São quatro referências relevantes do mesmo operador, não quatro organizações independentes. A FAQ Steam Support sem corpo legível foi substituída por documentação Steamworks diretamente lida. Nenhuma data de publicação inventada para documentação sem data.
+Acesso temporário, janela de resgate, conteúdo opcional pago e escopo/progresso da demo são distinguidos. Nenhuma oferta atual, preço, prazo de promoção, transferência obrigatória de saves ou garantia de serviço perpétuo é afirmada. Cinco seções/seis parágrafos por idioma, referências, apoio de IA e ausência de revisão humana visíveis. Gaming/filtro/índice existentes; sem imagens copiadas, provider ou escopo novo. Checks em [[validation-workflow]], publicação em [[release-status]].
+
 ## Conexoes
+- [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
+
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
 
 - [[2026-12-17-doomsday-editorial-release]] - Doomsday: cinema e especial, publicação verificada.
