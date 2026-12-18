@@ -91,6 +91,8 @@ Comece pelo estado atual e pela sessao mais recente. Fatos de produto ficam nas 
 - [[harvest-inventory]] - Fontes lidas, evidencias e lacunas da inicializacao.
 
 ## Sessoes
+- [[2026-12-18-editorial-research-network-blocked]] - Pesquisa falhou nos seis mercados; rodada editorial preservada.
+
 - [[2026-12-18-tse-mg-retention-blocked]] - Bloqueio MG/1 e preservacao da edicao publicada.
 
 - [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
@@ -244,6 +246,8 @@ Comece pelo estado atual e pela sessao mais recente. Fatos de produto ficam nas 
 Catalogo gerado: [[catalog]]. Guias de pasta README.md sao templates de escrita, nao notas do grafo.
 
 ## Conexoes
+- [[2026-12-18-editorial-research-network-blocked]] - Pesquisa falhou nos seis mercados; rodada editorial preservada.
+
 - [[2026-12-18-tse-mg-retention-blocked]] - Bloqueio MG/1 e preservacao da edicao publicada.
 
 - [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.

@@ -502,7 +502,11 @@ atualizado: "2026-12-18"
 
 - 2026-12-18 19:49 UTC: TSE mudou de PE para MG federal/1, captura unica exit 1/blocked 19:51:27Z; canonicos/editorial/candidato e publico 2026/2022 preservados, 11+3 testes offline passaram. Main e46aaf8 limpa, branch vazia removida, sem publicacao. [[2026-12-18-tse-mg-retention-blocked]].
 
+- 2026-12-18 20:19 UTC: pesquisa editorial unica exit 1, seis mercados error; falhas Git/conector e retorno do pull do cerebro registrados. Main limpa, 83 artigos preservados, sem publicacao. [[2026-12-18-editorial-research-network-blocked]].
+
 ## Conexoes
+- [[2026-12-18-editorial-research-network-blocked]] - Pesquisa falhou nos seis mercados; rodada editorial preservada.
+
 - [[2026-12-18-tse-mg-retention-blocked]] - Bloqueio MG/1 e preservacao da edicao publicada.
 
 - [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.

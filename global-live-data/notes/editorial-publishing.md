@@ -937,7 +937,15 @@ Tres secoes/quatro paragrafos originais por idioma, sem placar ou alegacao pesso
 Artigo 83 `fuji-marathon-2026-gun-net-time-certificate` PT/EN/ES, PR106. Uma pesquisa US/BR/GB/ES/JP/IN exit 0 com seis mercados ready; JP `富士山マラソン` observada em 2026-12-18T14:20:23.049Z. Comparados 82 artigos, pauta distinta do guia de inscricao de Valencia. Quatro corpos primarios do organizador/RUNNET lidos ate 14:22:01Z. Ledger de apuracao e limites: docs/editorial/2026-12-18-fuji-timing.md.
 Tres secoes/seis paragrafos por idioma explicam tempo bruto/liquido, split/lap e certificado provisorio/final. Dois exemplos explicitamente ficticios conferidos em Python/Node. Sem resultados individuais, prazo de finalizacao, imagem copiada ou inferencia da causa da tendencia. PDF indisponivel e trechos inconsistentes do rodape/calendario nao sustentam afirmacoes. Filtro Running, indice e divulgacao de IA/ausencia de revisao humana existentes; sem provider ou produto novo. [[validation-workflow]] e [[release-status]].
 
+## Pesquisa indisponivel nos seis mercados, 18 dezembro 20:19 UTC
+
+Uma unica execucao `npm run editorial:research -- US BR GB ES JP IN`, Node 24.22.1, de 2026-12-18T20:23:49.588364Z a 20:24:40.021890Z, exit 1. Os seis mercados retornaram error, observedAt null e lista de topicos vazia: falha de obtencao, nao evidencia de ausencia de tendencias. Permanecem 83 artigos. Sem lead atual, nenhuma pauta foi selecionada ou apurada e a rodada foi pulada; nao reutilizar observacoes anteriores como atuais.
+Git fetch inicial terminou e main/origin local coincidiam em e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d. O pull posterior ficou sem resposta; somente sua propria arvore de processos foi encerrada, antes da pesquisa. O conector GitHub tambem falhou no transporte. Nao foi comprovada uma causa comum nem uma indisponibilidade geral dos provedores. O cerebro estava sincronizado no inicio; novo pull --ff-only limitado a 30 segundos terminou exit 0, Already up to date, em 20:26:31.850847Z. Isso nao revalida a pesquisa que falhou. Recibos: /tmp/gld-editorial-20261218-2019-*.
+Main permaneceu limpa no mesmo SHA. Sete JSON historicos, catalogo, i18n e relatorio TSE conservaram bytes/mtime, conferidos em 20:26:18.839729Z. Sem branch, commit, PR, deploy ou mudanca de datas do produto. Check completo, importacoes, E2E, UI, CI, Vercel e paginas publicas nao repetidos sem alteracao; evidencias da publicacao Fuji e condicoes USD/TSE anteriores continuam historicas. Proxima rodada mantem a frequencia existente, retoma Git/cerebro e faz nova pesquisa apenas quando prevista; nao contornar gates, forcar refresh ou inventar dados.
+
 ## Conexoes
+- [[2026-12-18-editorial-research-network-blocked]] - Pesquisa falhou nos seis mercados; rodada editorial preservada.
+
 - [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
 
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.

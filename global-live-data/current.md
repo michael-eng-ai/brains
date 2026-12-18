@@ -1,18 +1,19 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Fuji publicado; USD error na amostra anterior; TSE MG federal/1 bloqueado."
+resumo: "Pesquisa editorial falhou; Fuji preservado, USD e TSE MG seguem evidencias anteriores."
 tags: [global-live-data, estado, editorial, release, eleicoes]
 atualizado: "2026-12-18"
 ---
 
 # Estado atual
 
-Ultimo handoff: [[2026-12-18-tse-mg-retention-blocked]], rodada TSE 18 dezembro 19:49 UTC. Ultima publicacao: [[2026-12-18-fuji-editorial-release]].
+Ultimo handoff: [[2026-12-18-editorial-research-network-blocked]], rodada editorial 18 dezembro 20:19 UTC. Ultima publicacao: [[2026-12-18-fuji-editorial-release]].
 
+- Rodada editorial 20:19 UTC pulada: pesquisa unica exit 1, seis mercados error sem observacao atual. Pull do produto travou e conector GitHub falhou no transporte; pull do cerebro voltou a responder. Causa nao comprovada. Sem alteracao/publicacao do produto; [[editorial-publishing]].
 - Artigo 83 PT/EN/ES publicado pela PR106: tempos bruto/liquido, splits e certificados Fuji. [[editorial-publishing]].
-- Main/origin e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d limpas; ambos jobs PR/main, Production Ready no SHA exato e paginas publicas verificados. [[release-status]].
-- 101 unidades, 11 importacoes, 37 Chromium; seis jornadas locais e seis publicas mobile/desktop, espanhol sem JavaScript. [[validation-workflow]].
+- Main local limpa em e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d, igual ao origin obtido no fetch inicial; pull posterior nao concluiu. Ambos jobs PR/main, Production Ready e paginas foram verificados na publicacao Fuji, nao nesta rodada. [[release-status]].
+- Na publicacao Fuji passaram 101 unidades, 11 importacoes e 37 Chromium; seis jornadas locais e seis publicas mobile/desktop, espanhol sem JavaScript. Nao repetidos nesta rodada. [[validation-workflow]].
 - Sondagem 14:31 UTC exit 2: USD error, oito demais feeds representativos ready, incluindo recuperacoes pontuais Lisboa/Brasileirao. Causa nao estabelecida; USD sem nova tentativa antes de 15:31:08.814Z. [[football-fx-pilot]], [[met-forecast]], [[brasileirao-nba-feeds]].
 - TSE mudou para bloqueio MG deputado federal/turno 1; uma captura 19:49 UTC, exit 1/blocked 19:51:27Z, nao changed=false. Canonicos e exports publicos 2026/2022 preservados; 11 importacoes e 3 testes de retencao passaram. Sem mudanca do produto, PR ou deploy. [[2026-12-18-tse-mg-retention-blocked]].
 - Proximo editorial: sincronizar cerebro/main, arvore livre, uma pesquisa seis mercados e no maximo uma pauta entre 83 artigos; pular insuficiente/duplicada/sensivel. [[editorial-publishing]].
@@ -21,6 +22,8 @@ Ultimo handoff: [[2026-12-18-tse-mg-retention-blocked]], rodada TSE 18 dezembro 
 - Nenhuma conta, chave, servico, gasto, anuncios/analytics, CI ou frequencia alterados.
 
 ## Conexoes
+- [[2026-12-18-editorial-research-network-blocked]] - Pesquisa falhou nos seis mercados; rodada editorial preservada.
+
 - [[2026-12-18-tse-mg-retention-blocked]] - Bloqueio MG/1 e preservacao da edicao publicada.
 
 - [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
