@@ -3,7 +3,7 @@ tipo: "moc"
 projeto: "global-live-data"
 resumo: "Mapa de conhecimento e entrada do projeto."
 tags: ["global-live-data", "moc"]
-atualizado: "2026-12-17"
+atualizado: "2026-12-18"
 ---
 
 # Global Live Data
@@ -91,6 +91,8 @@ Comece pelo estado atual e pela sessao mais recente. Fatos de produto ficam nas 
 - [[harvest-inventory]] - Fontes lidas, evidencias e lacunas da inicializacao.
 
 ## Sessoes
+- [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
@@ -234,6 +236,8 @@ Comece pelo estado atual e pela sessao mais recente. Fatos de produto ficam nas 
 Catalogo gerado: [[catalog]]. Guias de pasta README.md sao templates de escrita, nao notas do grafo.
 
 ## Conexoes
+- [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.

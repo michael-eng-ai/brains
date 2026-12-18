@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Comparacao oficial Brasil 2026/2022, Senado e quarentena de divergencias TSE."
 tags: [global-live-data, eleicoes, historico, qualidade]
-atualizado: "2026-12-16"
+atualizado: "2026-12-18"
 ---
 
 # Comparacao de eleicoes brasileiras
@@ -575,7 +575,19 @@ Todos os somatórios partidários reconciliam com válidos; válidos+brancos+nul
 
 PR95 integrada e verificada em Production Ready; recibos em [[release-status]], checks em [[validation-workflow]]. Export público às 01:59:08 UTC igual ao canônico integralmente, inclusive proveniência/datas, com apenas ordenação de recortes/partidos normalizada. 2026:170/1996; 2022:176/2217. Recibos locais prefixo /tmp/gld-tse-20261216-0125: before, run, audit, final-local, public, production-ready e pr/main-ci JSON. Podem expirar; Git/PR conservam evidências de release.
 
+## Bloqueio de retenção PE em 18 dezembro, 01:35 UTC
+
+Main atualizada/limpa 7dfbecb43af954a17edf75c4bf9562dc3da4f07d; branch temporária codex/tse-refresh-20261218-0135. Uma execução `npm run history:refresh:tse -- --apply`, Node v24.22.1/Python 3.12.4, de 2026-12-18T01:36:38.128915+00:00 a 2026-12-18T01:36:47.329659+00:00. Saída 1, relatório atual blocked em 2026-12-18T01:36:47.321Z: `Previously published selections lost or inconsistent: [(6, 'PE', 1), (7, 'PE', 1)]`. São deputado federal e estadual de Pernambuco, turno 1. A captura anterior de 17 dezembro 19:35 UTC havia sido no-op válido; este novo impedimento não é changed=false nem atualização válida.
+
+Investigação em scripts/import-tse-history.py:77-134 e scripts/refresh-tse.py:58-83: aggregate retira seleções cujas somas partidárias não reconciliam; guard_candidate também detecta ausência de seleção elegível. A mensagem atual não distingue esses caminhos. Falha anterior à escrita do novo candidato/relatório Python; identidades, hashes e totais desta captura não ficaram disponíveis no relatório de erro. O candidato ignorado ainda tem mtime 2026-12-17T19:35:26.062144+00:00; não o apresentar como evidência nova. Nenhuma causa jurídica, eleitoral ou operacional externa foi estabelecida; nenhum segundo download, alteração do importador ou relaxamento de gates.
+
+Sete JSON históricos e catálogo editorial preservados em bytes/mtime. Lock ausente; somente as duas pastas antigas de staging continuam. Exports 2026/2022 iguais integralmente aos canônicos, inclusive proveniência/datas, até 2026-12-18T01:37:50.413155+00:00, normalizada apenas a ordenação dos recortes/partidos. Permanecem 170/176 recortes, 1996/2217 agregados, ambos turnos e RO. Na edição 2026 preservada, PE federal/estadual mantém valid e soma partidária 5.264.503/5.248.293; esses números pertencem à versão publicada, não à captura bloqueada.
+
+Passaram offline 11 testes Python de importação e 3 TypeScript de refresh/retenção. Check completo, E2E, UI, CI e Ready não repetidos, pois não houve mudança do produto. Main/origin limpas, branch vazia removida; nenhum commit/PR/deploy do produto. Recibos em /tmp/gld-tse-20261218-0135-before.json, -exit.json, -refresh.log, -verification.json, -public.json e -completion.json. Próxima captura somente na rotina existente, com os mesmos gates. Bloqueio idêntico sem novidade pode ficar silencioso; alteração material/recuperação deve ser registrada. [[2026-12-18-tse-pe-retention-blocked]].
+
 ## Conexoes
+- [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
+
 - [[2026-12-16-tse-revision-release]] - Captura reconciliada e publicação da revisão de onze recortes.
 - [[2026-12-15-tse-rr-retention-blocked]] - Retenção RR bloqueou a captura; preservação e testes conferidos.
 - [[2026-11-25-tse-timeout-blocked]] - Timeout sem perda dos dados publicados.

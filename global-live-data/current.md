@@ -1,26 +1,27 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Guia Steam publicado com CI/Ready/páginas verificados; limite de anexos registrado."
-tags: [global-live-data, estado, editorial, release]
-atualizado: "2026-12-17"
+resumo: "TSE bloqueado por PE/1; dados preservados, última publicação Steam válida."
+tags: [global-live-data, estado, eleicoes, retencao, editorial]
+atualizado: "2026-12-18"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-17-steam-editorial-release]], rodada editorial de 17 dezembro 20:17 UTC.
+Último handoff: [[2026-12-18-tse-pe-retention-blocked]], rodada TSE de 18 dezembro 01:35 UTC.
 
-- Artigo 80 publicado PT/EN/ES: modalidades de acesso gratuito Steam. Fontes/lead/limites em [[editorial-publishing]].
-- PR103 integrada; main/origin 7dfbecb43af954a17edf75c4bf9562dc3da4f07d limpas e árvore igual à validada. Ambos jobs PR/main e Production Ready no SHA exato observados; [[release-status]].
-- Anexo PR recusado pelo aplicativo: conversa atingiu 100 anexos. Link informado; não declarar anexada, remover anexos antigos nem criar automação para contornar.
-- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript e HTTP/metadados/sitemap. Ressalvas em [[validation-workflow]].
-- Ops pontual: 7 probes e 9 feeds; estados observados: {'ready': 9}. Servidor/navegador CLI próprios encerrados. Sete JSON históricos e relatório TSE preservados; nenhuma aquisição TSE nesta rodada.
-- Próxima rodada: sincronizar cérebro/main, árvore livre, pesquisar seis mercados uma vez e selecionar no máximo uma pauta entre 80 artigos. Pular se insuficiente/duplicada/sensível. Cadência preservada.
-- TSE segue [[refresh-tse-elections]]: uma captura --apply Node24/Python3.11+, gates preservados; changed=false não gera commit/PR/deploy. PR95 e turno2/RO válidos; [[brazil-election-comparison]].
-- Painel Chrome autenticado existente disponível. Nenhum serviço, conta, credencial, gasto, anúncio, analytics, permissão de CI, automação ou escopo novo.
-- Domínio, nomes e NBA preparada/desativada seguem separados: [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
+- Captura única --apply saiu 1/blocked: deputado federal/estadual PE no turno 1 ausentes ou inconsistentes. Causa externa não determinada; diagnóstico/recibos em [[brazil-election-comparison]]. Não é changed=false.
+- Dados publicados 2026/2022 iguais aos canônicos, 170/176 recortes e 1996/2217 agregados; ambos turnos, PE e RO preservados. Sete JSON e catálogo editorial mantiveram bytes/mtime; lock ausente e staging antigo intacto.
+- Main/origin 7dfbecb43af954a17edf75c4bf9562dc3da4f07d limpas; branch temporária vazia removida. Nenhum commit/PR/deploy do produto. Passaram 11 testes de importação e 3 de retenção; check/E2E/UI/CI/Ready não repetidos nesta falha sem alteração.
+- Próxima rodada TSE: uma captura, mesmos gates, sem retries na rodada. Falha PE idêntica sem novidade pode ser silenciosa. Publicação apenas após mudança válida e fluxo completo de [[refresh-tse-elections]].
+- Última publicação permanece Steam, artigo 80 PT/EN/ES, PR103. CI/Production Ready/SHA/páginas foram verificados na rodada anterior; [[release-status]], [[editorial-publishing]] e [[validation-workflow]]. Esta captura não revalida esses recibos de deploy.
+- Editorial segue separado: uma pesquisa dos seis mercados, no máximo uma pauta útil e distinta entre 80 artigos; pular se insuficiente/duplicada/sensível. Cadência preservada.
+- Limite do aplicativo: conversa tem 100 anexos, PR não pôde ser anexada na última publicação. Informar link, não declarar anexada, remover anexos antigos ou criar automação para contornar.
+- Nenhuma mudança de serviço, conta, credencial, gasto, anúncio, analytics, CI, automação ou escopo. Domínio/NBA permanecem em [[launch-readiness]], [[brand-name-testing]] e [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.

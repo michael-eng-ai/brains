@@ -3,7 +3,7 @@ tipo: "historico"
 projeto: "global-live-data"
 resumo: "Linha do tempo com evidencias e limites das sessoes."
 tags: ["global-live-data", "historico"]
-atualizado: "2026-12-17"
+atualizado: "2026-12-18"
 ---
 
 # Historico
@@ -488,7 +488,11 @@ atualizado: "2026-12-17"
 
 - 2026-12-17: guia de acesso Steam publicado pela PR103, CI/Ready/páginas conferidos; anexo recusado por limite da conversa. [[2026-12-17-steam-editorial-release]].
 
+- 2026-12-18: captura TSE bloqueada por PE federal/estadual no turno 1; dados públicos/canônicos preservados e 14 testes offline aprovados. Sem publicação. [[2026-12-18-tse-pe-retention-blocked]].
+
 ## Conexoes
+- [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.

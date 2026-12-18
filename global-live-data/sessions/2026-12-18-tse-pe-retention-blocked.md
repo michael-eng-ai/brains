@@ -1,0 +1,36 @@
+---
+tipo: sessao
+projeto: global-live-data
+resumo: "TSE bloqueado por PE federal/estadual; edição publicada preservada."
+tags: [global-live-data, sessao, eleicoes, qualidade, retencao]
+atualizado: "2026-12-18"
+data: "2026-12-18"
+ia: codex
+maquina: macos
+---
+
+# Retenção de Pernambuco bloqueia a captura TSE
+
+## Objetivo e estado
+Uma captura oficial --apply autorizada, Node 24/Python 3.12.4. Saída 1/blocked em 2026-12-18T01:36:47.321Z. Main/origin 7dfbecb43af954a17edf75c4bf9562dc3da4f07d limpas; branch temporária sem mudanças removida. Nenhum commit/PR/deploy do produto.
+
+## Diagnóstico e decisão
+Deputado federal e estadual de PE, turno 1, falharam na retenção. O relatório não distingue ausência de registros elegíveis de exclusão por soma divergente; não há causa externa comprovada. Preserve a última edição e todos os gates. Detalhes/recibos em [[brazil-election-comparison]].
+
+## Validação
+2026/2022 públicos iguais aos canônicos, inclusive proveniência, ambos turnos, PE e RO. Sete JSON e catálogo editorial preservados em bytes/mtime. Candidato ignorado é anterior; lock ausente, staging antigo intacto. 11 testes Python e 3 TypeScript passaram. Check/E2E/UI/CI/Ready não repetidos sem alteração do produto.
+
+## O que evitar
+Não chamar blocked de changed=false, usar o candidato antigo como novo, inventar totais/IDs, preencher ausências com zero, retirar recortes publicados ou repetir o download nesta rodada. Não alterar rotina editorial, cadência ou escopo.
+
+## Próximo passo e prompt inicial
+1. Sincronize cérebro/main e leia AGENTS.md, docs/TSE-REFRESH.md e este handoff; confira árvore/processos livres.
+2. Na próxima rodada prevista, branch codex/, Node24/Python3.11+, uma única execução npm run history:refresh:tse -- --apply.
+3. Compare exit/relatório atual com o bloqueio PE/1; falha idêntica sem novidade fica silenciosa. Preserve arquivos e não enfraqueça gates.
+4. Mudança válida exige diff/proveniência, testes completos, UI mobile/desktop, PR/dois jobs/merge, Ready/SHA e JSON/locales públicos. Registre e sincronize resultado significativo. O limite de 100 anexos desta conversa já impede anexar PR; informe link se persistir.
+
+## Conexoes
+- [[index]] - Mapa do projeto.
+- [[current]] - Estado vigente.
+- [[historico]] - Cronologia.
+- [[brazil-election-comparison]] - Diagnóstico, preservação e evidências.
