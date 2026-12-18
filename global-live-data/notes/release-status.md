@@ -1432,7 +1432,19 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Artigo PT https://global-live-data.vercel.app/pt/trending/carabao-cup-2027-semi-final-draw-weeks.
 - Conector Vercel continua 403; painel autenticado existente verificou o deploy automático Git. Sem chave, conta ou deploy duplicado. Recibos na PR e /tmp/gld-editorial-20261218-0213-*.
 
+## PR105: BBL publicado, 18 dezembro
+
+- PR https://github.com/michael-eng-ai/global-live-data/pull/105 integrada; tentativa de anexo recusada pelo limite de 100 anexos. Link fornecido, nao declarar anexada; nenhum anexo removido.
+- Head 1f8ee75ce0b984060d08867550134181d878ac90; main ced9d86a2c23ba02d58699de6f163fbc5f37de09; arvore main identica a revisada, checkout limpo.
+- CI PR https://github.com/michael-eng-ai/global-live-data/actions/runs/50268612371; main https://github.com/michael-eng-ai/global-live-data/actions/runs/50281388436; dois jobs success em ambas.
+- Production Ready observado 2026-12-18T11:46:26Z: https://vercel.com/michael-eng-ais-projects/global-live-data/HcNJR8zfbq4v53zK1ak3WEycJD9y, ID dpl_HcNJR8zfbq4v53zK1ak3WEycJD9y, fonte main/SHA exato, duracao 1m 15s. URL unica https://global-live-data-haxz6b3fv-michael-eng-ais-projects.vercel.app.
+- Seis paginas EN/PT/ES artigo/indice HTTP200, marcador exato, metadados, fontes/JSON-LD e sitemap conferidos 2026-12-18T11:46:54.258339+00:00; jornadas publicas mobile/desktop passaram.
+- Artigo PT https://global-live-data.vercel.app/pt/trending/bbl-16-powerplay-surge-clock-guide.
+- Conector Vercel 403; painel autenticado existente confirmou deploy Git automatico. Nao houve chave, projeto ou deploy duplicado. Sondagem de feeds teve estados degradados distintos do release: [[validation-workflow]], [[met-forecast]], [[brasileirao-nba-feeds]]. Recibos /tmp/gld-editorial-20261218-0820-*.
+
 ## Conexoes
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
 
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.

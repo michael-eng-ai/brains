@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Previsao MET condicionada a identificacao publica autorizada."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-10-19"
+atualizado: "2026-12-18"
 ---
 
 # Previsao MET Norway
@@ -28,7 +28,13 @@ Observacao publicada: fonte 2026-10-19T13:20:47.000Z, consulta 13:34:00.000Z e v
 
 Revisao primaria anterior confirmou modelo/intervalos e termos/atribuicao existentes. Docs MET divergem nove dias no endpoint e dez no modelo; exibir apenas pontos recebidos evita garantia falsa. Monclova permanece candidata; unica cidade mexicana registrada e Ciudad de Mexico. FIRMS exige revisao propria, nenhuma chave/coleta implementada. Demanda do relatorio nao foi medida novamente.
 
+## Sondagem de Lisboa, 18 dezembro 11:47 UTC
+
+Durante a verificacao da PR105, /api/data?city=lisbon reportou weather stale em 11:46:55Z e na unica rechecagem em 2026-12-18T11:47:50.480Z. CheckedAt permaneceu 11:01:59Z, fonte 09:17:22Z e expiresAt 11:33:33Z. Recuperacao nao observada; causa nao estabelecida. Preservar estado explicito, identidade do operador e caches. Proxima investigacao: mesmo seletor, metadados de transporte/cache e aviso publico, respeitando prazo do provedor; nao atualizar cidades em massa. [[validation-workflow]].
+
 ## Conexoes
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+
 - [[environment]] - Configuracao por nomes e comandos verificados, sem valores privados.
 - [[index]] - Mapa de conhecimento e entrada do projeto.
 - [[nature-portal]] - Produto implementado, idiomas e limites de informacao.

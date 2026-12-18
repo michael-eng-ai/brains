@@ -494,7 +494,11 @@ atualizado: "2026-12-18"
 
 - 2026-12-18 07:50 UTC: TSE repetiu o bloqueio PE/1; bytes/datas e público preservados, sem nova publicação nem alerta repetido. [[2026-12-18-tse-pe-retention-blocked]].
 
+- 2026-12-18: artigo BBL publicado pela PR105, CI/Ready/SHA/paginas verificados; sondagem Lisboa stale e Brasileirao error, TSE PE preservado. [[2026-12-18-bbl-editorial-release]].
+
 ## Conexoes
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
 
 - [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.

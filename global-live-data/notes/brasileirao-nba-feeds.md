@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Brasileirao publicado com SportScore; NBA preparada e desativada sem chave."
 tags: [global-live-data, esportes, fornecedores]
-atualizado: "2026-10-30"
+atualizado: "2026-12-18"
 ---
 
 # Brasileirao e NBA
@@ -40,7 +40,13 @@ A medicao Trends de 19 outubro continua datada: NBA 41, Brasileirao 14, Bundesli
 
 A PR61 liga um artigo EN/PT/ES diretamente a /[lang]/football/brasileirao. Apenas o tipo de destino editorial foi ampliado para essa rota existente; nenhuma ordenacao, fonte, cobertura, cache ou partida mudou. O art15 CBF foi explicado como regra da classificacao final. Nao usar o guia como prova de temporada informada pelo SportScore, resultados finais ou cobertura completa. Apuracao e demanda em [[editorial-publishing]]; recibos em [[release-status]].
 
+## Sondagem Brasileirao, 18 dezembro 11:47 UTC
+
+Na PR105, /api/americas?kind=brazil retornou stale na sondagem 11:46:55Z e error na unica rechecagem 2026-12-18T11:47:50.480Z; checkedAt/retrievedAt nulos, nextRefreshAt 12:01:55.172Z. Causa nao determinada; nao preencher ausencias com zero nem alegar recuperacao. Sem novo retry antes desse backoff, sem mudanca de adapter/conta/chave. Proxima investigacao limitada ao mesmo seletor e transporte/fonte quando elegivel; [[validation-workflow]].
+
 ## Conexoes
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+
 - [[index]] - Entrada.
 - [[current]] - Estado atual.
 - [[2026-10-20-publish-brasileirao-prepare-nba]] - Escolha do proprietario.

@@ -1,25 +1,28 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Carabao Cup publicado e verificado; bloqueio TSE PE preservado."
+resumo: "BBL publicado; Lisboa stale e Brasileirao error; bloqueio TSE PE preservado."
 tags: [global-live-data, estado, editorial, release, eleicoes]
 atualizado: "2026-12-18"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-18-carabao-editorial-release]], rodada editorial 18 dezembro 02:13 UTC.
+Ultimo handoff: [[2026-12-18-bbl-editorial-release]], rodada editorial 18 dezembro 08:20 UTC.
 
-- Artigo 81 PT/EN/ES publicado pela PR104: Carabao Cup, confrontos e semanas. [[editorial-publishing]].
-- Main/origin 10de922c30db9ed2989bd08c5873fe49aa665869 limpas; ambos jobs PR/main, Production Ready no SHA exato e páginas/JSON-LD verificados. [[release-status]].
-- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript. Ops pontual 7 probes/9 feeds: {'ready': 9}; [[validation-workflow]].
-- TSE permanece bloqueado por PE federal/estadual turno 1: rechecagem 07:50 UTC saiu 1, relatório 07:52:33Z, mesmo impedimento. Não é changed=false. Canônicos e público 2026/2022, ambos turnos e RO/PE preservados; sem nova publicação ou repetição de testes/UI/CI/Ready. [[2026-12-18-tse-pe-retention-blocked]] e [[brazil-election-comparison]].
-- Próximo TSE: uma captura, mesmos gates, sem retry; falha idêntica sem novidade pode ser silenciosa. [[refresh-tse-elections]].
-- Próximo editorial: sincronizar cérebro/main, árvore livre, uma pesquisa de seis mercados, no máximo uma pauta entre 81 artigos. Pular insuficiente/duplicada/sensível; cadência preservada.
-- Conector Vercel 403 contornado por verificação no painel autenticado, sem ampliar permissões. Anexo PR recusado por limite de 100 anexos; fornecer link, não declarar anexada ou apagar anexos.
-- Nenhum serviço, conta, credencial, gasto, anúncio, analytics, CI ou escopo novo. Domínio/NBA permanecem [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
+- Artigo 82 PT/EN/ES publicado pela PR105: leitura de Powerplay/Surge/relogio BBL. [[editorial-publishing]].
+- Main/origin ced9d86a2c23ba02d58699de6f163fbc5f37de09 limpas; ambos jobs PR/main, Production Ready no SHA exato e paginas publicas verificados. [[release-status]].
+- 101 unidades, 11 importacoes, 37 Chromium; seis jornadas locais e seis publicas mobile/desktop, espanhol sem JavaScript. [[validation-workflow]].
+- Sondagem 11:46Z exit1: quatro stale; rechecagem unica 11:47Z recuperou football/chess, manteve Lisboa stale e Brasileirao error. Causa/recuperacao restantes nao estabelecidas; respeitar backoff, sem bypass. [[met-forecast]] e [[brasileirao-nba-feeds]].
+- TSE PE federal/estadual turno 1 segue bloqueado; captura 07:50 UTC exit 1/relatorio 07:52:33Z, nao changed=false. Canonicos/publico 2026/2022 preservados, sem nova aquisicao editorial. [[2026-12-18-tse-pe-retention-blocked]].
+- Proximo editorial: sincronizar cerebro/main, arvore livre, uma pesquisa seis mercados e no maximo uma pauta entre 82 artigos; pular insuficiente/duplicada/sensivel. [[editorial-publishing]].
+- Proximo TSE: uma captura, mesmos gates e sem retry; falha identica nao exige novo aviso. [[refresh-tse-elections]].
+- Vercel API 403: painel existente verificou Ready. Anexo PR recusado por limite 100; informar link, nao apagar anexos ou declarar anexada.
+- Nenhuma conta, chave, servico, gasto, anuncios/analytics, CI ou frequencia alterados.
 
 ## Conexoes
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
 
 - [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.

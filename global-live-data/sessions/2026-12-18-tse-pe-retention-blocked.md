@@ -38,3 +38,4 @@ Captura única voltou a sair 1/blocked às 07:52:33Z com o mesmo impedimento PE/
 - [[historico]] - Cronologia.
 - [[brazil-election-comparison]] - Diagnóstico, preservação e evidências.
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.

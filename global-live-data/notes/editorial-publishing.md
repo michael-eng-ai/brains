@@ -927,7 +927,14 @@ Artigo 81 `carabao-cup-2027-semi-final-draw-weeks`, PT/EN/ES, PR104. Pesquisa ú
 Quatro páginas primárias lidas até 02:17:48Z: City pós-sorteio, anúncio Palace na Premier League, explicação City e calendário EFL. HTML público da EFL contém widgetData.content; corpo recuperado por TLS verificado e decodificação de strings JSON, sem depender de snippet. O handbook oficial disponível identifica 2024/25; não inferir regras atuais de desempate ou elegibilidade. Dois documentos City são da mesma entidade. Ledger: docs/editorial/2026-12-18-carabao-draw.md.
 Confrontos Everton-City/Liverpool-Palace confirmados; mando City e datas por semana preservados. Nenhum horário individual, resultado, direito de transmissão ou estoque de ingresso inventado. Quatro dias da semana conferidos por Python. Quatro seções/cinco parágrafos em cada idioma, fontes e divulgação de IA/ausência de revisão humana. Football/índice existentes, sem provider ou escopo novo. [[validation-workflow]] e [[release-status]].
 
+## BBL: leitura de restricoes de campo, 18 dezembro
+
+Artigo 82 `bbl-16-powerplay-surge-clock-guide` PT/EN/ES, PR105. Pesquisa unica exit0/seis mercados ready; IN `matt short` observada em 2026-12-18T08:27:49.633Z. Comparados 81 artigos: pauta distinta dos guias de overs, NRR, Tests e leilao IPL. Tres corpos primarios Cricket Australia lidos ate 08:31:56Z, todos da mesma organizacao. Apuracao, titulos/datas e limites estao em docs/editorial/2026-12-18-bbl-power-surge.md; nao inferir condicoes de partidas encurtadas do PDF antigo.
+Tres secoes/quatro paragrafos originais por idioma, sem placar ou alegacao pessoal. Cricket/indice existentes, fontes e divulgacao de IA/ausencia de revisao humana preservados; sem provider ou escopo novo. [[validation-workflow]] e [[release-status]].
+
 ## Conexoes
+- [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
 
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
