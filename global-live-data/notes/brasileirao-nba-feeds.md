@@ -44,7 +44,13 @@ A PR61 liga um artigo EN/PT/ES diretamente a /[lang]/football/brasileirao. Apena
 
 Na PR105, /api/americas?kind=brazil retornou stale na sondagem 11:46:55Z e error na unica rechecagem 2026-12-18T11:47:50.480Z; checkedAt/retrievedAt nulos, nextRefreshAt 12:01:55.172Z. Causa nao determinada; nao preencher ausencias com zero nem alegar recuperacao. Sem novo retry antes desse backoff, sem mudanca de adapter/conta/chave. Proxima investigacao limitada ao mesmo seletor e transporte/fonte quando elegivel; [[validation-workflow]].
 
+## Recuperacao pontual Brasileirao observada em 18 dezembro 14:31 UTC
+
+Sondagem unica PR106 em 2026-12-18T14:31:40.135Z: Brasileirao ready, checkedAt/retrievedAt 2026-12-18T14:31:04.751Z, nextRefreshAt 2026-12-18T14:46:04.752Z. Observacao anterior 11:47 UTC era error. Nao houve reparo de adapter, conta ou chave; causa e disponibilidade continua nao estabelecidas. [[validation-workflow]].
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[index]] - Entrada.

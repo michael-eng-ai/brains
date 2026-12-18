@@ -1,26 +1,28 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "BBL publicado; Lisboa stale e Brasileirao error; bloqueio TSE PE preservado."
+resumo: "Fuji publicado; USD error; Lisboa/Brasileirao ready e TSE PE bloqueado."
 tags: [global-live-data, estado, editorial, release, eleicoes]
 atualizado: "2026-12-18"
 ---
 
 # Estado atual
 
-Ultimo handoff: [[2026-12-18-tse-pe-retention-blocked]], rechecagem TSE 18 dezembro 13:49 UTC. Última publicação: [[2026-12-18-bbl-editorial-release]].
+Ultimo handoff: [[2026-12-18-fuji-editorial-release]], rodada editorial 18 dezembro 14:19 UTC.
 
-- Artigo 82 PT/EN/ES publicado pela PR105: leitura de Powerplay/Surge/relogio BBL. [[editorial-publishing]].
-- Main/origin ced9d86a2c23ba02d58699de6f163fbc5f37de09 limpas; ambos jobs PR/main, Production Ready no SHA exato e paginas publicas verificados. [[release-status]].
+- Artigo 83 PT/EN/ES publicado pela PR106: tempos bruto/liquido, splits e certificados Fuji. [[editorial-publishing]].
+- Main/origin e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d limpas; ambos jobs PR/main, Production Ready no SHA exato e paginas publicas verificados. [[release-status]].
 - 101 unidades, 11 importacoes, 37 Chromium; seis jornadas locais e seis publicas mobile/desktop, espanhol sem JavaScript. [[validation-workflow]].
-- Sondagem 11:46Z exit1: quatro stale; rechecagem unica 11:47Z recuperou football/chess, manteve Lisboa stale e Brasileirao error. Causa/recuperacao restantes nao estabelecidas; respeitar backoff, sem bypass. [[met-forecast]] e [[brasileirao-nba-feeds]].
-- TSE PE federal/estadual turno 1 segue bloqueado; captura única 13:49 UTC exit 1/relatório 13:52:44Z, não changed=false. Canônicos e público 2026/2022 preservados; branch vazia removida. Sem repetir testes/UI/CI/Ready, commit/PR/deploy do produto ou aviso nesta falha idêntica. [[2026-12-18-tse-pe-retention-blocked]].
-- Proximo editorial: sincronizar cerebro/main, arvore livre, uma pesquisa seis mercados e no maximo uma pauta entre 82 artigos; pular insuficiente/duplicada/sensivel. [[editorial-publishing]].
+- Sondagem 14:31 UTC exit 2: USD error, oito demais feeds representativos ready, incluindo recuperacoes pontuais Lisboa/Brasileirao. Causa nao estabelecida; USD sem nova tentativa antes de 15:31:08.814Z. [[football-fx-pilot]], [[met-forecast]], [[brasileirao-nba-feeds]].
+- TSE PE federal/estadual turno 1 segue bloqueado; captura unica 13:49 UTC exit 1/relatorio 13:52:44Z, nao changed=false. Canonicos/publico 2026/2022 preservados, sem nova aquisicao editorial. [[2026-12-18-tse-pe-retention-blocked]].
+- Proximo editorial: sincronizar cerebro/main, arvore livre, uma pesquisa seis mercados e no maximo uma pauta entre 83 artigos; pular insuficiente/duplicada/sensivel. [[editorial-publishing]].
 - Proximo TSE: uma captura, mesmos gates e sem retry; falha identica nao exige novo aviso. [[refresh-tse-elections]].
 - Vercel API 403: painel existente verificou Ready. Anexo PR recusado por limite 100; informar link, nao apagar anexos ou declarar anexada.
 - Nenhuma conta, chave, servico, gasto, anuncios/analytics, CI ou frequencia alterados.
 
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.

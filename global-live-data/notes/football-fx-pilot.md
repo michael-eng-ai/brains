@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "OpenLigaDB e Frankfurter publicadas com paginas internas, cache compartilhado e datas explicitas."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-10-29"
+atualizado: "2026-12-18"
 ---
 
 # Futebol e cambio
@@ -104,7 +104,13 @@ Ops unico 2026-10-29T14:20:50.928Z: 9/9 feeds representativos ready; USD ready, 
 
 Ops unico 2026-10-29T20:18:58.200Z: 9/9 feeds representativos ready; USD ready,checkedAt 2026-10-29T20:18:31.142Z,retrievedAt 2026-10-29T20:18:31.142Z,nextRefreshAt 2026-10-29T21:18:31.142Z. Snapshot pontual, sem causa ou reparo inferido e sem mudanca de provider/cache. Recibo /tmp/gld-chess-ops.json e [[release-status]].
 
+## Indisponibilidade USD observada na PR106, 18 dezembro
+
+Sondagem unica em 2026-12-18T14:31:40.135Z retornou USD status/reportedStatus error, checkedAt/sourceUpdatedAt/retrievedAt nulos; nextRefreshAt 2026-12-18T15:31:08.814Z. Oito demais feeds representativos ready. Causa, inicio e recuperacao nao estabelecidos; nao atribuir a incidente antigo, datas futuras ou deploy sem evidencia. Sem nova chamada ao upstream, retry, cache bypass ou mudanca de provider nesta entrega. Proximo passo: investigar o mesmo seletor /api/live?league=bl1&base=USD e metadados de transporte/fonte somente apos o prazo elegivel. Preservar error/ausencias; nao substituir por zero. Recibos /tmp/gld-editorial-20261218-1419-ops.log e -ops-exit.json; [[validation-workflow]].
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[index]] - Mapa do projeto.
 - [[2026-10-15-football-fx-first]] - Escolha do proprietario.
 - [[category-research]] - Experimento anterior e alternativas.

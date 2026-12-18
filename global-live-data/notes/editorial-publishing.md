@@ -932,7 +932,14 @@ Confrontos Everton-City/Liverpool-Palace confirmados; mando City e datas por sem
 Artigo 82 `bbl-16-powerplay-surge-clock-guide` PT/EN/ES, PR105. Pesquisa unica exit0/seis mercados ready; IN `matt short` observada em 2026-12-18T08:27:49.633Z. Comparados 81 artigos: pauta distinta dos guias de overs, NRR, Tests e leilao IPL. Tres corpos primarios Cricket Australia lidos ate 08:31:56Z, todos da mesma organizacao. Apuracao, titulos/datas e limites estao em docs/editorial/2026-12-18-bbl-power-surge.md; nao inferir condicoes de partidas encurtadas do PDF antigo.
 Tres secoes/quatro paragrafos originais por idioma, sem placar ou alegacao pessoal. Cricket/indice existentes, fontes e divulgacao de IA/ausencia de revisao humana preservados; sem provider ou escopo novo. [[validation-workflow]] e [[release-status]].
 
+## Fuji: tempos e certificados, 18 dezembro
+
+Artigo 83 `fuji-marathon-2026-gun-net-time-certificate` PT/EN/ES, PR106. Uma pesquisa US/BR/GB/ES/JP/IN exit 0 com seis mercados ready; JP `富士山マラソン` observada em 2026-12-18T14:20:23.049Z. Comparados 82 artigos, pauta distinta do guia de inscricao de Valencia. Quatro corpos primarios do organizador/RUNNET lidos ate 14:22:01Z. Ledger de apuracao e limites: docs/editorial/2026-12-18-fuji-timing.md.
+Tres secoes/seis paragrafos por idioma explicam tempo bruto/liquido, split/lap e certificado provisorio/final. Dois exemplos explicitamente ficticios conferidos em Python/Node. Sem resultados individuais, prazo de finalizacao, imagem copiada ou inferencia da causa da tendencia. PDF indisponivel e trechos inconsistentes do rodape/calendario nao sustentam afirmacoes. Filtro Running, indice e divulgacao de IA/ausencia de revisao humana existentes; sem provider ou produto novo. [[validation-workflow]] e [[release-status]].
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.

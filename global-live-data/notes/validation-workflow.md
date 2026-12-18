@@ -382,7 +382,14 @@ Node24.22.1/Python3.12.4. Passaram check (lint, tipos, 101 unidades, history/bui
 Seis jornadas locais e seis publicas PT/EN/ES em 390/1280 px conferiram quatro paragrafos, tres fontes, metadados, ancoras, idiomas, filtro Cricket, teclado e indice/Back. Espanhol sem JavaScript; quatro capturas locais e quatro publicas inspecionadas sem clipping/overflow. Jornadas sem erros de aplicacao, avisos de console ou chamadas Trends. Sete JSON historicos e relatorio TSE PE mantiveram bytes/mtime; servidor e navegador CLI proprios encerrados. WebKit/Safari nativo, carga e revisao humana nao repetidos.
 Uma execucao ops:check em 2026-12-18T11:46:55.255Z, exit1, sete probes/nove feeds: cinco ready e quatro stale. Conforme docs/OPERATIONS.md, uma unica rechecagem dos quatro seletores expirados, sem bypass ou loop, em 2026-12-18T11:47:50.480Z: football e chess recuperaram ready; weather Lisbon continuou stale e brasileirao retornou error. Sem nova tentativa antes do backoff nem mudanca no produto. Metadados e proximo passo nos conceitos [[met-forecast]] e [[brasileirao-nba-feeds]]. Esses resultados nao invalidam as paginas editoriais verificadas nem provam saude geral do site.
 
+## Validacao Fuji, 18 dezembro
+
+Node 24.22.1/Python 3.12.4. Passaram 11 importacoes, check (lint, tipos, 101 unidades, history/build e HTTP smoke) e 37 Chromium. Seis jornadas locais e seis publicas PT/EN/ES em 390/1280 px conferiram seis paragrafos/quatro fontes, metadados, ancoras, idioma, filtro Running, teclado e indice/Back. Espanhol sem JavaScript; quatro capturas locais e quatro publicas inspecionadas sem clipping/overflow. Sem erros de aplicacao/console ou chamadas Trends. Sete JSON historicos e relatorio TSE mantiveram bytes/mtime. Servidor e navegador CLI proprios encerrados; capturas preservadas fora do checkout. WebKit/Safari nativo, carga e revisao humana nao repetidos.
+Uma execucao ops:check em 2026-12-18T14:31:40.135Z, exit 2: sete seletores/nove feeds, oito ready e USD FX error. Sem rechecagem antecipada: nextRefreshAt 2026-12-18T15:31:08.814Z. Causa nao estabelecida e sem consulta upstream/cache bypass. [[football-fx-pilot]] contem metadados e proximo passo. Lisboa e Brasileirao voltaram a ready nesta amostra, conforme [[met-forecast]] e [[brasileirao-nba-feeds]]; nao e garantia de continuidade. A saude dos feeds e separada das paginas editoriais aprovadas.
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.

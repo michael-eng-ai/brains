@@ -42,3 +42,4 @@ Uma captura saiu 1/blocked em 2026-12-18T13:52:44.282Z com o mesmo impedimento P
 - [[brazil-election-comparison]] - Diagnóstico, preservação e evidências.
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.

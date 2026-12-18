@@ -498,7 +498,11 @@ atualizado: "2026-12-18"
 
 - 2026-12-18 13:49 UTC: TSE repetiu bloqueio PE/1 em uma captura, exit1/blocked 13:52:44Z; canônicos/editorial/candidato anterior e exports 2026/2022 preservados. Main ced9d86 limpa, branch vazia removida, sem nova publicação ou aviso. [[2026-12-18-tse-pe-retention-blocked]].
 
+- 2026-12-18: guia Fuji publicado pela PR106, CI/Ready/SHA/paginas verificados; USD error na amostra, Lisboa/Brasileirao ready e TSE PE preservado. [[2026-12-18-fuji-editorial-release]].
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.

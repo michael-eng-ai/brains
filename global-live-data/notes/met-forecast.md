@@ -32,7 +32,13 @@ Revisao primaria anterior confirmou modelo/intervalos e termos/atribuicao existe
 
 Durante a verificacao da PR105, /api/data?city=lisbon reportou weather stale em 11:46:55Z e na unica rechecagem em 2026-12-18T11:47:50.480Z. CheckedAt permaneceu 11:01:59Z, fonte 09:17:22Z e expiresAt 11:33:33Z. Recuperacao nao observada; causa nao estabelecida. Preservar estado explicito, identidade do operador e caches. Proxima investigacao: mesmo seletor, metadados de transporte/cache e aviso publico, respeitando prazo do provedor; nao atualizar cidades em massa. [[validation-workflow]].
 
+## Recuperacao pontual de Lisboa observada em 18 dezembro 14:31 UTC
+
+Na unica sondagem da PR106, 2026-12-18T14:31:40.135Z, weather Lisboa retornou ready: checkedAt 2026-12-18T14:31:01.000Z, fonte 2026-12-18T13:16:51.000Z, expiresAt 2026-12-18T15:01:52.000Z. A observacao anterior 11:47 UTC era stale. Nao houve reparo ou nova identidade/configuracao; causa e disponibilidade continua nao demonstradas. [[validation-workflow]].
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[environment]] - Configuracao por nomes e comandos verificados, sem valores privados.

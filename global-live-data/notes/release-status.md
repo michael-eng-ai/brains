@@ -1442,7 +1442,19 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Artigo PT https://global-live-data.vercel.app/pt/trending/bbl-16-powerplay-surge-clock-guide.
 - Conector Vercel 403; painel autenticado existente confirmou deploy Git automatico. Nao houve chave, projeto ou deploy duplicado. Sondagem de feeds teve estados degradados distintos do release: [[validation-workflow]], [[met-forecast]], [[brasileirao-nba-feeds]]. Recibos /tmp/gld-editorial-20261218-0820-*.
 
+## PR106: guia Fuji publicado, 18 dezembro
+
+- PR https://github.com/michael-eng-ai/global-live-data/pull/106 integrada. Anexo recusado pelo limite de 100 nesta conversa; link fornecido, nenhum anexo removido.
+- Head dcbdedafe18baed32a270e8ec39fdb71fe66c7a4; main e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d; arvores iguais, checkout main/origin limpo.
+- CI PR https://github.com/michael-eng-ai/global-live-data/actions/runs/50315219004; main https://github.com/michael-eng-ai/global-live-data/actions/runs/50315811678; dois jobs success em cada execucao.
+- Production Ready observado 2026-12-18T14:31:22.880764+00:00: https://vercel.com/michael-eng-ais-projects/global-live-data/9eL7B2RjVBXiBA6cibiX594r6FTT, ID dpl_9eL7B2RjVBXiBA6cibiX594r6FTT, fonte main/SHA exato; duracao 1m 20s. URL unica https://global-live-data-311qitmtd-michael-eng-ais-projects.vercel.app.
+- Seis paginas artigo/indice EN/PT/ES HTTP 200, marcador exato, texto/metadados/fontes/JSON-LD e sitemap conferidos 2026-12-18T14:31:26.307963+00:00. Leitura publica mobile/desktop e espanhol sem JavaScript passaram.
+- Artigo PT: https://global-live-data.vercel.app/pt/trending/fuji-marathon-2026-gun-net-time-certificate.
+- API Vercel 403 contornada pelo painel autenticado existente; deploy Git automatico, sem chave/projeto/deploy duplicado. Recibos /tmp/gld-editorial-20261218-1419-*. Sondagem USD error e recuperacoes pontuais registradas separadamente em [[validation-workflow]].
+
 ## Conexoes
+- [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
+
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
 - [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
