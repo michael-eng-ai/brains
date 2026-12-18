@@ -34,3 +34,4 @@ Não chamar blocked de changed=false, usar o candidato antigo como novo, inventa
 - [[current]] - Estado vigente.
 - [[historico]] - Cronologia.
 - [[brazil-election-comparison]] - Diagnóstico, preservação e evidências.
+- [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.

@@ -490,7 +490,11 @@ atualizado: "2026-12-18"
 
 - 2026-12-18: captura TSE bloqueada por PE federal/estadual no turno 1; dados públicos/canônicos preservados e 14 testes offline aprovados. Sem publicação. [[2026-12-18-tse-pe-retention-blocked]].
 
+- 2026-12-18: artigo Carabao Cup publicado pela PR104, ambos CI/Ready/SHA/páginas verificados; TSE PE preservado. [[2026-12-18-carabao-editorial-release]].
+
 ## Conexoes
+- [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
+
 - [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
 
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.

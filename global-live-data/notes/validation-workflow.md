@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Checks locais e CI sem confundir fixtures com dados reais."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-12-17"
+atualizado: "2026-12-18"
 ---
 
 # Validacao
@@ -370,7 +370,15 @@ Node 24.22.1/Python 3.12.4. Passaram check (lint, tipos, 101 unidades, history/b
 Seis jornadas locais e seis públicas PT/EN/ES a 390/1280 px conferiram seis parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Gaming, teclado e retorno. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada a Trends. Jornadas locais completas sem warnings; público teve 0 aviso(s) conhecido(s) de favicon 404, separado de outros erros. CSP/gates preservados.
 Uma execução ops:check: 7 probes e 9 feeds; estados observados: {'ready': 9}. Observação pontual, não prova de saúde contínua. A sonda HTTP inicial com urllib encontrou CA local ausente; a conferência passou com curl do sistema e TLS verificado, sem ignorar certificados. Sete JSON históricos e relatório TSE conservaram bytes/mtime; nenhuma aquisição TSE editorial. Servidor e navegador CLI próprios encerrados. O wrapper de fechamento ficou pendente; foi interrompido e somente o daemon steam2017 e seu navegador temporário, identificados por PID/comando, receberam SIGTERM e tiveram a saída confirmada. WebKit/Safari nativo, carga e revisão humana não executados. CI/Production em [[release-status]].
 
+## Validação Carabao Cup, 18 dezembro
+
+Node24.22.1/Python3.12.4. Passaram check (lint, tipos, 101 unidades, history/build e HTTP smoke), 11 importações e 37 Chromium. Assertiva existente do filtro Football ajustada de 12 para 13 artigos, sem afrouxar comportamento.
+Seis jornadas locais e seis públicas PT/EN/ES em 390/1280 px verificaram cinco parágrafos, quatro fontes, metadados, âncoras, idiomas, filtro Football, teclado e índice/Back. Espanhol sem JavaScript. Quatro capturas locais e quatro públicas inspecionadas sem clipping/overflow. Nenhum erro de aplicação ou chamada Trends; avisos públicos durante as seis jornadas: 0; navegação inicial separada mostrou o favicon.ico404 conhecido. Uma execução ops:check às 2026-12-18T02:27:40.246Z: 7 probes/9 feeds: {'ready': 9}, observação pontual.
+Sete JSON históricos e o relatório bloqueado TSE PE conservaram bytes/mtime. Nenhuma aquisição TSE editorial. Servidor e navegador CLI próprios encerrados. WebKit/Safari nativo, carga e revisão humana não repetidos. CI/Ready em [[release-status]].
+
 ## Conexoes
+- [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.

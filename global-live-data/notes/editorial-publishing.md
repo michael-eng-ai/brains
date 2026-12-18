@@ -3,7 +3,7 @@ tipo: conceito
 projeto: global-live-data
 resumo: "Artigos originais por tendencias e rotina editorial a cada seis horas."
 tags: [global-live-data, conceito, editorial]
-atualizado: "2026-12-17"
+atualizado: "2026-12-18"
 ---
 
 # Publicacao editorial
@@ -921,7 +921,15 @@ Artigo 80, `steam-free-weekend-keep-demo-access-guide`, publicado PT/EN/ES pela 
 Quatro documentos primários Valve/Steamworks conferidos até 20:19:13Z: Free Weekends, Free to Keep, Free To Play Games e Demos. São quatro referências relevantes do mesmo operador, não quatro organizações independentes. A FAQ Steam Support sem corpo legível foi substituída por documentação Steamworks diretamente lida. Nenhuma data de publicação inventada para documentação sem data.
 Acesso temporário, janela de resgate, conteúdo opcional pago e escopo/progresso da demo são distinguidos. Nenhuma oferta atual, preço, prazo de promoção, transferência obrigatória de saves ou garantia de serviço perpétuo é afirmada. Cinco seções/seis parágrafos por idioma, referências, apoio de IA e ausência de revisão humana visíveis. Gaming/filtro/índice existentes; sem imagens copiadas, provider ou escopo novo. Checks em [[validation-workflow]], publicação em [[release-status]].
 
+## Carabao Cup: confrontos e semanas, 18 dezembro
+
+Artigo 81 `carabao-cup-2027-semi-final-draw-weeks`, PT/EN/ES, PR104. Pesquisa única exit0/seis mercados ready; GB `football carabao cup draw` observada em 2026-12-18T02:14:06.022Z. Comparados 80 artigos anteriores: pauta é o sorteio atual, distinta do guia geral de acréscimos/prorrogação e dos códigos E/C/G da Libertadores.
+Quatro páginas primárias lidas até 02:17:48Z: City pós-sorteio, anúncio Palace na Premier League, explicação City e calendário EFL. HTML público da EFL contém widgetData.content; corpo recuperado por TLS verificado e decodificação de strings JSON, sem depender de snippet. O handbook oficial disponível identifica 2024/25; não inferir regras atuais de desempate ou elegibilidade. Dois documentos City são da mesma entidade. Ledger: docs/editorial/2026-12-18-carabao-draw.md.
+Confrontos Everton-City/Liverpool-Palace confirmados; mando City e datas por semana preservados. Nenhum horário individual, resultado, direito de transmissão ou estoque de ingresso inventado. Quatro dias da semana conferidos por Python. Quatro seções/cinco parágrafos em cada idioma, fontes e divulgação de IA/ausência de revisão humana. Football/índice existentes, sem provider ou escopo novo. [[validation-workflow]] e [[release-status]].
+
 ## Conexoes
+- [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.

@@ -1,25 +1,27 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "TSE bloqueado por PE/1; dados preservados, última publicação Steam válida."
-tags: [global-live-data, estado, eleicoes, retencao, editorial]
+resumo: "Carabao Cup publicado e verificado; bloqueio TSE PE preservado."
+tags: [global-live-data, estado, editorial, release, eleicoes]
 atualizado: "2026-12-18"
 ---
 
 # Estado atual
 
-Último handoff: [[2026-12-18-tse-pe-retention-blocked]], rodada TSE de 18 dezembro 01:35 UTC.
+Último handoff: [[2026-12-18-carabao-editorial-release]], rodada editorial 18 dezembro 02:13 UTC.
 
-- Captura única --apply saiu 1/blocked: deputado federal/estadual PE no turno 1 ausentes ou inconsistentes. Causa externa não determinada; diagnóstico/recibos em [[brazil-election-comparison]]. Não é changed=false.
-- Dados publicados 2026/2022 iguais aos canônicos, 170/176 recortes e 1996/2217 agregados; ambos turnos, PE e RO preservados. Sete JSON e catálogo editorial mantiveram bytes/mtime; lock ausente e staging antigo intacto.
-- Main/origin 7dfbecb43af954a17edf75c4bf9562dc3da4f07d limpas; branch temporária vazia removida. Nenhum commit/PR/deploy do produto. Passaram 11 testes de importação e 3 de retenção; check/E2E/UI/CI/Ready não repetidos nesta falha sem alteração.
-- Próxima rodada TSE: uma captura, mesmos gates, sem retries na rodada. Falha PE idêntica sem novidade pode ser silenciosa. Publicação apenas após mudança válida e fluxo completo de [[refresh-tse-elections]].
-- Última publicação permanece Steam, artigo 80 PT/EN/ES, PR103. CI/Production Ready/SHA/páginas foram verificados na rodada anterior; [[release-status]], [[editorial-publishing]] e [[validation-workflow]]. Esta captura não revalida esses recibos de deploy.
-- Editorial segue separado: uma pesquisa dos seis mercados, no máximo uma pauta útil e distinta entre 80 artigos; pular se insuficiente/duplicada/sensível. Cadência preservada.
-- Limite do aplicativo: conversa tem 100 anexos, PR não pôde ser anexada na última publicação. Informar link, não declarar anexada, remover anexos antigos ou criar automação para contornar.
-- Nenhuma mudança de serviço, conta, credencial, gasto, anúncio, analytics, CI, automação ou escopo. Domínio/NBA permanecem em [[launch-readiness]], [[brand-name-testing]] e [[brasileirao-nba-feeds]].
+- Artigo 81 PT/EN/ES publicado pela PR104: Carabao Cup, confrontos e semanas. [[editorial-publishing]].
+- Main/origin 10de922c30db9ed2989bd08c5873fe49aa665869 limpas; ambos jobs PR/main, Production Ready no SHA exato e páginas/JSON-LD verificados. [[release-status]].
+- Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript. Ops pontual 7 probes/9 feeds: {'ready': 9}; [[validation-workflow]].
+- TSE permanece bloqueado por PE federal/estadual turno1, captura de 01:35 UTC saiu1. Não é changed=false. Dados válidos 2026/2022, turno2/RO/PE preservados; nenhuma nova tentativa nesta rodada editorial. [[2026-12-18-tse-pe-retention-blocked]] e [[brazil-election-comparison]].
+- Próximo TSE: uma captura, mesmos gates, sem retry; falha idêntica sem novidade pode ser silenciosa. [[refresh-tse-elections]].
+- Próximo editorial: sincronizar cérebro/main, árvore livre, uma pesquisa de seis mercados, no máximo uma pauta entre 81 artigos. Pular insuficiente/duplicada/sensível; cadência preservada.
+- Conector Vercel 403 contornado por verificação no painel autenticado, sem ampliar permissões. Anexo PR recusado por limite de 100 anexos; fornecer link, não declarar anexada ou apagar anexos.
+- Nenhum serviço, conta, credencial, gasto, anúncio, analytics, CI ou escopo novo. Domínio/NBA permanecem [[launch-readiness]], [[brand-name-testing]], [[brasileirao-nba-feeds]].
 
 ## Conexoes
+- [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
+
 - [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
 
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.

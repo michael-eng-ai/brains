@@ -3,7 +3,7 @@ tipo: "conceito"
 projeto: "global-live-data"
 resumo: "Evidencias de merge, CI e publicacao Vercel."
 tags: ["global-live-data", "conceito"]
-atualizado: "2026-12-17"
+atualizado: "2026-12-18"
 ---
 
 # Estado da entrega
@@ -1422,7 +1422,19 @@ Também foi observado diretamente às 01:55:44 UTC o deployment anterior Focus/P
 - Página PT: https://global-live-data.vercel.app/pt/trending/steam-free-weekend-keep-demo-access-guide.
 - Painel Chrome autenticado existente verificou o deploy Git; sem deploy duplicado, conta, chave ou permissão. Recibos na PR e temporários /tmp/gld-editorial-20261217-2017-*. Históricos/TSE preservados.
 
+## PR104: Carabao Cup publicado, 18 dezembro
+
+- PR https://github.com/michael-eng-ai/global-live-data/pull/104 integrada; attach_pull_request recusado pelo limite de 100 anexos. Link fornecido, não declarar anexada. Nenhum anexo antigo removido.
+- Head validado 917564cbb5845ad466718c866bfd4438bc88135c; main 10de922c30db9ed2989bd08c5873fe49aa665869, árvore igual à revisada e checkout limpo.
+- CI PR https://github.com/michael-eng-ai/global-live-data/actions/runs/50208757334; main https://github.com/michael-eng-ai/global-live-data/actions/runs/50209208964; ambos jobs concluídos success em cada execução.
+- Production Ready observado 2026-12-18T02:27:17.871065+00:00: https://vercel.com/michael-eng-ais-projects/global-live-data/EnXnYxytYUzeMvo56tZrjCuNpiAi; ID dpl_EnXnYxytYUzeMvo56tZrjCuNpiAi, fonte main/SHA exato, duração 1m 18s. URL única https://global-live-data-hhwkicmiv-michael-eng-ais-projects.vercel.app.
+- Seis páginas EN/PT/ES artigo/índice HTTP200 com marcador exato, metadados, fontes e JSON-LD conferidos 2026-12-18T02:27:54.523396+00:00; sitemap e jornadas públicas mobile/desktop passaram.
+- Artigo PT https://global-live-data.vercel.app/pt/trending/carabao-cup-2027-semi-final-draw-weeks.
+- Conector Vercel continua 403; painel autenticado existente verificou o deploy automático Git. Sem chave, conta ou deploy duplicado. Recibos na PR e /tmp/gld-editorial-20261218-0213-*.
+
 ## Conexoes
+- [[2026-12-18-carabao-editorial-release]] - Carabao Cup: confrontos, semanas e publicação verificada.
+
 - [[2026-12-17-steam-editorial-release]] - Steam: formatos de acesso gratuito, publicação e validação.
 
 - [[2026-12-17-libertadores-editorial-release]] - Libertadores E/C/G: publicação e validação.
