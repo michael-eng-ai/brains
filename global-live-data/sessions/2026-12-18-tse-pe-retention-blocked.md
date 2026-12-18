@@ -32,6 +32,9 @@ Não chamar blocked de changed=false, usar o candidato antigo como novo, inventa
 ## Rechecagem 07:50 UTC
 Captura única voltou a sair 1/blocked às 07:52:33Z com o mesmo impedimento PE/1. Canonical/editorial/candidato anterior e público 2026/2022 preservados; main/origin 10de922c30db9ed2989bd08c5873fe49aa665869 limpas, branch vazia removida. Sem testes repetidos ou nova publicação. Diagnóstico/recibos atualizados em [[brazil-election-comparison]]; sem novidade acionável, silêncio nesta rodada.
 
+## Rechecagem 13:49 UTC
+Uma captura saiu 1/blocked em 2026-12-18T13:52:44.282Z com o mesmo impedimento PE/1. Canônicos/editorial/candidato anterior e exports públicos 2026/2022 preservados; main/origin ced9d86a2c23ba02d58699de6f163fbc5f37de09 limpas, branch vazia removida. Sem novo teste, publicação ou aviso; diagnóstico e recibos em [[brazil-election-comparison]]. BBL/PR105 e pendências operacionais anteriores preservados.
+
 ## Conexoes
 - [[index]] - Mapa do projeto.
 - [[current]] - Estado vigente.

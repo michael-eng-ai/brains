@@ -496,6 +496,8 @@ atualizado: "2026-12-18"
 
 - 2026-12-18: artigo BBL publicado pela PR105, CI/Ready/SHA/paginas verificados; sondagem Lisboa stale e Brasileirao error, TSE PE preservado. [[2026-12-18-bbl-editorial-release]].
 
+- 2026-12-18 13:49 UTC: TSE repetiu bloqueio PE/1 em uma captura, exit1/blocked 13:52:44Z; canônicos/editorial/candidato anterior e exports 2026/2022 preservados. Main ced9d86 limpa, branch vazia removida, sem nova publicação ou aviso. [[2026-12-18-tse-pe-retention-blocked]].
+
 ## Conexoes
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
 
