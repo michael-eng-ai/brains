@@ -597,7 +597,19 @@ Uma única execução --apply, Node24.22.1/Python3.12.4, na branch codex/tse-ref
 Sete JSON históricos, catálogo editorial e candidato anterior mantiveram bytes/mtime; lock ausente e duas pastas antigas de staging intactas. Exports 2026/2022 iguais integralmente aos canônicos em 2026-12-18T13:53:13.732129+00:00, incluindo proveniência/datas e ambos turnos: 170/176 recortes e 1996/2217 linhas partidárias. RO e PE publicados permanecem preservados.
 Main/origin limpas, branch vazia removida; nenhum commit/PR/deploy do produto. Testes, UI, CI e Ready não repetidos nesta falha idêntica sem alteração. Publicação BBL/PR105 preservada; recibos de deploy e pendências operacionais dessa rodada não foram revalidados aqui. Evidências em /tmp/gld-tse-20261218-1349-before.json, -exit.json, -refresh.log, -verification.json, -public.json e -completion.json. Sem novidade acionável, rodada silenciosa; próxima captura apenas na rotina prevista, com os mesmos gates. [[2026-12-18-tse-pe-retention-blocked]].
 
+## Bloqueio de retencao mudou para MG em 18 dezembro, 19:49 UTC
+
+Main atualizada/limpa e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d, branch codex/tse-refresh-20261218-1949. Uma unica execucao npm run history:refresh:tse -- --apply com Node v24.22.1/Python 3.12.4, de 2026-12-18T19:51:19.687645+00:00 a 2026-12-18T19:51:27.603085+00:00. Exit 1 e relatorio atual blocked em 2026-12-18T19:51:27.594Z: Previously published selections lost or inconsistent: [(6, 'MG', 1)]. Trata-se de deputado federal de Minas Gerais, turno 1. PE federal/estadual, listado na captura anterior, nao aparece nessa mensagem; isso nao prova recuperacao integral dos arquivos nem permite publicar o lote.
+
+Releitura de scripts/import-tse-history.py:77-134 e scripts/refresh-tse.py:58-83: aggregate exclui recortes cuja soma partidaria diverge dos validos, e guard_candidate tambem detecta ausencia de selecao elegivel. A mensagem nao distingue esses caminhos. Falha anterior a gravar candidato/relatorio Python; novos hashes de aquisicao, identidades e totais nao estao no relatorio blocked. Candidato ignorado anterior manteve bytes/mtime; nao e evidencia desta captura. Sem causa externa estabelecida, segundo download, relaxamento de gates ou tentativa de corrigir dados manualmente.
+
+Sete JSON historicos, catalogo editorial, traducoes e candidato anterior permaneceram byte/mtime-identicos; lock ausente e duas pastas antigas de staging intactas. Exports publicos 2026/2022 iguais integralmente aos canonicos em 2026-12-18T19:52:15.665890+00:00, incluindo proveniencia e datas, normalizada apenas ordenacao dos recortes/partidos. Mantidos 170/176 recortes, 1996/2217 linhas partidarias, ambos turnos, MG/PE e os dois RO publicados.
+
+Passaram 11 testes Python de importacao e 3 TypeScript de refresh/retencao, offline. Check completo, E2E, UI, CI e Ready nao repetidos sem alteracao do produto. Main/origin limpas e branch vazia removida; nenhum commit/PR/deploy do produto. Fuji/PR106 e sua verificacao anterior preservados; estado USD da sondagem 14:31 UTC nao rechecado aqui. Recibos /tmp/gld-tse-20261218-1949-before.json, -exit.json, -refresh.log, -verification.json, -public.json, -tests.json e -completion.json. Novo bloqueio comunicado; proxima captura somente na rotina prevista, com mesmos gates.
+
 ## Conexoes
+- [[2026-12-18-tse-mg-retention-blocked]] - Bloqueio MG/1 e preservacao da edicao publicada.
+
 - [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
 
 - [[2026-12-16-tse-revision-release]] - Captura reconciliada e publicação da revisão de onze recortes.

@@ -1,26 +1,28 @@
 ---
 tipo: estado
 projeto: global-live-data
-resumo: "Fuji publicado; USD error; Lisboa/Brasileirao ready e TSE PE bloqueado."
+resumo: "Fuji publicado; USD error na amostra anterior; TSE MG federal/1 bloqueado."
 tags: [global-live-data, estado, editorial, release, eleicoes]
 atualizado: "2026-12-18"
 ---
 
 # Estado atual
 
-Ultimo handoff: [[2026-12-18-fuji-editorial-release]], rodada editorial 18 dezembro 14:19 UTC.
+Ultimo handoff: [[2026-12-18-tse-mg-retention-blocked]], rodada TSE 18 dezembro 19:49 UTC. Ultima publicacao: [[2026-12-18-fuji-editorial-release]].
 
 - Artigo 83 PT/EN/ES publicado pela PR106: tempos bruto/liquido, splits e certificados Fuji. [[editorial-publishing]].
 - Main/origin e46aaf8eed87ba2a50fc83be8b3094d8079dfb7d limpas; ambos jobs PR/main, Production Ready no SHA exato e paginas publicas verificados. [[release-status]].
 - 101 unidades, 11 importacoes, 37 Chromium; seis jornadas locais e seis publicas mobile/desktop, espanhol sem JavaScript. [[validation-workflow]].
 - Sondagem 14:31 UTC exit 2: USD error, oito demais feeds representativos ready, incluindo recuperacoes pontuais Lisboa/Brasileirao. Causa nao estabelecida; USD sem nova tentativa antes de 15:31:08.814Z. [[football-fx-pilot]], [[met-forecast]], [[brasileirao-nba-feeds]].
-- TSE PE federal/estadual turno 1 segue bloqueado; captura unica 13:49 UTC exit 1/relatorio 13:52:44Z, nao changed=false. Canonicos/publico 2026/2022 preservados, sem nova aquisicao editorial. [[2026-12-18-tse-pe-retention-blocked]].
+- TSE mudou para bloqueio MG deputado federal/turno 1; uma captura 19:49 UTC, exit 1/blocked 19:51:27Z, nao changed=false. Canonicos e exports publicos 2026/2022 preservados; 11 importacoes e 3 testes de retencao passaram. Sem mudanca do produto, PR ou deploy. [[2026-12-18-tse-mg-retention-blocked]].
 - Proximo editorial: sincronizar cerebro/main, arvore livre, uma pesquisa seis mercados e no maximo uma pauta entre 83 artigos; pular insuficiente/duplicada/sensivel. [[editorial-publishing]].
 - Proximo TSE: uma captura, mesmos gates e sem retry; falha identica nao exige novo aviso. [[refresh-tse-elections]].
 - Vercel API 403: painel existente verificou Ready. Anexo PR recusado por limite 100; informar link, nao apagar anexos ou declarar anexada.
 - Nenhuma conta, chave, servico, gasto, anuncios/analytics, CI ou frequencia alterados.
 
 ## Conexoes
+- [[2026-12-18-tse-mg-retention-blocked]] - Bloqueio MG/1 e preservacao da edicao publicada.
+
 - [[2026-12-18-fuji-editorial-release]] - Guia Fuji publicado; verificacao e pendencia USD registradas.
 
 - [[2026-12-18-bbl-editorial-release]] - Guia BBL publicado e sondagem de dados registrada.
