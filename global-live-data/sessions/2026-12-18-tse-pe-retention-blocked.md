@@ -29,6 +29,9 @@ Não chamar blocked de changed=false, usar o candidato antigo como novo, inventa
 3. Compare exit/relatório atual com o bloqueio PE/1; falha idêntica sem novidade fica silenciosa. Preserve arquivos e não enfraqueça gates.
 4. Mudança válida exige diff/proveniência, testes completos, UI mobile/desktop, PR/dois jobs/merge, Ready/SHA e JSON/locales públicos. Registre e sincronize resultado significativo. O limite de 100 anexos desta conversa já impede anexar PR; informe link se persistir.
 
+## Rechecagem 07:50 UTC
+Captura única voltou a sair 1/blocked às 07:52:33Z com o mesmo impedimento PE/1. Canonical/editorial/candidato anterior e público 2026/2022 preservados; main/origin 10de922c30db9ed2989bd08c5873fe49aa665869 limpas, branch vazia removida. Sem testes repetidos ou nova publicação. Diagnóstico/recibos atualizados em [[brazil-election-comparison]]; sem novidade acionável, silêncio nesta rodada.
+
 ## Conexoes
 - [[index]] - Mapa do projeto.
 - [[current]] - Estado vigente.

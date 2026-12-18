@@ -13,7 +13,7 @@ atualizado: "2026-12-18"
 - Artigo 81 PT/EN/ES publicado pela PR104: Carabao Cup, confrontos e semanas. [[editorial-publishing]].
 - Main/origin 10de922c30db9ed2989bd08c5873fe49aa665869 limpas; ambos jobs PR/main, Production Ready no SHA exato e páginas/JSON-LD verificados. [[release-status]].
 - Passaram 101 unidades, 11 importações, 37 Chromium, seis jornadas locais e seis públicas mobile/desktop, espanhol sem JavaScript. Ops pontual 7 probes/9 feeds: {'ready': 9}; [[validation-workflow]].
-- TSE permanece bloqueado por PE federal/estadual turno1, captura de 01:35 UTC saiu1. Não é changed=false. Dados válidos 2026/2022, turno2/RO/PE preservados; nenhuma nova tentativa nesta rodada editorial. [[2026-12-18-tse-pe-retention-blocked]] e [[brazil-election-comparison]].
+- TSE permanece bloqueado por PE federal/estadual turno 1: rechecagem 07:50 UTC saiu 1, relatório 07:52:33Z, mesmo impedimento. Não é changed=false. Canônicos e público 2026/2022, ambos turnos e RO/PE preservados; sem nova publicação ou repetição de testes/UI/CI/Ready. [[2026-12-18-tse-pe-retention-blocked]] e [[brazil-election-comparison]].
 - Próximo TSE: uma captura, mesmos gates, sem retry; falha idêntica sem novidade pode ser silenciosa. [[refresh-tse-elections]].
 - Próximo editorial: sincronizar cérebro/main, árvore livre, uma pesquisa de seis mercados, no máximo uma pauta entre 81 artigos. Pular insuficiente/duplicada/sensível; cadência preservada.
 - Conector Vercel 403 contornado por verificação no painel autenticado, sem ampliar permissões. Anexo PR recusado por limite de 100 anexos; fornecer link, não declarar anexada ou apagar anexos.

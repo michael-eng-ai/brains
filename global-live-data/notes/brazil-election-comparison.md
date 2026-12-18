@@ -585,6 +585,12 @@ Sete JSON históricos e catálogo editorial preservados em bytes/mtime. Lock aus
 
 Passaram offline 11 testes Python de importação e 3 TypeScript de refresh/retenção. Check completo, E2E, UI, CI e Ready não repetidos, pois não houve mudança do produto. Main/origin limpas, branch vazia removida; nenhum commit/PR/deploy do produto. Recibos em /tmp/gld-tse-20261218-0135-before.json, -exit.json, -refresh.log, -verification.json, -public.json e -completion.json. Próxima captura somente na rotina existente, com os mesmos gates. Bloqueio idêntico sem novidade pode ficar silencioso; alteração material/recuperação deve ser registrada. [[2026-12-18-tse-pe-retention-blocked]].
 
+## Rechecagem do mesmo bloqueio PE em 18 dezembro, 07:50 UTC
+
+Uma única execução --apply em main atualizada 10de922c30db9ed2989bd08c5873fe49aa665869, branch temporária codex/tse-refresh-20261218-0750, Node24.22.1/Python3.12.4, de 2026-12-18T07:52:18.797652+00:00 a 2026-12-18T07:52:33.200193+00:00. Saída 1 e relatório blocked em 2026-12-18T07:52:33.188Z, com as mesmas chaves (6, PE, 1)/(7, PE, 1). Não é changed=false. Releitura de aggregate/guard_candidate confirma o diagnóstico limitado acima; sem causa externa nova, novo candidato ou segundo download.
+Sete JSON canônicos, catálogo editorial e candidato anterior conservaram bytes/mtime; lock ausente e staging antigo intacto. Exports públicos 2026/2022 iguais integralmente aos canônicos em 2026-12-18T07:53:18.201554+00:00, incluindo proveniência, ambos turnos e RO/PE: 170/176 recortes e 1996/2217 linhas partidárias. Nenhum dado removido ou preenchido com zero.
+Main/origin limpas e branch vazia removida; nenhum commit/PR/deploy do produto. Testes, UI, CI e Ready não repetidos nesta falha idêntica sem alteração; os resultados anteriores permanecem históricos. Última publicação Carabao Cup/PR104 preservada. Recibos /tmp/gld-tse-20261218-0750-before.json, -exit.json, -verification.json, -public.json e -completion.json. Sem novidade acionável, manter rodada silenciosa e os mesmos gates na próxima execução prevista. [[2026-12-18-tse-pe-retention-blocked]].
+
 ## Conexoes
 - [[2026-12-18-tse-pe-retention-blocked]] - Bloqueio PE/1, preservação pública e próximo passo.
 
